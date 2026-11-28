@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T23:37:39.558230+00:00",
+  "generated_at": "2026-11-28T15:45:20.931031+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-11-27T23:33:41.695767+00:00",
+    "last_fetch": "2026-11-28T15:41:28.695349+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 12,
@@ -15,14 +15,14 @@
     },
     "data_health": {
       "players_tracked": 674,
-      "players_disagreeing": 0,
+      "players_disagreeing": 40,
       "latest_gw_on_file": 12,
       "latest_result": "2026-11-27T20:00:00+00:00",
       "gameweek_in_progress": {
         "id": 12,
         "name": "Gameweek 12",
         "matches_played": 1,
-        "matches_started": 1,
+        "matches_started": 3,
         "matches_total": 10
       },
       "bonus_pending": null
@@ -111,7 +111,7 @@
         "team_id": 6,
         "team_short": "CHE",
         "position": "MID",
-        "now_cost": 98,
+        "now_cost": 97,
         "projected_points": 6.396,
         "is_starter": true,
         "is_captain": true,
@@ -159,7 +159,7 @@
         "team_id": 14,
         "team_short": "LIV",
         "position": "MID",
-        "now_cost": 75,
+        "now_cost": 76,
         "projected_points": 5.991,
         "is_starter": true,
         "is_captain": false,
