@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T15:45:20.931031+00:00",
+  "generated_at": "2026-11-28T22:13:00.625217+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-11-28T15:41:28.695349+00:00",
+    "last_fetch": "2026-11-28T22:10:44.771618+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 12,
@@ -15,23 +15,23 @@
     },
     "data_health": {
       "players_tracked": 674,
-      "players_disagreeing": 40,
+      "players_disagreeing": 0,
       "latest_gw_on_file": 12,
-      "latest_result": "2026-11-27T20:00:00+00:00",
+      "latest_result": "2026-11-28T17:30:00+00:00",
       "gameweek_in_progress": {
         "id": 12,
         "name": "Gameweek 12",
-        "matches_played": 1,
-        "matches_started": 3,
+        "matches_played": 4,
+        "matches_started": 4,
         "matches_total": 10
       },
       "bonus_pending": null
     }
   },
   "squad": {
-    "total_cost": 1000,
-    "projected_points": 59.46,
-    "formation": "3-4-3",
+    "total_cost": 997,
+    "projected_points": 59.41,
+    "formation": "3-5-2",
     "picks": [
       {
         "player_id": 4,
@@ -54,6 +54,18 @@
         "now_cost": 49,
         "projected_points": 3.375,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 64,
+        "web_name": "Smith",
+        "team_id": 3,
+        "team_short": "BOU",
+        "position": "DEF",
+        "now_cost": 45,
+        "projected_points": 2.69,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -82,18 +94,6 @@
         "is_vice": false
       },
       {
-        "player_id": 112,
-        "web_name": "Van Hecke",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "DEF",
-        "now_cost": 52,
-        "projected_points": 3.181,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 115,
         "web_name": "De Cuyper",
         "team_id": 5,
@@ -101,7 +101,7 @@
         "position": "DEF",
         "now_cost": 56,
         "projected_points": 3.363,
-        "is_starter": false,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -118,38 +118,14 @@
         "is_vice": false
       },
       {
-        "player_id": 166,
-        "web_name": "N.Jackson",
-        "team_id": 2,
-        "team_short": "AVL",
+        "player_id": 295,
+        "web_name": "McBurnie",
+        "team_id": 11,
+        "team_short": "HUL",
         "position": "FWD",
-        "now_cost": 73,
-        "projected_points": 4.887,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 183,
-        "web_name": "Rudoni",
-        "team_id": 7,
-        "team_short": "COV",
-        "position": "MID",
-        "now_cost": 50,
-        "projected_points": 4.496,
+        "now_cost": 55,
+        "projected_points": 4.209,
         "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 356,
-        "web_name": "Virgil",
-        "team_id": 14,
-        "team_short": "LIV",
-        "position": "DEF",
-        "now_cost": 64,
-        "projected_points": 3.643,
-        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -190,6 +166,18 @@
         "is_vice": false
       },
       {
+        "player_id": 390,
+        "web_name": "R\u00faben",
+        "team_id": 15,
+        "team_short": "MCI",
+        "position": "DEF",
+        "now_cost": 55,
+        "projected_points": 3.311,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
         "player_id": 400,
         "web_name": "Doku",
         "team_id": 15,
@@ -210,6 +198,18 @@
         "now_cost": 45,
         "projected_points": 3.371,
         "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 627,
+        "web_name": "Barcola",
+        "team_id": 14,
+        "team_short": "LIV",
+        "position": "MID",
+        "now_cost": 81,
+        "projected_points": 5.109,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       }
