@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:13:18.021566+00:00",
+  "generated_at": "2026-11-29T15:45:39.049547+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 8,
@@ -3455,18 +3455,6 @@
       "deadline": "2026-12-01T18:30:00Z",
       "squad": [
         {
-          "player_id": 4,
-          "web_name": "Gabriel",
-          "team_id": 1,
-          "team_short": "ARS",
-          "position": "DEF",
-          "now_cost": 81,
-          "projected_points": 3.611,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
           "player_id": 31,
           "web_name": "Konsa",
           "team_id": 1,
@@ -3475,18 +3463,6 @@
           "now_cost": 49,
           "projected_points": 3.375,
           "is_starter": true,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
-          "player_id": 64,
-          "web_name": "Smith",
-          "team_id": 3,
-          "team_short": "BOU",
-          "position": "DEF",
-          "now_cost": 45,
-          "projected_points": 2.69,
-          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
@@ -3535,18 +3511,54 @@
           "now_cost": 97,
           "projected_points": 6.396,
           "is_starter": true,
-          "is_captain": true,
+          "is_captain": false,
+          "is_vice": true
+        },
+        {
+          "player_id": 175,
+          "web_name": "van Ewijk",
+          "team_id": 7,
+          "team_short": "COV",
+          "position": "DEF",
+          "now_cost": 39,
+          "projected_points": 2.189,
+          "is_starter": false,
+          "is_captain": false,
           "is_vice": false
         },
         {
-          "player_id": 295,
-          "web_name": "McBurnie",
-          "team_id": 11,
-          "team_short": "HUL",
-          "position": "FWD",
-          "now_cost": 55,
-          "projected_points": 4.209,
+          "player_id": 183,
+          "web_name": "Rudoni",
+          "team_id": 7,
+          "team_short": "COV",
+          "position": "MID",
+          "now_cost": 50,
+          "projected_points": 3.881,
           "is_starter": false,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 237,
+          "web_name": "Ndiaye",
+          "team_id": 15,
+          "team_short": "MCI",
+          "position": "MID",
+          "now_cost": 57,
+          "projected_points": 4.484,
+          "is_starter": true,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 362,
+          "web_name": "Jacquet",
+          "team_id": 14,
+          "team_short": "LIV",
+          "position": "DEF",
+          "now_cost": 51,
+          "projected_points": 3.409,
+          "is_starter": true,
           "is_captain": false,
           "is_vice": false
         },
@@ -3557,9 +3569,9 @@
           "team_short": "LIV",
           "position": "MID",
           "now_cost": 76,
-          "projected_points": 5.991,
+          "projected_points": 6.773,
           "is_starter": true,
-          "is_captain": false,
+          "is_captain": true,
           "is_vice": false
         },
         {
@@ -3569,10 +3581,10 @@
           "team_short": "LIV",
           "position": "FWD",
           "now_cost": 94,
-          "projected_points": 6.303,
+          "projected_points": 5.695,
           "is_starter": true,
           "is_captain": false,
-          "is_vice": true
+          "is_vice": false
         },
         {
           "player_id": 384,
@@ -3587,25 +3599,13 @@
           "is_vice": false
         },
         {
-          "player_id": 390,
-          "web_name": "R\u00faben",
+          "player_id": 411,
+          "web_name": "Haaland",
           "team_id": 15,
           "team_short": "MCI",
-          "position": "DEF",
-          "now_cost": 55,
-          "projected_points": 3.311,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
-          "player_id": 400,
-          "web_name": "Doku",
-          "team_id": 15,
-          "team_short": "MCI",
-          "position": "MID",
-          "now_cost": 75,
-          "projected_points": 5.236,
+          "position": "FWD",
+          "now_cost": 157,
+          "projected_points": 6.147,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -3623,14 +3623,14 @@
           "is_vice": false
         },
         {
-          "player_id": 627,
-          "web_name": "Barcola",
-          "team_id": 14,
-          "team_short": "LIV",
-          "position": "MID",
-          "now_cost": 81,
-          "projected_points": 5.109,
-          "is_starter": true,
+          "player_id": 586,
+          "web_name": "Mendy",
+          "team_id": 11,
+          "team_short": "HUL",
+          "position": "DEF",
+          "now_cost": 41,
+          "projected_points": 2.414,
+          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         }
@@ -3667,7 +3667,7 @@
       "bonus": 9,
       "ppg": 6.91,
       "value": 13.57,
-      "selected_by": 51.1,
+      "selected_by": 51.2,
       "in_target_squad": true
     },
     {
@@ -3721,11 +3721,29 @@
       "bonus": 5,
       "ppg": 6.36,
       "value": 12.96,
-      "selected_by": 12.2,
+      "selected_by": 12.3,
       "in_target_squad": false
     },
     {
       "rank": 5,
+      "player_id": 379,
+      "web_name": "Isak",
+      "team_short": "LIV",
+      "position": "FWD",
+      "now_cost": 94,
+      "points": 68,
+      "games": 12,
+      "minutes": 921,
+      "goals": 7,
+      "assists": 1,
+      "bonus": 16,
+      "ppg": 5.67,
+      "value": 7.23,
+      "selected_by": 29.5,
+      "in_target_squad": true
+    },
+    {
+      "rank": 6,
       "player_id": 79,
       "web_name": "Evanilson",
       "team_short": "BOU",
@@ -3739,11 +3757,29 @@
       "bonus": 10,
       "ppg": 6.09,
       "value": 10.15,
-      "selected_by": 28.8,
+      "selected_by": 29.0,
       "in_target_squad": true
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "player_id": 366,
+      "web_name": "Wirtz",
+      "team_short": "LIV",
+      "position": "MID",
+      "now_cost": 76,
+      "points": 67,
+      "games": 12,
+      "minutes": 969,
+      "goals": 2,
+      "assists": 7,
+      "bonus": 8,
+      "ppg": 5.58,
+      "value": 8.82,
+      "selected_by": 18.2,
+      "in_target_squad": true
+    },
+    {
+      "rank": 8,
       "player_id": 330,
       "web_name": "Bogle",
       "team_short": "LEE",
@@ -3757,11 +3793,11 @@
       "bonus": 7,
       "ppg": 5.58,
       "value": 13.67,
-      "selected_by": 12.7,
+      "selected_by": 12.6,
       "in_target_squad": false
     },
     {
-      "rank": 7,
+      "rank": 9,
       "player_id": 4,
       "web_name": "Gabriel",
       "team_short": "ARS",
@@ -3775,29 +3811,11 @@
       "bonus": 5,
       "ppg": 6.09,
       "value": 8.27,
-      "selected_by": 27.0,
+      "selected_by": 27.1,
       "in_target_squad": true
     },
     {
-      "rank": 8,
-      "player_id": 379,
-      "web_name": "Isak",
-      "team_short": "LIV",
-      "position": "FWD",
-      "now_cost": 94,
-      "points": 66,
-      "games": 11,
-      "minutes": 831,
-      "goals": 7,
-      "assists": 1,
-      "bonus": 16,
-      "ppg": 6.0,
-      "value": 7.02,
-      "selected_by": 29.4,
-      "in_target_squad": true
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "player_id": 68,
       "web_name": "Tavernier",
       "team_short": "BOU",
@@ -3811,11 +3829,11 @@
       "bonus": 14,
       "ppg": 6.0,
       "value": 9.71,
-      "selected_by": 34.7,
+      "selected_by": 34.8,
       "in_target_squad": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "player_id": 334,
       "web_name": "Muharemovi\u0107",
       "team_short": "LEE",
@@ -3829,11 +3847,11 @@
       "bonus": 3,
       "ppg": 5.5,
       "value": 12.69,
-      "selected_by": 9.2,
+      "selected_by": 9.3,
       "in_target_squad": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "player_id": 112,
       "web_name": "Van Hecke",
       "team_short": "TOT",
@@ -3847,11 +3865,11 @@
       "bonus": 6,
       "ppg": 5.73,
       "value": 12.12,
-      "selected_by": 21.7,
+      "selected_by": 21.8,
       "in_target_squad": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "player_id": 385,
       "web_name": "Trafford",
       "team_short": "LEE",
@@ -3869,7 +3887,7 @@
       "in_target_squad": true
     },
     {
-      "rank": 13,
+      "rank": 14,
       "player_id": 87,
       "web_name": "Ajer",
       "team_short": "BRE",
@@ -3883,11 +3901,11 @@
       "bonus": 1,
       "ppg": 5.17,
       "value": 13.78,
-      "selected_by": 3.9,
+      "selected_by": 4.0,
       "in_target_squad": true
     },
     {
-      "rank": 14,
+      "rank": 15,
       "player_id": 1,
       "web_name": "Raya",
       "team_short": "ARS",
@@ -3901,11 +3919,11 @@
       "bonus": 6,
       "ppg": 5.55,
       "value": 9.84,
-      "selected_by": 42.6,
+      "selected_by": 42.5,
       "in_target_squad": false
     },
     {
-      "rank": 15,
+      "rank": 16,
       "player_id": 332,
       "web_name": "Justin",
       "team_short": "LEE",
@@ -3921,24 +3939,6 @@
       "value": 13.26,
       "selected_by": 3.0,
       "in_target_squad": false
-    },
-    {
-      "rank": 16,
-      "player_id": 366,
-      "web_name": "Wirtz",
-      "team_short": "LIV",
-      "position": "MID",
-      "now_cost": 76,
-      "points": 60,
-      "games": 11,
-      "minutes": 881,
-      "goals": 2,
-      "assists": 6,
-      "bonus": 6,
-      "ppg": 5.45,
-      "value": 7.89,
-      "selected_by": 17.6,
-      "in_target_squad": true
     },
     {
       "rank": 17,
@@ -3973,11 +3973,29 @@
       "bonus": 9,
       "ppg": 5.36,
       "value": 12.55,
-      "selected_by": 14.2,
+      "selected_by": 14.3,
       "in_target_squad": false
     },
     {
       "rank": 19,
+      "player_id": 249,
+      "web_name": "Barry",
+      "team_short": "EVE",
+      "position": "FWD",
+      "now_cost": 57,
+      "points": 59,
+      "games": 12,
+      "minutes": 1009,
+      "goals": 6,
+      "assists": 1,
+      "bonus": 8,
+      "ppg": 4.92,
+      "value": 10.35,
+      "selected_by": 10.8,
+      "in_target_squad": false
+    },
+    {
+      "rank": 20,
       "player_id": 40,
       "web_name": "Rogers",
       "team_short": "CHE",
@@ -3991,11 +4009,11 @@
       "bonus": 3,
       "ppg": 4.92,
       "value": 7.11,
-      "selected_by": 54.4,
+      "selected_by": 54.2,
       "in_target_squad": false
     },
     {
-      "rank": 20,
+      "rank": 21,
       "player_id": 31,
       "web_name": "Konsa",
       "team_short": "ARS",
@@ -4013,7 +4031,7 @@
       "in_target_squad": true
     },
     {
-      "rank": 21,
+      "rank": 22,
       "player_id": 8,
       "web_name": "Calafiori",
       "team_short": "ARS",
@@ -4031,7 +4049,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 22,
+      "rank": 23,
       "player_id": 166,
       "web_name": "N.Jackson",
       "team_short": "AVL",
@@ -4049,7 +4067,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 23,
+      "rank": 24,
       "player_id": 86,
       "web_name": "Lewis-Potter",
       "team_short": "BRE",
@@ -4067,25 +4085,25 @@
       "in_target_squad": false
     },
     {
-      "rank": 24,
-      "player_id": 249,
-      "web_name": "Barry",
+      "rank": 25,
+      "player_id": 236,
+      "web_name": "Dewsbury-Hall",
       "team_short": "EVE",
-      "position": "FWD",
-      "now_cost": 57,
-      "points": 57,
-      "games": 11,
-      "minutes": 919,
-      "goals": 6,
-      "assists": 1,
-      "bonus": 8,
-      "ppg": 5.18,
-      "value": 10.0,
-      "selected_by": 10.8,
+      "position": "MID",
+      "now_cost": 67,
+      "points": 58,
+      "games": 12,
+      "minutes": 1051,
+      "goals": 3,
+      "assists": 2,
+      "bonus": 10,
+      "ppg": 4.83,
+      "value": 8.66,
+      "selected_by": 6.7,
       "in_target_squad": false
     },
     {
-      "rank": 25,
+      "rank": 26,
       "player_id": 60,
       "web_name": "Hill",
       "team_short": "BOU",
@@ -4099,11 +4117,11 @@
       "bonus": 7,
       "ppg": 5.09,
       "value": 9.82,
-      "selected_by": 5.4,
+      "selected_by": 5.5,
       "in_target_squad": false
     },
     {
-      "rank": 26,
+      "rank": 27,
       "player_id": 399,
       "web_name": "Cherki",
       "team_short": "MCI",
@@ -4117,11 +4135,11 @@
       "bonus": 9,
       "ppg": 5.0,
       "value": 7.05,
-      "selected_by": 29.1,
+      "selected_by": 29.0,
       "in_target_squad": false
     },
     {
-      "rank": 27,
+      "rank": 28,
       "player_id": 286,
       "web_name": "Belloumi",
       "team_short": "HUL",
@@ -4139,7 +4157,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 28,
+      "rank": 29,
       "player_id": 15,
       "web_name": "\u00d8degaard",
       "team_short": "ARS",
@@ -4157,7 +4175,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 29,
+      "rank": 30,
       "player_id": 346,
       "web_name": "Calvert-Lewin",
       "team_short": "LEE",
@@ -4173,25 +4191,7 @@
       "value": 9.02,
       "selected_by": 19.8,
       "in_target_squad": false
-    },
-    {
-      "rank": 30,
-      "player_id": 127,
-      "web_name": "Gomez",
-      "team_short": "BHA",
-      "position": "MID",
-      "now_cost": 51,
-      "points": 54,
-      "games": 11,
-      "minutes": 952,
-      "goals": 2,
-      "assists": 3,
-      "bonus": 1,
-      "ppg": 4.91,
-      "value": 10.59,
-      "selected_by": 4.6,
-      "in_target_squad": true
     }
   ],
-  "leaders_in_target_top10": 7
+  "leaders_in_target_top10": 8
 }
