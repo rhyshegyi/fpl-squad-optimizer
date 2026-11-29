@@ -14,7 +14,7 @@
   "name": "Gameweek 12",
   "deadline": "2026-11-27T18:30:00Z",
   "frozen_at": "2026-11-27T16:54:34.967419+00:00",
-  "scored_at": null,
+  "scored_at": "2026-11-29T22:14:10.633650+00:00",
   "squad": {
     "total_cost": 995,
     "projected_points": 54.59,
@@ -5594,6 +5594,157 @@
       "position": "GK",
       "now_cost": 40,
       "projected": 0.065
+    }
+  ],
+  "result": {
+    "points": 49,
+    "starter_points": 42,
+    "captain_id": 79,
+    "captain_points": 7,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 26,
+    "fpl_average": 11,
+    "fpl_highest": 102,
+    "scores_final": false
+  },
+  "accuracy": {
+    "players_appeared": 310,
+    "mae": 1.979,
+    "rmse": 3.091,
+    "bias": 0.623,
+    "spearman": 0.3481
+  },
+  "misses": [
+    {
+      "web_name": "Meunier",
+      "team_short": "SUN",
+      "position": "DEF",
+      "projected": 1.747,
+      "actual": -3,
+      "minutes": 11
+    },
+    {
+      "web_name": "Lammens",
+      "team_short": "MUN",
+      "position": "GK",
+      "projected": 3.49,
+      "actual": 0,
+      "minutes": 90
+    },
+    {
+      "web_name": "\u00d8degaard",
+      "team_short": "ARS",
+      "position": "MID",
+      "projected": 4.325,
+      "actual": 1,
+      "minutes": 57
+    },
+    {
+      "web_name": "Fofana",
+      "team_short": "CHE",
+      "position": "DEF",
+      "projected": 2.229,
+      "actual": -1,
+      "minutes": 55
+    },
+    {
+      "web_name": "Kostoulas",
+      "team_short": "BHA",
+      "position": "FWD",
+      "projected": 3.218,
+      "actual": 0,
+      "minutes": 23
+    },
+    {
+      "web_name": "Gro\u00df",
+      "team_short": "BHA",
+      "position": "MID",
+      "projected": 5.149,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Maguire",
+      "team_short": "MUN",
+      "position": "DEF",
+      "projected": 2.002,
+      "actual": -1,
+      "minutes": 90
+    },
+    {
+      "web_name": "Sels",
+      "team_short": "NFO",
+      "position": "GK",
+      "projected": 3.939,
+      "actual": 1,
+      "minutes": 90
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Longstaff",
+      "team_short": "LEE",
+      "position": "MID",
+      "projected": 2.424,
+      "actual": 19,
+      "minutes": 69
+    },
+    {
+      "web_name": "Maddison",
+      "team_short": "TOT",
+      "position": "MID",
+      "projected": 1.354,
+      "actual": 16,
+      "minutes": 70
+    },
+    {
+      "web_name": "O.Dango",
+      "team_short": "BRE",
+      "position": "MID",
+      "projected": 2.227,
+      "actual": 14,
+      "minutes": 86
+    },
+    {
+      "web_name": "Ajer",
+      "team_short": "BRE",
+      "position": "DEF",
+      "projected": 2.401,
+      "actual": 14,
+      "minutes": 90
+    },
+    {
+      "web_name": "Slater",
+      "team_short": "HUL",
+      "position": "MID",
+      "projected": 2.182,
+      "actual": 13,
+      "minutes": 86
+    },
+    {
+      "web_name": "Emegha",
+      "team_short": "CHE",
+      "position": "FWD",
+      "projected": 1.35,
+      "actual": 12,
+      "minutes": 45
+    },
+    {
+      "web_name": "Wilson",
+      "team_short": "BRE",
+      "position": "FWD",
+      "projected": 1.722,
+      "actual": 12,
+      "minutes": 52
+    },
+    {
+      "web_name": "Gomes",
+      "team_short": "AVL",
+      "position": "MID",
+      "projected": 1.19,
+      "actual": 11,
+      "minutes": 77
     }
   ]
 }

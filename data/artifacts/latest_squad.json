@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T15:45:21.379303+00:00",
+  "generated_at": "2026-11-29T22:13:52.859147+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-11-29T15:43:06.459487+00:00",
+    "last_fetch": "2026-11-29T22:11:28.485903+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 12,
@@ -14,23 +14,20 @@
       "deadline_time": "2026-12-01T18:30:00Z"
     },
     "data_health": {
-      "players_tracked": 674,
-      "players_disagreeing": 99,
+      "players_tracked": 675,
+      "players_disagreeing": 0,
       "latest_gw_on_file": 12,
-      "latest_result": "2026-11-29T12:00:00+00:00",
-      "gameweek_in_progress": {
+      "latest_result": "2026-11-29T16:30:00+00:00",
+      "gameweek_in_progress": null,
+      "bonus_pending": {
         "id": 12,
-        "name": "Gameweek 12",
-        "matches_played": 5,
-        "matches_started": 9,
-        "matches_total": 10
-      },
-      "bonus_pending": null
+        "name": "Gameweek 12"
+      }
     }
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 60.04,
+    "projected_points": 58.87,
     "formation": "3-4-3",
     "picks": [
       {
@@ -40,20 +37,20 @@
         "team_short": "ARS",
         "position": "DEF",
         "now_cost": 49,
-        "projected_points": 3.375,
+        "projected_points": 3.34,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
       {
-        "player_id": 68,
-        "web_name": "Tavernier",
+        "player_id": 57,
+        "web_name": "Petrovi\u0107",
         "team_id": 3,
         "team_short": "BOU",
-        "position": "MID",
-        "now_cost": 68,
-        "projected_points": 4.835,
-        "is_starter": true,
+        "position": "GK",
+        "now_cost": 45,
+        "projected_points": 3.02,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -64,7 +61,7 @@
         "team_short": "BOU",
         "position": "FWD",
         "now_cost": 66,
-        "projected_points": 4.868,
+        "projected_points": 4.566,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -76,7 +73,7 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 56,
-        "projected_points": 3.363,
+        "projected_points": 3.318,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -124,7 +121,7 @@
         "team_short": "MCI",
         "position": "MID",
         "now_cost": 57,
-        "projected_points": 4.484,
+        "projected_points": 4.386,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -166,13 +163,13 @@
         "is_vice": false
       },
       {
-        "player_id": 384,
-        "web_name": "Donnarumma",
+        "player_id": 400,
+        "web_name": "Doku",
         "team_id": 15,
         "team_short": "MCI",
-        "position": "GK",
-        "now_cost": 54,
-        "projected_points": 3.923,
+        "position": "MID",
+        "now_cost": 75,
+        "projected_points": 5.111,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -184,7 +181,7 @@
         "team_short": "MCI",
         "position": "FWD",
         "now_cost": 157,
-        "projected_points": 6.147,
+        "projected_points": 5.754,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -196,19 +193,19 @@
         "team_short": "TOT",
         "position": "GK",
         "now_cost": 45,
-        "projected_points": 3.371,
-        "is_starter": false,
+        "projected_points": 3.352,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
       {
-        "player_id": 586,
-        "web_name": "Mendy",
-        "team_id": 11,
-        "team_short": "HUL",
+        "player_id": 502,
+        "web_name": "Robertson",
+        "team_id": 19,
+        "team_short": "TOT",
         "position": "DEF",
-        "now_cost": 41,
-        "projected_points": 2.414,
+        "now_cost": 43,
+        "projected_points": 2.682,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
