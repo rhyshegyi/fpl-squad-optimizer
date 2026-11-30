@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T22:13:52.859147+00:00",
+  "generated_at": "2026-11-30T01:31:56.450338+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-11-29T22:11:28.485903+00:00",
+    "last_fetch": "2026-11-30T01:28:58.296985+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 12,
@@ -60,7 +60,7 @@
         "team_id": 3,
         "team_short": "BOU",
         "position": "FWD",
-        "now_cost": 66,
+        "now_cost": 67,
         "projected_points": 4.566,
         "is_starter": true,
         "is_captain": false,
@@ -123,6 +123,18 @@
         "now_cost": 57,
         "projected_points": 4.386,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 279,
+        "web_name": "Ajayi",
+        "team_id": 11,
+        "team_short": "HUL",
+        "position": "DEF",
+        "now_cost": 42,
+        "projected_points": 2.578,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -195,18 +207,6 @@
         "now_cost": 45,
         "projected_points": 3.352,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 502,
-        "web_name": "Robertson",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "DEF",
-        "now_cost": 43,
-        "projected_points": 2.682,
-        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       }

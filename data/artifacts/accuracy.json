@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:14:11.650476+00:00",
+  "generated_at": "2026-11-30T01:32:20.861931+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 9,
@@ -3703,7 +3703,7 @@
           "team_id": 3,
           "team_short": "BOU",
           "position": "FWD",
-          "now_cost": 66,
+          "now_cost": 67,
           "projected_points": 4.566,
           "is_starter": true,
           "is_captain": false,
@@ -3766,6 +3766,18 @@
           "now_cost": 57,
           "projected_points": 4.386,
           "is_starter": true,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 279,
+          "web_name": "Ajayi",
+          "team_id": 11,
+          "team_short": "HUL",
+          "position": "DEF",
+          "now_cost": 42,
+          "projected_points": 2.578,
+          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
@@ -3840,18 +3852,6 @@
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
-        },
-        {
-          "player_id": 502,
-          "web_name": "Robertson",
-          "team_id": 19,
-          "team_short": "TOT",
-          "position": "DEF",
-          "now_cost": 43,
-          "projected_points": 2.682,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice": false
         }
       ]
     }
@@ -3922,7 +3922,7 @@
       "bonus": 17,
       "ppg": 6.33,
       "value": 11.18,
-      "selected_by": 35.1,
+      "selected_by": 35.2,
       "in_target_squad": true
     },
     {
@@ -3949,7 +3949,7 @@
       "web_name": "Evanilson",
       "team_short": "BOU",
       "position": "FWD",
-      "now_cost": 66,
+      "now_cost": 67,
       "points": 74,
       "games": 12,
       "minutes": 1011,
@@ -3957,7 +3957,7 @@
       "assists": 5,
       "bonus": 12,
       "ppg": 6.17,
-      "value": 11.21,
+      "value": 11.04,
       "selected_by": 29.3,
       "in_target_squad": true
     },
@@ -3985,7 +3985,7 @@
       "web_name": "Van Hecke",
       "team_short": "TOT",
       "position": "DEF",
-      "now_cost": 52,
+      "now_cost": 53,
       "points": 70,
       "games": 12,
       "minutes": 1080,
@@ -3993,8 +3993,8 @@
       "assists": 0,
       "bonus": 7,
       "ppg": 5.83,
-      "value": 13.46,
-      "selected_by": 22.4,
+      "value": 13.21,
+      "selected_by": 22.5,
       "in_target_squad": true
     },
     {
@@ -4012,7 +4012,7 @@
       "bonus": 16,
       "ppg": 5.67,
       "value": 7.23,
-      "selected_by": 29.6,
+      "selected_by": 29.7,
       "in_target_squad": true
     },
     {
@@ -4048,7 +4048,7 @@
       "bonus": 8,
       "ppg": 5.58,
       "value": 8.82,
-      "selected_by": 19.5,
+      "selected_by": 19.8,
       "in_target_squad": true
     },
     {
@@ -4120,7 +4120,7 @@
       "bonus": 11,
       "ppg": 5.25,
       "value": 11.45,
-      "selected_by": 2.6,
+      "selected_by": 2.7,
       "in_target_squad": false
     },
     {
@@ -4210,7 +4210,7 @@
       "bonus": 5,
       "ppg": 5.0,
       "value": 10.0,
-      "selected_by": 6.0,
+      "selected_by": 6.1,
       "in_target_squad": false
     },
     {
@@ -4246,7 +4246,7 @@
       "bonus": 9,
       "ppg": 5.0,
       "value": 12.77,
-      "selected_by": 14.3,
+      "selected_by": 14.2,
       "in_target_squad": false
     },
     {
@@ -4300,7 +4300,7 @@
       "bonus": 3,
       "ppg": 4.92,
       "value": 7.11,
-      "selected_by": 54.0,
+      "selected_by": 53.9,
       "in_target_squad": false
     },
     {
@@ -4408,7 +4408,7 @@
       "bonus": 8,
       "ppg": 4.75,
       "value": 11.18,
-      "selected_by": 14.9,
+      "selected_by": 15.0,
       "in_target_squad": false
     }
   ],
