@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T13:11:11.304458+00:00",
+  "generated_at": "2026-12-03T07:54:38.330708+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-02T13:08:51.269368+00:00",
-    "average_squad_value": 993,
+    "last_fetch": "2026-12-03T07:51:37.331984+00:00",
+    "average_squad_value": 992,
     "current_gw": {
       "id": 13,
       "name": "Gameweek 13"
@@ -14,34 +14,46 @@
       "deadline_time": "2026-12-05T11:00:00Z"
     },
     "data_health": {
-      "players_tracked": 675,
+      "players_tracked": 677,
       "players_disagreeing": 0,
       "latest_gw_on_file": 13,
-      "latest_result": "2026-12-01T20:00:00+00:00",
+      "latest_result": "2026-12-02T20:15:00+00:00",
       "gameweek_in_progress": {
         "id": 13,
         "name": "Gameweek 13",
-        "matches_played": 1,
-        "matches_started": 1,
+        "matches_played": 9,
+        "matches_started": 9,
         "matches_total": 10
       },
       "bonus_pending": null
     }
   },
   "squad": {
-    "total_cost": 998,
-    "projected_points": 59.7,
+    "total_cost": 1000,
+    "projected_points": 57.72,
     "formation": "3-5-2",
     "picks": [
       {
-        "player_id": 31,
-        "web_name": "Konsa",
+        "player_id": 4,
+        "web_name": "Gabriel",
         "team_id": 1,
         "team_short": "ARS",
         "position": "DEF",
+        "now_cost": 81,
+        "projected_points": 3.773,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 28,
+        "web_name": "Martinez",
+        "team_id": 6,
+        "team_short": "CHE",
+        "position": "GK",
         "now_cost": 49,
-        "projected_points": 3.448,
-        "is_starter": false,
+        "projected_points": 4.047,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -52,7 +64,7 @@
         "team_short": "AVL",
         "position": "DEF",
         "now_cost": 44,
-        "projected_points": 3.736,
+        "projected_points": 3.426,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -63,20 +75,20 @@
         "team_id": 6,
         "team_short": "CHE",
         "position": "MID",
-        "now_cost": 82,
-        "projected_points": 5.043,
+        "now_cost": 81,
+        "projected_points": 4.808,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
       {
-        "player_id": 60,
-        "web_name": "Hill",
-        "team_id": 3,
-        "team_short": "BOU",
-        "position": "DEF",
-        "now_cost": 57,
-        "projected_points": 3.558,
+        "player_id": 45,
+        "web_name": "McGinn",
+        "team_id": 2,
+        "team_short": "AVL",
+        "position": "MID",
+        "now_cost": 55,
+        "projected_points": 4.607,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -88,7 +100,7 @@
         "team_short": "BOU",
         "position": "MID",
         "now_cost": 69,
-        "projected_points": 5.599,
+        "projected_points": 5.378,
         "is_starter": true,
         "is_captain": false,
         "is_vice": true
@@ -100,7 +112,7 @@
         "team_short": "BOU",
         "position": "FWD",
         "now_cost": 67,
-        "projected_points": 5.577,
+        "projected_points": 5.372,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -112,8 +124,8 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 56,
-        "projected_points": 3.487,
-        "is_starter": true,
+        "projected_points": 3.349,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -123,8 +135,8 @@
         "team_id": 6,
         "team_short": "CHE",
         "position": "MID",
-        "now_cost": 97,
-        "projected_points": 5.438,
+        "now_cost": 96,
+        "projected_points": 5.284,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -135,20 +147,20 @@
         "team_id": 2,
         "team_short": "AVL",
         "position": "FWD",
-        "now_cost": 73,
-        "projected_points": 5.093,
+        "now_cost": 72,
+        "projected_points": 4.72,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
       {
-        "player_id": 332,
-        "web_name": "Justin",
+        "player_id": 334,
+        "web_name": "Muharemovi\u0107",
         "team_id": 13,
         "team_short": "LEE",
         "position": "DEF",
-        "now_cost": 46,
-        "projected_points": 3.439,
+        "now_cost": 52,
+        "projected_points": 3.326,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -160,19 +172,7 @@
         "team_short": "LEE",
         "position": "FWD",
         "now_cost": 61,
-        "projected_points": 4.537,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 384,
-        "web_name": "Donnarumma",
-        "team_id": 15,
-        "team_short": "MCI",
-        "position": "GK",
-        "now_cost": 54,
-        "projected_points": 3.597,
+        "projected_points": 4.18,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -184,21 +184,9 @@
         "team_short": "MUN",
         "position": "MID",
         "now_cost": 116,
-        "projected_points": 6.838,
+        "projected_points": 6.404,
         "is_starter": true,
         "is_captain": true,
-        "is_vice": false
-      },
-      {
-        "player_id": 427,
-        "web_name": "Mbeumo",
-        "team_id": 16,
-        "team_short": "MUN",
-        "position": "MID",
-        "now_cost": 77,
-        "projected_points": 4.896,
-        "is_starter": true,
-        "is_captain": false,
         "is_vice": false
       },
       {
@@ -208,7 +196,19 @@
         "team_short": "NFO",
         "position": "GK",
         "now_cost": 50,
-        "projected_points": 3.601,
+        "projected_points": 3.837,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 566,
+        "web_name": "Silva",
+        "team_id": 3,
+        "team_short": "BOU",
+        "position": "DEF",
+        "now_cost": 51,
+        "projected_points": 3.492,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
