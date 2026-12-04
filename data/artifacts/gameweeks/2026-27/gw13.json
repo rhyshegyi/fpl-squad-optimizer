@@ -14,7 +14,7 @@
   "name": "Gameweek 13",
   "deadline": "2026-12-01T18:30:00Z",
   "frozen_at": "2026-12-01T05:56:13.439066+00:00",
-  "scored_at": null,
+  "scored_at": "2026-12-04T15:07:55.700557+00:00",
   "squad": {
     "total_cost": 1000,
     "projected_points": 60.04,
@@ -5602,6 +5602,158 @@
       "position": "MID",
       "now_cost": 45,
       "projected": 0.084
+    }
+  ],
+  "settled_at": "2026-12-04T15:07:55.700557+00:00",
+  "result": {
+    "points": 46,
+    "starter_points": 44,
+    "captain_id": 154,
+    "captain_points": 2,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 6,
+    "fpl_average": 43,
+    "fpl_highest": 111,
+    "scores_final": true
+  },
+  "accuracy": {
+    "players_appeared": 307,
+    "mae": 1.818,
+    "rmse": 2.686,
+    "bias": 0.758,
+    "spearman": 0.2476
+  },
+  "misses": [
+    {
+      "web_name": "Palmer",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 6.815,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "B.Fernandes",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 5.136,
+      "actual": 1,
+      "minutes": 90
+    },
+    {
+      "web_name": "Isak",
+      "team_short": "LIV",
+      "position": "FWD",
+      "projected": 5.685,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Tavernier",
+      "team_short": "BOU",
+      "position": "MID",
+      "projected": 4.643,
+      "actual": 1,
+      "minutes": 28
+    },
+    {
+      "web_name": "Van Hecke",
+      "team_short": "TOT",
+      "position": "DEF",
+      "projected": 3.297,
+      "actual": 0,
+      "minutes": 45
+    },
+    {
+      "web_name": "Rogers",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 5.205,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Kudus",
+      "team_short": "TOT",
+      "position": "MID",
+      "projected": 4.122,
+      "actual": 1,
+      "minutes": 45
+    },
+    {
+      "web_name": "Delap",
+      "team_short": "NFO",
+      "position": "FWD",
+      "projected": 2.992,
+      "actual": 0,
+      "minutes": 59
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Barnes",
+      "team_short": "NEW",
+      "position": "MID",
+      "projected": 4.025,
+      "actual": 15,
+      "minutes": 90
+    },
+    {
+      "web_name": "Thomas-Asante",
+      "team_short": "COV",
+      "position": "FWD",
+      "projected": 2.117,
+      "actual": 13,
+      "minutes": 90
+    },
+    {
+      "web_name": "F.Kad\u0131o\u011flu",
+      "team_short": "BHA",
+      "position": "DEF",
+      "projected": 0.935,
+      "actual": 10,
+      "minutes": 90
+    },
+    {
+      "web_name": "Yates",
+      "team_short": "NFO",
+      "position": "MID",
+      "projected": 1.283,
+      "actual": 10,
+      "minutes": 81
+    },
+    {
+      "web_name": "Enzo",
+      "team_short": "MCI",
+      "position": "MID",
+      "projected": 2.432,
+      "actual": 11,
+      "minutes": 81
+    },
+    {
+      "web_name": "O'Brien",
+      "team_short": "EVE",
+      "position": "DEF",
+      "projected": 1.842,
+      "actual": 10,
+      "minutes": 81
+    },
+    {
+      "web_name": "White",
+      "team_short": "ARS",
+      "position": "DEF",
+      "projected": 0.784,
+      "actual": 8,
+      "minutes": 60
+    },
+    {
+      "web_name": "O.Dango",
+      "team_short": "BRE",
+      "position": "MID",
+      "projected": 2.857,
+      "actual": 10,
+      "minutes": 90
     }
   ]
 }
