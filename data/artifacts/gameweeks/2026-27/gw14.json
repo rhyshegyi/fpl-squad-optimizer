@@ -14,7 +14,7 @@
   "name": "Gameweek 14",
   "deadline": "2026-12-05T11:00:00Z",
   "frozen_at": "2026-12-04T22:41:00.380720+00:00",
-  "scored_at": null,
+  "scored_at": "2026-12-06T22:28:37.124794+00:00",
   "squad": {
     "total_cost": 999,
     "projected_points": 61.59,
@@ -5618,6 +5618,157 @@
       "position": "DEF",
       "now_cost": 40,
       "projected": 0.07
+    }
+  ],
+  "result": {
+    "points": 69,
+    "starter_points": 53,
+    "captain_id": 426,
+    "captain_points": 16,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 17,
+    "fpl_average": 45,
+    "fpl_highest": 122,
+    "scores_final": false
+  },
+  "accuracy": {
+    "players_appeared": 309,
+    "mae": 2.008,
+    "rmse": 3.053,
+    "bias": 0.712,
+    "spearman": 0.2657
+  },
+  "misses": [
+    {
+      "web_name": "Barcola",
+      "team_short": "LIV",
+      "position": "MID",
+      "projected": 2.994,
+      "actual": -2,
+      "minutes": 59
+    },
+    {
+      "web_name": "N.Jackson",
+      "team_short": "AVL",
+      "position": "FWD",
+      "projected": 4.752,
+      "actual": 1,
+      "minutes": 59
+    },
+    {
+      "web_name": "Mbeumo",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 5.561,
+      "actual": 2,
+      "minutes": 75
+    },
+    {
+      "web_name": "Tavernier",
+      "team_short": "BOU",
+      "position": "MID",
+      "projected": 5.412,
+      "actual": 2,
+      "minutes": 75
+    },
+    {
+      "web_name": "Evanilson",
+      "team_short": "BOU",
+      "position": "FWD",
+      "projected": 5.372,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Maatsen",
+      "team_short": "AVL",
+      "position": "DEF",
+      "projected": 3.358,
+      "actual": 0,
+      "minutes": 90
+    },
+    {
+      "web_name": "Dedi\u0107",
+      "team_short": "NEW",
+      "position": "DEF",
+      "projected": 1.272,
+      "actual": -2,
+      "minutes": 29
+    },
+    {
+      "web_name": "Rogers",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 6.213,
+      "actual": 3,
+      "minutes": 90
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Caicedo",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 2.103,
+      "actual": 16,
+      "minutes": 90
+    },
+    {
+      "web_name": "Cunha",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 2.125,
+      "actual": 14,
+      "minutes": 68
+    },
+    {
+      "web_name": "Hume",
+      "team_short": "SUN",
+      "position": "DEF",
+      "projected": 2.378,
+      "actual": 14,
+      "minutes": 90
+    },
+    {
+      "web_name": "Mateta",
+      "team_short": "CRY",
+      "position": "FWD",
+      "projected": 1.708,
+      "actual": 13,
+      "minutes": 77
+    },
+    {
+      "web_name": "Yeremy",
+      "team_short": "CRY",
+      "position": "MID",
+      "projected": 2.407,
+      "actual": 12,
+      "minutes": 76
+    },
+    {
+      "web_name": "B.Fernandes",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 6.493,
+      "actual": 16,
+      "minutes": 90
+    },
+    {
+      "web_name": "O'Reilly",
+      "team_short": "MCI",
+      "position": "DEF",
+      "projected": 2.051,
+      "actual": 11,
+      "minutes": 76
+    },
+    {
+      "web_name": "Calvert-Lewin",
+      "team_short": "LEE",
+      "position": "FWD",
+      "projected": 4.18,
+      "actual": 13,
+      "minutes": 90
     }
   ]
 }
