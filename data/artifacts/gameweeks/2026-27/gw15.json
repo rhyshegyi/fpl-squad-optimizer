@@ -13,25 +13,13 @@
   "average_squad_value": 992,
   "name": "Gameweek 15",
   "deadline": "2026-12-12T13:30:00Z",
-  "frozen_at": "2026-12-06T22:28:37.110844+00:00",
+  "frozen_at": "2026-12-07T01:23:32.814969+00:00",
   "scored_at": null,
   "squad": {
     "total_cost": 1000,
     "projected_points": 57.5,
     "formation": "3-5-2",
     "picks": [
-      {
-        "player_id": 34,
-        "web_name": "Pau",
-        "team_id": 2,
-        "team_short": "AVL",
-        "position": "DEF",
-        "now_cost": 44,
-        "projected_points": 3.056,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
       {
         "player_id": 87,
         "web_name": "Ajer",
@@ -98,7 +86,7 @@
         "team_id": 14,
         "team_short": "LIV",
         "position": "MID",
-        "now_cost": 79,
+        "now_cost": 80,
         "projected_points": 5.34,
         "is_starter": true,
         "is_captain": false,
@@ -122,7 +110,7 @@
         "team_id": 14,
         "team_short": "LIV",
         "position": "FWD",
-        "now_cost": 95,
+        "now_cost": 94,
         "projected_points": 5.327,
         "is_starter": true,
         "is_captain": false,
@@ -146,7 +134,7 @@
         "team_id": 15,
         "team_short": "MCI",
         "position": "FWD",
-        "now_cost": 157,
+        "now_cost": 158,
         "projected_points": 5.795,
         "is_starter": true,
         "is_captain": true,
@@ -183,7 +171,19 @@
         "team_short": "TOT",
         "position": "GK",
         "now_cost": 45,
-        "projected_points": 3.3,
+        "projected_points": 3.314,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 502,
+        "web_name": "Robertson",
+        "team_id": 19,
+        "team_short": "TOT",
+        "position": "DEF",
+        "now_cost": 43,
+        "projected_points": 2.885,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -305,7 +305,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 74,
-      "projected": 2.443
+      "projected": 2.433
     },
     {
       "player_id": 14,
@@ -401,7 +401,7 @@
       "team_short": "ARS",
       "position": "FWD",
       "now_cost": 69,
-      "projected": 2.427
+      "projected": 2.477
     },
     {
       "player_id": 26,
@@ -560,8 +560,8 @@
       "web_name": "McGinn",
       "team_short": "AVL",
       "position": "MID",
-      "now_cost": 55,
-      "projected": 3.829
+      "now_cost": 54,
+      "projected": 3.716
     },
     {
       "player_id": 46,
@@ -768,8 +768,8 @@
       "web_name": "Cook",
       "team_short": "BOU",
       "position": "MID",
-      "now_cost": 49,
-      "projected": 0.919
+      "now_cost": 48,
+      "projected": 0.887
     },
     {
       "player_id": 72,
@@ -944,8 +944,8 @@
       "web_name": "Schuster",
       "team_short": "BRE",
       "position": "DEF",
-      "now_cost": 44,
-      "projected": 0.291
+      "now_cost": 43,
+      "projected": 0.287
     },
     {
       "player_id": 94,
@@ -1528,7 +1528,7 @@
       "web_name": "N.Jackson",
       "team_short": "AVL",
       "position": "FWD",
-      "now_cost": 72,
+      "now_cost": 71,
       "projected": 3.331
     },
     {
@@ -2896,8 +2896,8 @@
       "web_name": "Aaronson",
       "team_short": "LEE",
       "position": "MID",
-      "now_cost": 52,
-      "projected": 1.302
+      "now_cost": 51,
+      "projected": 1.29
     },
     {
       "player_id": 338,
@@ -2968,8 +2968,8 @@
       "web_name": "Calvert-Lewin",
       "team_short": "LEE",
       "position": "FWD",
-      "now_cost": 62,
-      "projected": 2.856
+      "now_cost": 63,
+      "projected": 2.872
     },
     {
       "player_id": 347,
@@ -3128,7 +3128,7 @@
       "web_name": "Wirtz",
       "team_short": "LIV",
       "position": "MID",
-      "now_cost": 79,
+      "now_cost": 80,
       "projected": 5.34
     },
     {
@@ -3232,7 +3232,7 @@
       "web_name": "Isak",
       "team_short": "LIV",
       "position": "FWD",
-      "now_cost": 95,
+      "now_cost": 94,
       "projected": 5.327
     },
     {
@@ -3392,7 +3392,7 @@
       "web_name": "Cherki",
       "team_short": "MCI",
       "position": "MID",
-      "now_cost": 76,
+      "now_cost": 75,
       "projected": 1.62
     },
     {
@@ -3488,7 +3488,7 @@
       "web_name": "Haaland",
       "team_short": "MCI",
       "position": "FWD",
-      "now_cost": 157,
+      "now_cost": 158,
       "projected": 5.795
     },
     {
@@ -3840,8 +3840,8 @@
       "web_name": "Tonali",
       "team_short": "TOT",
       "position": "MID",
-      "now_cost": 53,
-      "projected": 2.96
+      "now_cost": 52,
+      "projected": 3.0
     },
     {
       "player_id": 456,
@@ -4096,7 +4096,7 @@
       "web_name": "Dominguez",
       "team_short": "NFO",
       "position": "MID",
-      "now_cost": 48,
+      "now_cost": 47,
       "projected": 0.0
     },
     {
@@ -4169,7 +4169,7 @@
       "team_short": "TOT",
       "position": "GK",
       "now_cost": 45,
-      "projected": 3.3
+      "projected": 3.314
     },
     {
       "player_id": 497,
@@ -4217,7 +4217,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 43,
-      "projected": 2.889
+      "projected": 2.885
     },
     {
       "player_id": 503,
@@ -4297,7 +4297,7 @@
       "team_short": "TOT",
       "position": "MID",
       "now_cost": 65,
-      "projected": 2.972
+      "projected": 2.977
     },
     {
       "player_id": 513,
@@ -4321,7 +4321,7 @@
       "team_short": "TOT",
       "position": "MID",
       "now_cost": 62,
-      "projected": 2.313
+      "projected": 2.29
     },
     {
       "player_id": 516,
@@ -4409,7 +4409,7 @@
       "team_short": "TOT",
       "position": "FWD",
       "now_cost": 58,
-      "projected": 2.589
+      "projected": 2.493
     },
     {
       "player_id": 527,
@@ -4720,8 +4720,8 @@
       "web_name": "M.Sangar\u00e9",
       "team_short": "BRE",
       "position": "MID",
-      "now_cost": 53,
-      "projected": 1.894
+      "now_cost": 52,
+      "projected": 1.88
     },
     {
       "player_id": 566,
@@ -4784,7 +4784,7 @@
       "web_name": "Sanchez",
       "team_short": "BOU",
       "position": "DEF",
-      "now_cost": 44,
+      "now_cost": 43,
       "projected": 0.0
     },
     {

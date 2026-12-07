@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T22:28:05.805881+00:00",
+  "generated_at": "2026-12-07T01:23:01.292892+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-06T22:24:11.720253+00:00",
+    "last_fetch": "2026-12-07T01:19:09.193259+00:00",
     "average_squad_value": 992,
     "current_gw": {
       "id": 14,
@@ -30,18 +30,6 @@
     "projected_points": 57.5,
     "formation": "3-5-2",
     "picks": [
-      {
-        "player_id": 34,
-        "web_name": "Pau",
-        "team_id": 2,
-        "team_short": "AVL",
-        "position": "DEF",
-        "now_cost": 44,
-        "projected_points": 3.056,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
       {
         "player_id": 87,
         "web_name": "Ajer",
@@ -108,7 +96,7 @@
         "team_id": 14,
         "team_short": "LIV",
         "position": "MID",
-        "now_cost": 79,
+        "now_cost": 80,
         "projected_points": 5.34,
         "is_starter": true,
         "is_captain": false,
@@ -132,7 +120,7 @@
         "team_id": 14,
         "team_short": "LIV",
         "position": "FWD",
-        "now_cost": 95,
+        "now_cost": 94,
         "projected_points": 5.327,
         "is_starter": true,
         "is_captain": false,
@@ -156,7 +144,7 @@
         "team_id": 15,
         "team_short": "MCI",
         "position": "FWD",
-        "now_cost": 157,
+        "now_cost": 158,
         "projected_points": 5.795,
         "is_starter": true,
         "is_captain": true,
@@ -193,7 +181,19 @@
         "team_short": "TOT",
         "position": "GK",
         "now_cost": 45,
-        "projected_points": 3.3,
+        "projected_points": 3.314,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 502,
+        "web_name": "Robertson",
+        "team_id": 19,
+        "team_short": "TOT",
+        "position": "DEF",
+        "now_cost": 43,
+        "projected_points": 2.885,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
