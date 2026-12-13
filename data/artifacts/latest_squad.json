@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T22:31:42.231503+00:00",
+  "generated_at": "2026-12-13T06:03:47.437621+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-12T22:30:00.120252+00:00",
+    "last_fetch": "2026-12-13T06:00:00.204125+00:00",
     "average_squad_value": 992,
     "current_gw": {
       "id": 15,
@@ -51,7 +51,7 @@
         "team_id": 3,
         "team_short": "BOU",
         "position": "FWD",
-        "now_cost": 68,
+        "now_cost": 67,
         "projected_points": 5.351,
         "is_starter": true,
         "is_captain": false,
@@ -102,18 +102,6 @@
         "now_cost": 95,
         "projected_points": 5.503,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 259,
-        "web_name": "Diop",
-        "team_id": 12,
-        "team_short": "IPS",
-        "position": "DEF",
-        "now_cost": 38,
-        "projected_points": 1.294,
-        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -209,6 +197,18 @@
         "position": "DEF",
         "now_cost": 41,
         "projected_points": 2.912,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 539,
+        "web_name": "O'Nien",
+        "team_id": 20,
+        "team_short": "SUN",
+        "position": "DEF",
+        "now_cost": 39,
+        "projected_points": 2.345,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false

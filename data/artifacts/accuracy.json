@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:31:54.839118+00:00",
+  "generated_at": "2026-12-13T06:04:18.372246+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 11,
@@ -4690,7 +4690,7 @@
           "team_id": 3,
           "team_short": "BOU",
           "position": "FWD",
-          "now_cost": 68,
+          "now_cost": 67,
           "projected_points": 5.351,
           "is_starter": true,
           "is_captain": false,
@@ -4741,18 +4741,6 @@
           "now_cost": 95,
           "projected_points": 5.503,
           "is_starter": true,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
-          "player_id": 259,
-          "web_name": "Diop",
-          "team_id": 12,
-          "team_short": "IPS",
-          "position": "DEF",
-          "now_cost": 38,
-          "projected_points": 1.294,
-          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
@@ -4848,6 +4836,18 @@
           "position": "DEF",
           "now_cost": 41,
           "projected_points": 2.912,
+          "is_starter": false,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 539,
+          "web_name": "O'Nien",
+          "team_id": 20,
+          "team_short": "SUN",
+          "position": "DEF",
+          "now_cost": 39,
+          "projected_points": 2.345,
           "is_starter": false,
           "is_captain": false,
           "is_vice": false
@@ -4966,7 +4966,7 @@
       "web_name": "Gabriel",
       "team_short": "ARS",
       "position": "DEF",
-      "now_cost": 82,
+      "now_cost": 83,
       "points": 80,
       "games": 14,
       "minutes": 1260,
@@ -4974,7 +4974,7 @@
       "assists": 0,
       "bonus": 7,
       "ppg": 5.71,
-      "value": 9.76,
+      "value": 9.64,
       "selected_by": 29.2,
       "in_target_squad": true
     },
@@ -5002,7 +5002,7 @@
       "web_name": "Barnes",
       "team_short": "NEW",
       "position": "MID",
-      "now_cost": 64,
+      "now_cost": 65,
       "points": 80,
       "games": 15,
       "minutes": 1321,
@@ -5010,7 +5010,7 @@
       "assists": 3,
       "bonus": 8,
       "ppg": 5.33,
-      "value": 12.5,
+      "value": 12.31,
       "selected_by": 24.5,
       "in_target_squad": false
     },
@@ -5020,7 +5020,7 @@
       "web_name": "Tavernier",
       "team_short": "BOU",
       "position": "MID",
-      "now_cost": 70,
+      "now_cost": 69,
       "points": 79,
       "games": 14,
       "minutes": 1123,
@@ -5028,8 +5028,8 @@
       "assists": 1,
       "bonus": 17,
       "ppg": 5.64,
-      "value": 11.29,
-      "selected_by": 36.5,
+      "value": 11.45,
+      "selected_by": 36.6,
       "in_target_squad": true
     },
     {
@@ -5056,7 +5056,7 @@
       "web_name": "Evanilson",
       "team_short": "BOU",
       "position": "FWD",
-      "now_cost": 68,
+      "now_cost": 67,
       "points": 78,
       "games": 14,
       "minutes": 1179,
@@ -5064,7 +5064,7 @@
       "assists": 5,
       "bonus": 12,
       "ppg": 5.57,
-      "value": 11.47,
+      "value": 11.64,
       "selected_by": 30.6,
       "in_target_squad": true
     },
@@ -5102,7 +5102,7 @@
       "ppg": 5.0,
       "value": 15.31,
       "selected_by": 11.6,
-      "in_target_squad": true
+      "in_target_squad": false
     },
     {
       "rank": 14,
@@ -5119,7 +5119,7 @@
       "bonus": 16,
       "ppg": 4.93,
       "value": 7.87,
-      "selected_by": 28.4,
+      "selected_by": 28.3,
       "in_target_squad": false
     },
     {
@@ -5138,7 +5138,7 @@
       "ppg": 5.29,
       "value": 15.74,
       "selected_by": 14.3,
-      "in_target_squad": true
+      "in_target_squad": false
     },
     {
       "rank": 16,
@@ -5160,24 +5160,6 @@
     },
     {
       "rank": 17,
-      "player_id": 156,
-      "web_name": "Neto",
-      "team_short": "CHE",
-      "position": "MID",
-      "now_cost": 65,
-      "points": 72,
-      "games": 15,
-      "minutes": 1116,
-      "goals": 3,
-      "assists": 6,
-      "bonus": 10,
-      "ppg": 4.8,
-      "value": 11.08,
-      "selected_by": 4.0,
-      "in_target_squad": false
-    },
-    {
-      "rank": 18,
       "player_id": 86,
       "web_name": "Lewis-Potter",
       "team_short": "BRE",
@@ -5191,11 +5173,11 @@
       "bonus": 10,
       "ppg": 4.8,
       "value": 12.86,
-      "selected_by": 2.7,
+      "selected_by": 2.8,
       "in_target_squad": true
     },
     {
-      "rank": 19,
+      "rank": 18,
       "player_id": 249,
       "web_name": "Barry",
       "team_short": "EVE",
@@ -5213,7 +5195,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 20,
+      "rank": 19,
       "player_id": 112,
       "web_name": "Van Hecke",
       "team_short": "TOT",
@@ -5231,7 +5213,7 @@
       "in_target_squad": false
     },
     {
-      "rank": 21,
+      "rank": 20,
       "player_id": 346,
       "web_name": "Calvert-Lewin",
       "team_short": "LEE",
@@ -5246,6 +5228,24 @@
       "ppg": 4.8,
       "value": 11.43,
       "selected_by": 25.7,
+      "in_target_squad": false
+    },
+    {
+      "rank": 21,
+      "player_id": 156,
+      "web_name": "Neto",
+      "team_short": "CHE",
+      "position": "MID",
+      "now_cost": 65,
+      "points": 71,
+      "games": 15,
+      "minutes": 1116,
+      "goals": 3,
+      "assists": 6,
+      "bonus": 9,
+      "ppg": 4.73,
+      "value": 10.92,
+      "selected_by": 4.0,
       "in_target_squad": false
     },
     {
@@ -5344,7 +5344,7 @@
       "web_name": "B.Fernandes",
       "team_short": "MUN",
       "position": "MID",
-      "now_cost": 116,
+      "now_cost": 117,
       "points": 68,
       "games": 14,
       "minutes": 1170,
@@ -5352,7 +5352,7 @@
       "assists": 4,
       "bonus": 6,
       "ppg": 4.86,
-      "value": 5.86,
+      "value": 5.81,
       "selected_by": 21.4,
       "in_target_squad": false
     },
