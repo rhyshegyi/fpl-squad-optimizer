@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T06:03:47.437621+00:00",
+  "generated_at": "2026-12-13T21:59:58.347103+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-13T06:00:00.204125+00:00",
+    "last_fetch": "2026-12-13T21:57:43.199365+00:00",
     "average_squad_value": 992,
     "current_gw": {
       "id": 15,
@@ -14,15 +14,15 @@
       "deadline_time": "2026-12-19T11:00:00Z"
     },
     "data_health": {
-      "players_tracked": 682,
-      "players_disagreeing": 0,
+      "players_tracked": 683,
+      "players_disagreeing": 1,
       "latest_gw_on_file": 15,
-      "latest_result": "2026-12-12T17:30:00+00:00",
+      "latest_result": "2026-12-13T19:00:00+00:00",
       "gameweek_in_progress": {
         "id": 15,
         "name": "Gameweek 15",
-        "matches_played": 4,
-        "matches_started": 4,
+        "matches_played": 9,
+        "matches_started": 9,
         "matches_total": 10
       },
       "bonus_pending": null
@@ -30,7 +30,7 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 63.1,
+    "projected_points": 60.68,
     "formation": "3-5-2",
     "picks": [
       {
@@ -43,6 +43,18 @@
         "projected_points": 5.614,
         "is_starter": true,
         "is_captain": false,
+        "is_vice": true
+      },
+      {
+        "player_id": 57,
+        "web_name": "Petrovi\u0107",
+        "team_id": 3,
+        "team_short": "BOU",
+        "position": "GK",
+        "now_cost": 45,
+        "projected_points": 3.371,
+        "is_starter": false,
+        "is_captain": false,
         "is_vice": false
       },
       {
@@ -52,7 +64,7 @@
         "team_short": "BOU",
         "position": "FWD",
         "now_cost": 67,
-        "projected_points": 5.351,
+        "projected_points": 5.016,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -64,7 +76,7 @@
         "team_short": "BHA",
         "position": "GK",
         "now_cost": 49,
-        "projected_points": 4.715,
+        "projected_points": 4.747,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -76,21 +88,21 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 57,
-        "projected_points": 5.553,
+        "projected_points": 5.014,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
       {
-        "player_id": 124,
-        "web_name": "Gro\u00df",
+        "player_id": 127,
+        "web_name": "Gomez",
         "team_id": 5,
         "team_short": "BHA",
         "position": "MID",
-        "now_cost": 63,
-        "projected_points": 6.203,
+        "now_cost": 50,
+        "projected_points": 5.001,
         "is_starter": true,
-        "is_captain": true,
+        "is_captain": false,
         "is_vice": false
       },
       {
@@ -106,13 +118,25 @@
         "is_vice": false
       },
       {
-        "player_id": 272,
-        "web_name": "Kusi-Asare",
-        "team_id": 10,
-        "team_short": "FUL",
+        "player_id": 173,
+        "web_name": "Thomas",
+        "team_id": 7,
+        "team_short": "COV",
+        "position": "DEF",
+        "now_cost": 39,
+        "projected_points": 1.508,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 194,
+        "web_name": "Thomas-Asante",
+        "team_id": 7,
+        "team_short": "COV",
         "position": "FWD",
-        "now_cost": 42,
-        "projected_points": 0.048,
+        "now_cost": 50,
+        "projected_points": 2.814,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -162,8 +186,8 @@
         "now_cost": 158,
         "projected_points": 6.08,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": true
+        "is_captain": true,
+        "is_vice": false
       },
       {
         "player_id": 480,
@@ -172,32 +196,8 @@
         "team_short": "NFO",
         "position": "MID",
         "now_cost": 80,
-        "projected_points": 5.409,
+        "projected_points": 5.16,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 497,
-        "web_name": "Dubravka",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "GK",
-        "now_cost": 38,
-        "projected_points": 0.079,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 534,
-        "web_name": "Hume",
-        "team_id": 20,
-        "team_short": "SUN",
-        "position": "DEF",
-        "now_cost": 41,
-        "projected_points": 2.912,
-        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -208,7 +208,7 @@
         "team_short": "SUN",
         "position": "DEF",
         "now_cost": 39,
-        "projected_points": 2.345,
+        "projected_points": 2.518,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
