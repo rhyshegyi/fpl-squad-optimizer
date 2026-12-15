@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T02:16:36.924494+00:00",
+  "generated_at": "2026-12-15T12:06:28.422013+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-15T02:14:03.631402+00:00",
+    "last_fetch": "2026-12-15T12:04:47.035713+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 15,
@@ -26,18 +26,18 @@
     }
   },
   "squad": {
-    "total_cost": 1000,
-    "projected_points": 60.53,
+    "total_cost": 998,
+    "projected_points": 63.4,
     "formation": "3-5-2",
     "picks": [
       {
-        "player_id": 40,
-        "web_name": "Rogers",
-        "team_id": 6,
-        "team_short": "CHE",
+        "player_id": 15,
+        "web_name": "\u00d8degaard",
+        "team_id": 1,
+        "team_short": "ARS",
         "position": "MID",
-        "now_cost": 80,
-        "projected_points": 5.316,
+        "now_cost": 66,
+        "projected_points": 5.243,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -49,8 +49,20 @@
         "team_short": "BOU",
         "position": "GK",
         "now_cost": 45,
-        "projected_points": 3.44,
+        "projected_points": 3.361,
         "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 68,
+        "web_name": "Tavernier",
+        "team_id": 3,
+        "team_short": "BOU",
+        "position": "MID",
+        "now_cost": 69,
+        "projected_points": 4.82,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -61,7 +73,7 @@
         "team_short": "BOU",
         "position": "FWD",
         "now_cost": 67,
-        "projected_points": 5.104,
+        "projected_points": 5.157,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -73,7 +85,7 @@
         "team_short": "BHA",
         "position": "GK",
         "now_cost": 49,
-        "projected_points": 4.776,
+        "projected_points": 4.729,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -85,19 +97,19 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 57,
-        "projected_points": 5.14,
+        "projected_points": 6.031,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": false
+        "is_vice": true
       },
       {
-        "player_id": 127,
-        "web_name": "Gomez",
+        "player_id": 124,
+        "web_name": "Gro\u00df",
         "team_id": 5,
         "team_short": "BHA",
         "position": "MID",
-        "now_cost": 50,
-        "projected_points": 5.117,
+        "now_cost": 63,
+        "projected_points": 5.888,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -109,10 +121,10 @@
         "team_short": "CHE",
         "position": "MID",
         "now_cost": 95,
-        "projected_points": 5.321,
+        "projected_points": 5.765,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": true
+        "is_vice": false
       },
       {
         "player_id": 249,
@@ -127,25 +139,13 @@
         "is_vice": false
       },
       {
-        "player_id": 330,
-        "web_name": "Bogle",
-        "team_id": 13,
-        "team_short": "LEE",
-        "position": "DEF",
-        "now_cost": 49,
-        "projected_points": 3.62,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 362,
         "web_name": "Jacquet",
         "team_id": 14,
         "team_short": "LIV",
         "position": "DEF",
         "now_cost": 52,
-        "projected_points": 3.718,
+        "projected_points": 3.736,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -157,7 +157,19 @@
         "team_short": "LIV",
         "position": "MID",
         "now_cost": 81,
-        "projected_points": 5.251,
+        "projected_points": 5.73,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 388,
+        "web_name": "Gu\u00e9hi",
+        "team_id": 15,
+        "team_short": "MCI",
+        "position": "DEF",
+        "now_cost": 59,
+        "projected_points": 3.814,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -169,21 +181,9 @@
         "team_short": "MCI",
         "position": "FWD",
         "now_cost": 158,
-        "projected_points": 6.054,
+        "projected_points": 6.243,
         "is_starter": true,
         "is_captain": true,
-        "is_vice": false
-      },
-      {
-        "player_id": 480,
-        "web_name": "Gibbs-White",
-        "team_id": 18,
-        "team_short": "NFO",
-        "position": "MID",
-        "now_cost": 80,
-        "projected_points": 5.055,
-        "is_starter": true,
-        "is_captain": false,
         "is_vice": false
       },
       {
@@ -193,7 +193,7 @@
         "team_short": "SUN",
         "position": "DEF",
         "now_cost": 41,
-        "projected_points": 2.952,
+        "projected_points": 2.972,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -205,7 +205,7 @@
         "team_short": "SUN",
         "position": "DEF",
         "now_cost": 39,
-        "projected_points": 2.642,
+        "projected_points": 2.711,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
