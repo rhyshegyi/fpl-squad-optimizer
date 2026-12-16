@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T12:06:41.272438+00:00",
+  "generated_at": "2026-12-16T02:31:34.025791+00:00",
   "horizon": 6,
   "quality_weight": 0.7,
-  "budget_tenths": 993,
+  "budget_tenths": 992,
   "pipeline_state": {
-    "last_fetch": "2026-12-15T12:04:47.035713+00:00",
-    "average_squad_value": 993,
+    "last_fetch": "2026-12-16T02:28:59.610454+00:00",
+    "average_squad_value": 992,
     "current_gw": {
       "id": 15,
       "name": "Gameweek 15"
@@ -21,14 +21,11 @@
       "latest_gw_on_file": 15,
       "latest_result": "2026-12-14T20:00:00+00:00",
       "gameweek_in_progress": null,
-      "bonus_pending": {
-        "id": 15,
-        "name": "Gameweek 15"
-      }
+      "bonus_pending": null
     }
   },
   "squad": {
-    "total_cost": 993,
+    "total_cost": 991,
     "projected_points": 59.97,
     "formation": "3-4-3",
     "picks": [
@@ -177,13 +174,13 @@
         "is_vice": false
       },
       {
-        "player_id": 534,
-        "web_name": "Hume",
+        "player_id": 539,
+        "web_name": "O'Nien",
         "team_id": 20,
         "team_short": "SUN",
         "position": "DEF",
-        "now_cost": 41,
-        "projected_points": 3.509,
+        "now_cost": 39,
+        "projected_points": 3.455,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -3407,8 +3404,8 @@
       "team_id": 14,
       "team_short": "LIV",
       "position": "GK",
-      "now_cost": 40,
-      "projected_points": 0.035
+      "now_cost": 39,
+      "projected_points": 0.04
     },
     {
       "player_id": 356,
@@ -3579,7 +3576,7 @@
       "team_short": "LIV",
       "position": "MID",
       "now_cost": 48,
-      "projected_points": 0.054
+      "projected_points": 0.0
     },
     {
       "player_id": 375,
@@ -5837,8 +5834,8 @@
       "team_id": 13,
       "team_short": "LEE",
       "position": "GK",
-      "now_cost": 40,
-      "projected_points": 0.031
+      "now_cost": 39,
+      "projected_points": 0.039
     },
     {
       "player_id": 626,
@@ -6270,7 +6267,7 @@
       "team_short": "SUN",
       "position": "MID",
       "now_cost": 45,
-      "projected_points": 0.048
+      "projected_points": 0.0
     },
     {
       "player_id": 674,
