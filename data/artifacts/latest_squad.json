@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T12:34:53.091378+00:00",
+  "generated_at": "2026-12-19T19:12:29.497789+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-19T12:33:15.556583+00:00",
+    "last_fetch": "2026-12-19T19:10:02.385777+00:00",
     "average_squad_value": 993,
     "current_gw": {
       "id": 16,
@@ -15,14 +15,14 @@
     },
     "data_health": {
       "players_tracked": 683,
-      "players_disagreeing": 0,
-      "latest_gw_on_file": 15,
-      "latest_result": "2026-12-14T20:00:00+00:00",
+      "players_disagreeing": 24,
+      "latest_gw_on_file": 16,
+      "latest_result": "2026-12-19T15:00:00+00:00",
       "gameweek_in_progress": {
         "id": 16,
         "name": "Gameweek 16",
-        "matches_played": 0,
-        "matches_started": 0,
+        "matches_played": 4,
+        "matches_started": 5,
         "matches_total": 10
       },
       "bonus_pending": null
@@ -30,7 +30,7 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 58.08,
+    "projected_points": 58.2,
     "formation": "3-5-2",
     "picks": [
       {
@@ -124,7 +124,7 @@
         "team_short": "FUL",
         "position": "FWD",
         "now_cost": 53,
-        "projected_points": 3.559,
+        "projected_points": 3.605,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -136,10 +136,10 @@
         "team_short": "MCI",
         "position": "FWD",
         "now_cost": 158,
-        "projected_points": 5.62,
+        "projected_points": 5.738,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": false
+        "is_vice": true
       },
       {
         "player_id": 426,
@@ -163,7 +163,7 @@
         "projected_points": 5.622,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": true
+        "is_vice": false
       },
       {
         "player_id": 496,
@@ -208,7 +208,7 @@
         "team_short": "HUL",
         "position": "DEF",
         "now_cost": 41,
-        "projected_points": 2.865,
+        "projected_points": 2.753,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
