@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T19:28:26.259690+00:00",
+  "generated_at": "2026-12-20T22:36:47.309646+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-20T19:24:31.490476+00:00",
+    "last_fetch": "2026-12-20T22:35:13.387628+00:00",
     "average_squad_value": 995,
     "current_gw": {
       "id": 16,
@@ -14,7 +14,7 @@
       "deadline_time": "2026-12-26T11:00:00Z"
     },
     "data_health": {
-      "players_tracked": 683,
+      "players_tracked": 686,
       "players_disagreeing": 0,
       "latest_gw_on_file": 16,
       "latest_result": "2026-12-20T16:30:00+00:00",
@@ -30,7 +30,7 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 58.22,
+    "projected_points": 57.31,
     "formation": "3-5-2",
     "picks": [
       {
@@ -139,7 +139,7 @@
         "projected_points": 5.421,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": false
+        "is_vice": true
       },
       {
         "player_id": 271,
@@ -208,10 +208,10 @@
         "team_short": "NFO",
         "position": "MID",
         "now_cost": 80,
-        "projected_points": 5.886,
+        "projected_points": 4.979,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": true
+        "is_vice": false
       }
     ]
   }

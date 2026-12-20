@@ -13,11 +13,11 @@
   "average_squad_value": 995,
   "name": "Gameweek 17",
   "deadline": "2026-12-26T11:00:00Z",
-  "frozen_at": "2026-12-20T19:28:58.708901+00:00",
+  "frozen_at": "2026-12-20T22:36:59.087569+00:00",
   "scored_at": null,
   "squad": {
     "total_cost": 1000,
-    "projected_points": 58.22,
+    "projected_points": 57.31,
     "formation": "3-5-2",
     "picks": [
       {
@@ -126,7 +126,7 @@
         "projected_points": 5.421,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": false
+        "is_vice": true
       },
       {
         "player_id": 271,
@@ -195,10 +195,10 @@
         "team_short": "NFO",
         "position": "MID",
         "now_cost": 80,
-        "projected_points": 5.886,
+        "projected_points": 4.979,
         "is_starter": true,
         "is_captain": false,
-        "is_vice": true
+        "is_vice": false
       }
     ]
   },
@@ -1113,7 +1113,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 45,
-      "projected": 2.179
+      "projected": 2.168
     },
     {
       "player_id": 115,
@@ -1185,7 +1185,7 @@
       "team_short": "BHA",
       "position": "MID",
       "now_cost": 58,
-      "projected": 2.465
+      "projected": 2.477
     },
     {
       "player_id": 124,
@@ -1201,7 +1201,7 @@
       "team_short": "BHA",
       "position": "FWD",
       "now_cost": 52,
-      "projected": 2.077
+      "projected": 2.059
     },
     {
       "player_id": 126,
@@ -1537,7 +1537,7 @@
       "team_short": "NFO",
       "position": "FWD",
       "now_cost": 53,
-      "projected": 2.549
+      "projected": 2.57
     },
     {
       "player_id": 168,
@@ -1825,7 +1825,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 47,
-      "projected": 1.334
+      "projected": 1.001
     },
     {
       "player_id": 204,
@@ -1873,7 +1873,7 @@
       "team_short": "EVE",
       "position": "MID",
       "now_cost": 57,
-      "projected": 1.086
+      "projected": 1.03
     },
     {
       "player_id": 210,
@@ -2041,7 +2041,7 @@
       "team_short": "EVE",
       "position": "DEF",
       "now_cost": 55,
-      "projected": 3.396
+      "projected": 3.39
     },
     {
       "player_id": 231,
@@ -2137,7 +2137,7 @@
       "team_short": "EVE",
       "position": "MID",
       "now_cost": 55,
-      "projected": 2.21
+      "projected": 2.219
     },
     {
       "player_id": 243,
@@ -2153,7 +2153,7 @@
       "team_short": "EVE",
       "position": "MID",
       "now_cost": 50,
-      "projected": 2.083
+      "projected": 2.085
     },
     {
       "player_id": 245,
@@ -2825,7 +2825,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 49,
-      "projected": 3.017
+      "projected": 2.975
     },
     {
       "player_id": 329,
@@ -4025,7 +4025,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 44,
-      "projected": 1.611
+      "projected": 1.628
     },
     {
       "player_id": 479,
@@ -4041,7 +4041,7 @@
       "team_short": "NFO",
       "position": "MID",
       "now_cost": 80,
-      "projected": 5.886
+      "projected": 4.979
     },
     {
       "player_id": 481,
@@ -4665,7 +4665,7 @@
       "team_short": "NFO",
       "position": "MID",
       "now_cost": 49,
-      "projected": 2.762
+      "projected": 2.79
     },
     {
       "player_id": 559,
@@ -4697,7 +4697,7 @@
       "team_short": "IPS",
       "position": "MID",
       "now_cost": 51,
-      "projected": 1.262
+      "projected": 1.272
     },
     {
       "player_id": 563,
@@ -5321,7 +5321,7 @@
       "team_short": "IPS",
       "position": "FWD",
       "now_cost": 54,
-      "projected": 1.752
+      "projected": 1.737
     },
     {
       "player_id": 641,
@@ -5545,7 +5545,7 @@
       "team_short": "SUN",
       "position": "MID",
       "now_cost": 46,
-      "projected": 0.956
+      "projected": 0.958
     },
     {
       "player_id": 669,
@@ -5666,6 +5666,30 @@
       "position": "DEF",
       "now_cost": 40,
       "projected": 0.053
+    },
+    {
+      "player_id": 684,
+      "web_name": "Munro",
+      "team_short": "MUN",
+      "position": "DEF",
+      "now_cost": 40,
+      "projected": 0.07
+    },
+    {
+      "player_id": 685,
+      "web_name": "Whittaker",
+      "team_short": "SUN",
+      "position": "MID",
+      "now_cost": 45,
+      "projected": 0.091
+    },
+    {
+      "player_id": 686,
+      "web_name": "Benetton",
+      "team_short": "CRY",
+      "position": "GK",
+      "now_cost": 40,
+      "projected": 0.06
     }
   ]
 }
