@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:51:57.212205+00:00",
+  "generated_at": "2026-12-21T22:42:16.815361+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-21T15:49:31.866800+00:00",
+    "last_fetch": "2026-12-21T22:40:10.093680+00:00",
     "average_squad_value": 995,
     "current_gw": {
       "id": 16,
@@ -17,15 +17,12 @@
       "players_tracked": 686,
       "players_disagreeing": 0,
       "latest_gw_on_file": 16,
-      "latest_result": "2026-12-20T16:30:00+00:00",
-      "gameweek_in_progress": {
+      "latest_result": "2026-12-21T20:00:00+00:00",
+      "gameweek_in_progress": null,
+      "bonus_pending": {
         "id": 16,
-        "name": "Gameweek 16",
-        "matches_played": 9,
-        "matches_started": 9,
-        "matches_total": 10
-      },
-      "bonus_pending": null
+        "name": "Gameweek 16"
+      }
     }
   },
   "projections": [
@@ -119,7 +116,7 @@
       "season_ppg": 5.31,
       "season_points": 85,
       "season_minutes": 1440,
-      "selected_by": 30.5,
+      "selected_by": 30.6,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -209,7 +206,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 1.696
+      "target_points": 1.697
     },
     {
       "player_id": 8,
@@ -223,7 +220,7 @@
       "season_ppg": 4.06,
       "season_points": 65,
       "season_minutes": 1032,
-      "selected_by": 39.4,
+      "selected_by": 39.1,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -287,7 +284,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.694
+      "target_points": 3.695
     },
     {
       "player_id": 11,
@@ -365,7 +362,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.151
+      "target_points": 4.152
     },
     {
       "player_id": 14,
@@ -417,7 +414,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.475
+      "target_points": 4.476
     },
     {
       "player_id": 16,
@@ -677,7 +674,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.681
+      "target_points": 2.679
     },
     {
       "player_id": 26,
@@ -691,7 +688,7 @@
       "season_ppg": 4.06,
       "season_points": 65,
       "season_minutes": 1147,
-      "selected_by": 6.5,
+      "selected_by": 6.6,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -703,7 +700,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.046
+      "target_points": 4.044
     },
     {
       "player_id": 27,
@@ -738,24 +735,24 @@
       "team_short": "CHE",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 3.494,
-      "form": 2.4,
-      "season_ppg": 2.13,
-      "season_points": 32,
-      "season_minutes": 974,
+      "projected_points": 3.445,
+      "form": 2.2,
+      "season_ppg": 2.06,
+      "season_points": 33,
+      "season_minutes": 1064,
       "selected_by": 3.1,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 64.9,
-      "points_avg": 2.13,
+      "gws_played": 16,
+      "minutes_avg": 66.5,
+      "points_avg": 2.06,
       "xg_recent": 0.0,
       "xa_recent": 0.04,
       "bonus_recent": 1,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.309
+      "target_points": 3.216
     },
     {
       "player_id": 29,
@@ -766,22 +763,22 @@
       "now_cost": 45,
       "projected_points": 0.163,
       "form": 0.0,
-      "season_ppg": 0.07,
+      "season_ppg": 0.06,
       "season_points": 1,
       "season_minutes": 90,
       "selected_by": 0.1,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 6.0,
-      "points_avg": 0.07,
+      "gws_played": 16,
+      "minutes_avg": 5.6,
+      "points_avg": 0.06,
       "xg_recent": 0.0,
       "xa_recent": 0.0,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.457
+      "target_points": 0.458
     },
     {
       "player_id": 30,
@@ -798,7 +795,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -842,24 +839,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 1.786,
-      "form": 1.2,
-      "season_ppg": 1.6,
-      "season_points": 24,
-      "season_minutes": 846,
+      "projected_points": 1.321,
+      "form": 2.0,
+      "season_ppg": 1.88,
+      "season_points": 30,
+      "season_minutes": 923,
       "selected_by": 2.9,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 56.4,
-      "points_avg": 1.6,
+      "gws_played": 16,
+      "minutes_avg": 57.7,
+      "points_avg": 1.88,
       "xg_recent": 0.21,
       "xa_recent": 0.74,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.366
+      "target_points": 2.247
     },
     {
       "player_id": 33,
@@ -868,24 +865,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 1.203,
+      "projected_points": 1.262,
       "form": 1.2,
-      "season_ppg": 1.6,
-      "season_points": 24,
-      "season_minutes": 515,
+      "season_ppg": 1.56,
+      "season_points": 25,
+      "season_minutes": 527,
       "selected_by": 0.3,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 34.3,
-      "points_avg": 1.6,
+      "gws_played": 16,
+      "minutes_avg": 32.9,
+      "points_avg": 1.56,
       "xg_recent": 0.2,
       "xa_recent": 0.03,
       "bonus_recent": 1,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.117
+      "target_points": 2.141
     },
     {
       "player_id": 34,
@@ -894,24 +891,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 1.78,
-      "form": 2.8,
-      "season_ppg": 1.6,
-      "season_points": 24,
-      "season_minutes": 845,
+      "projected_points": 1.845,
+      "form": 3.7,
+      "season_ppg": 2.0,
+      "season_points": 32,
+      "season_minutes": 935,
       "selected_by": 0.4,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 56.3,
-      "points_avg": 1.6,
+      "gws_played": 16,
+      "minutes_avg": 58.4,
+      "points_avg": 2.0,
       "xg_recent": 1.21,
       "xa_recent": 0.58,
       "bonus_recent": 1,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.23
+      "target_points": 2.424
     },
     {
       "player_id": 35,
@@ -920,24 +917,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 48,
-      "projected_points": 0.124,
+      "projected_points": 0.121,
       "form": 0.0,
-      "season_ppg": 0.07,
+      "season_ppg": 0.06,
       "season_points": 1,
       "season_minutes": 16,
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 1.1,
-      "points_avg": 0.07,
+      "gws_played": 16,
+      "minutes_avg": 1.0,
+      "points_avg": 0.06,
       "xg_recent": 0.0,
       "xa_recent": 0.0,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.133
+      "target_points": 0.134
     },
     {
       "player_id": 36,
@@ -946,24 +943,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 3.112,
-      "form": 3.2,
-      "season_ppg": 1.93,
-      "season_points": 29,
-      "season_minutes": 1055,
+      "projected_points": 3.219,
+      "form": 4.0,
+      "season_ppg": 2.31,
+      "season_points": 37,
+      "season_minutes": 1145,
       "selected_by": 0.5,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 70.3,
-      "points_avg": 1.93,
-      "xg_recent": 0.56,
-      "xa_recent": 0.82,
+      "gws_played": 16,
+      "minutes_avg": 71.6,
+      "points_avg": 2.31,
+      "xg_recent": 0.85,
+      "xa_recent": 0.88,
       "bonus_recent": 1,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.871
+      "target_points": 3.067
     },
     {
       "player_id": 37,
@@ -973,16 +970,16 @@
       "position": "DEF",
       "now_cost": 45,
       "projected_points": 0.0,
-      "form": 1.2,
-      "season_ppg": 2.13,
+      "form": 1.0,
+      "season_ppg": 2.0,
       "season_points": 32,
       "season_minutes": 1226,
       "selected_by": 0.5,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 81.7,
-      "points_avg": 2.13,
+      "gws_played": 16,
+      "minutes_avg": 76.6,
+      "points_avg": 2.0,
       "xg_recent": 0.6,
       "xa_recent": 0.25,
       "bonus_recent": 1,
@@ -1006,7 +1003,7 @@
       "selected_by": 0.9,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1032,7 +1029,7 @@
       "selected_by": 0.1,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1050,24 +1047,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 80,
-      "projected_points": 4.534,
-      "form": 4.4,
-      "season_ppg": 4.93,
-      "season_points": 74,
-      "season_minutes": 1330,
+      "projected_points": 4.579,
+      "form": 4.0,
+      "season_ppg": 4.75,
+      "season_points": 76,
+      "season_minutes": 1420,
       "selected_by": 42.2,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 88.7,
-      "points_avg": 4.93,
-      "xg_recent": 3.92,
-      "xa_recent": 2.16,
+      "gws_played": 16,
+      "minutes_avg": 88.8,
+      "points_avg": 4.75,
+      "xg_recent": 4.03,
+      "xa_recent": 2.23,
       "bonus_recent": 6,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.645
+      "target_points": 4.591
     },
     {
       "player_id": 41,
@@ -1076,24 +1073,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 57,
-      "projected_points": 2.928,
-      "form": 2.6,
-      "season_ppg": 2.8,
-      "season_points": 42,
-      "season_minutes": 811,
+      "projected_points": 2.569,
+      "form": 2.3,
+      "season_ppg": 2.69,
+      "season_points": 43,
+      "season_minutes": 823,
       "selected_by": 0.8,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 54.1,
-      "points_avg": 2.8,
+      "gws_played": 16,
+      "minutes_avg": 51.4,
+      "points_avg": 2.69,
       "xg_recent": 2.15,
-      "xa_recent": 1.79,
+      "xa_recent": 1.8,
       "bonus_recent": 3,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.342
+      "target_points": 3.119
     },
     {
       "player_id": 42,
@@ -1119,7 +1116,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 0.843
+      "target_points": 0.844
     },
     {
       "player_id": 43,
@@ -1145,7 +1142,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 3.077
+      "target_points": 3.078
     },
     {
       "player_id": 44,
@@ -1162,7 +1159,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1180,24 +1177,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 53,
-      "projected_points": 3.205,
-      "form": 2.4,
-      "season_ppg": 3.73,
-      "season_points": 56,
-      "season_minutes": 1154,
+      "projected_points": 3.47,
+      "form": 2.3,
+      "season_ppg": 3.62,
+      "season_points": 58,
+      "season_minutes": 1241,
       "selected_by": 3.4,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 76.9,
-      "points_avg": 3.73,
-      "xg_recent": 3.47,
-      "xa_recent": 2.36,
+      "gws_played": 16,
+      "minutes_avg": 77.6,
+      "points_avg": 3.62,
+      "xg_recent": 3.55,
+      "xa_recent": 2.38,
       "bonus_recent": 5,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.603
+      "target_points": 3.638
     },
     {
       "player_id": 46,
@@ -1206,24 +1203,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 48,
-      "projected_points": 1.017,
-      "form": 0.6,
-      "season_ppg": 1.2,
-      "season_points": 18,
-      "season_minutes": 425,
+      "projected_points": 1.044,
+      "form": 0.7,
+      "season_ppg": 1.19,
+      "season_points": 19,
+      "season_minutes": 427,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 28.3,
-      "points_avg": 1.2,
+      "gws_played": 16,
+      "minutes_avg": 26.7,
+      "points_avg": 1.19,
       "xg_recent": 0.66,
       "xa_recent": 0.23,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.643
+      "target_points": 1.667
     },
     {
       "player_id": 47,
@@ -1232,24 +1229,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 1.33,
-      "form": 2.4,
-      "season_ppg": 3.07,
-      "season_points": 46,
-      "season_minutes": 1196,
+      "projected_points": 1.773,
+      "form": 2.5,
+      "season_ppg": 3.06,
+      "season_points": 49,
+      "season_minutes": 1286,
       "selected_by": 0.3,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 79.7,
-      "points_avg": 3.07,
+      "gws_played": 16,
+      "minutes_avg": 80.4,
+      "points_avg": 3.06,
       "xg_recent": 0.49,
       "xa_recent": 0.45,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.403
+      "target_points": 2.654
     },
     {
       "player_id": 48,
@@ -1266,7 +1263,7 @@
       "selected_by": 0.0,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1292,7 +1289,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1318,7 +1315,7 @@
       "selected_by": 0.4,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1338,22 +1335,22 @@
       "now_cost": 42,
       "projected_points": 0.219,
       "form": 0.0,
-      "season_ppg": 0.67,
+      "season_ppg": 0.62,
       "season_points": 10,
       "season_minutes": 316,
       "selected_by": 0.6,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 21.1,
-      "points_avg": 0.67,
+      "gws_played": 16,
+      "minutes_avg": 19.8,
+      "points_avg": 0.62,
       "xg_recent": 0.07,
       "xa_recent": 0.18,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.95
+      "target_points": 0.951
     },
     {
       "player_id": 52,
@@ -1362,24 +1359,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 2.419,
-      "form": 6.0,
-      "season_ppg": 3.87,
-      "season_points": 58,
-      "season_minutes": 591,
-      "selected_by": 2.0,
+      "projected_points": 2.902,
+      "form": 7.5,
+      "season_ppg": 4.56,
+      "season_points": 73,
+      "season_minutes": 663,
+      "selected_by": 2.4,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 39.4,
-      "points_avg": 3.87,
-      "xg_recent": 1.69,
+      "gws_played": 16,
+      "minutes_avg": 41.4,
+      "points_avg": 4.56,
+      "xg_recent": 2.74,
       "xa_recent": 0.21,
-      "bonus_recent": 6,
+      "bonus_recent": 9,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.212
+      "target_points": 4.005
     },
     {
       "player_id": 53,
@@ -1388,24 +1385,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 62,
-      "projected_points": 4.045,
-      "form": 4.8,
-      "season_ppg": 4.27,
-      "season_points": 64,
-      "season_minutes": 794,
-      "selected_by": 8.1,
+      "projected_points": 3.788,
+      "form": 5.8,
+      "season_ppg": 4.69,
+      "season_points": 75,
+      "season_minutes": 871,
+      "selected_by": 8.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 52.9,
-      "points_avg": 4.27,
-      "xg_recent": 2.67,
-      "xa_recent": 1.98,
-      "bonus_recent": 10,
+      "gws_played": 16,
+      "minutes_avg": 54.4,
+      "points_avg": 4.69,
+      "xg_recent": 2.69,
+      "xa_recent": 2.29,
+      "bonus_recent": 12,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 4.375
+      "target_points": 4.479
     },
     {
       "player_id": 54,
@@ -1414,24 +1411,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 55,
-      "projected_points": 2.705,
-      "form": 5.4,
-      "season_ppg": 2.67,
-      "season_points": 40,
-      "season_minutes": 694,
+      "projected_points": 0.0,
+      "form": 4.2,
+      "season_ppg": 2.38,
+      "season_points": 38,
+      "season_minutes": 748,
       "selected_by": 0.1,
-      "status": "a",
-      "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 46.3,
-      "points_avg": 2.67,
+      "status": "s",
+      "chance_next_round": 0,
+      "gws_played": 16,
+      "minutes_avg": 46.8,
+      "points_avg": 2.38,
       "xg_recent": 0.74,
       "xa_recent": 0.41,
       "bonus_recent": 6,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.513
+      "target_points": 0.0
     },
     {
       "player_id": 55,
@@ -1448,7 +1445,7 @@
       "selected_by": 2.1,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -1466,24 +1463,24 @@
       "team_short": "AVL",
       "position": "FWD",
       "now_cost": 55,
-      "projected_points": 0.231,
+      "projected_points": 0.225,
       "form": 0.0,
-      "season_ppg": 0.27,
+      "season_ppg": 0.25,
       "season_points": 4,
       "season_minutes": 71,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 4.7,
-      "points_avg": 0.27,
+      "gws_played": 16,
+      "minutes_avg": 4.4,
+      "points_avg": 0.25,
       "xg_recent": 0.0,
       "xa_recent": 0.0,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.246
+      "target_points": 0.239
     },
     {
       "player_id": 57,
@@ -1769,7 +1766,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.997
+      "target_points": 2.998
     },
     {
       "player_id": 68,
@@ -1783,7 +1780,7 @@
       "season_ppg": 5.25,
       "season_points": 84,
       "season_minutes": 1274,
-      "selected_by": 36.5,
+      "selected_by": 36.1,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -1795,7 +1792,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.285
+      "target_points": 4.286
     },
     {
       "player_id": 69,
@@ -1821,7 +1818,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.51
+      "target_points": 2.511
     },
     {
       "player_id": 70,
@@ -1873,7 +1870,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.822
+      "target_points": 1.823
     },
     {
       "player_id": 72,
@@ -1977,7 +1974,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.187
+      "target_points": 2.188
     },
     {
       "player_id": 76,
@@ -2029,7 +2026,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.997
+      "target_points": 1.998
     },
     {
       "player_id": 78,
@@ -2069,7 +2066,7 @@
       "season_ppg": 5.12,
       "season_points": 82,
       "season_minutes": 1314,
-      "selected_by": 31.7,
+      "selected_by": 31.4,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -2081,7 +2078,7 @@
       "opp_short": "TOT",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.464
+      "target_points": 4.462
     },
     {
       "player_id": 80,
@@ -2147,7 +2144,7 @@
       "season_ppg": 3.94,
       "season_points": 63,
       "season_minutes": 1380,
-      "selected_by": 6.3,
+      "selected_by": 6.2,
       "status": "s",
       "chance_next_round": 0,
       "gws_played": 16,
@@ -2277,7 +2274,7 @@
       "season_ppg": 4.25,
       "season_points": 68,
       "season_minutes": 1350,
-      "selected_by": 6.2,
+      "selected_by": 6.3,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -2459,7 +2456,7 @@
       "season_ppg": 3.56,
       "season_points": 57,
       "season_minutes": 1007,
-      "selected_by": 6.7,
+      "selected_by": 6.6,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -2471,7 +2468,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.322
+      "target_points": 3.323
     },
     {
       "player_id": 95,
@@ -2485,7 +2482,7 @@
       "season_ppg": 4.25,
       "season_points": 68,
       "season_minutes": 893,
-      "selected_by": 3.5,
+      "selected_by": 3.7,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -2497,7 +2494,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.403
+      "target_points": 4.404
     },
     {
       "player_id": 96,
@@ -2523,7 +2520,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.853
+      "target_points": 2.854
     },
     {
       "player_id": 97,
@@ -2549,7 +2546,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.13
+      "target_points": 2.131
     },
     {
       "player_id": 98,
@@ -2575,7 +2572,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.229
+      "target_points": 3.23
     },
     {
       "player_id": 99,
@@ -2636,24 +2633,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 49,
-      "projected_points": 1.479,
-      "form": 1.0,
-      "season_ppg": 2.13,
+      "projected_points": 0.703,
+      "form": 0.8,
+      "season_ppg": 2.0,
       "season_points": 32,
       "season_minutes": 683,
       "selected_by": 0.8,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 45.5,
-      "points_avg": 2.13,
+      "gws_played": 16,
+      "minutes_avg": 42.7,
+      "points_avg": 2.0,
       "xg_recent": 0.48,
       "xa_recent": 0.65,
       "bonus_recent": 3,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.438
+      "target_points": 2.008
     },
     {
       "player_id": 102,
@@ -2731,7 +2728,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.494
+      "target_points": 1.495
     },
     {
       "player_id": 105,
@@ -2757,7 +2754,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.97
+      "target_points": 3.971
     },
     {
       "player_id": 106,
@@ -2771,7 +2768,7 @@
       "season_ppg": 2.88,
       "season_points": 46,
       "season_minutes": 1084,
-      "selected_by": 8.5,
+      "selected_by": 8.6,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -2783,7 +2780,7 @@
       "opp_short": "IPS",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.149
+      "target_points": 4.146
     },
     {
       "player_id": 107,
@@ -2849,7 +2846,7 @@
       "season_ppg": 5.62,
       "season_points": 90,
       "season_minutes": 1440,
-      "selected_by": 28.3,
+      "selected_by": 28.4,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -2887,7 +2884,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.688
+      "target_points": 2.689
     },
     {
       "player_id": 111,
@@ -2927,7 +2924,7 @@
       "season_ppg": 4.69,
       "season_points": 75,
       "season_minutes": 1305,
-      "selected_by": 20.4,
+      "selected_by": 20.3,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -3005,7 +3002,7 @@
       "season_ppg": 6.56,
       "season_points": 105,
       "season_minutes": 1314,
-      "selected_by": 54.6,
+      "selected_by": 54.7,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -3017,7 +3014,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 5.007
+      "target_points": 5.008
     },
     {
       "player_id": 116,
@@ -3187,7 +3184,7 @@
       "season_ppg": 0.62,
       "season_points": 10,
       "season_minutes": 86,
-      "selected_by": 0.0,
+      "selected_by": 0.1,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -3225,7 +3222,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.972
+      "target_points": 2.973
     },
     {
       "player_id": 124,
@@ -3251,7 +3248,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 5.253
+      "target_points": 5.254
     },
     {
       "player_id": 125,
@@ -3277,7 +3274,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.439
+      "target_points": 2.436
     },
     {
       "player_id": 126,
@@ -3317,7 +3314,7 @@
       "season_ppg": 5.56,
       "season_points": 89,
       "season_minutes": 1344,
-      "selected_by": 5.3,
+      "selected_by": 5.4,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -3329,7 +3326,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.691
+      "target_points": 4.692
     },
     {
       "player_id": 128,
@@ -3381,7 +3378,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.458
+      "target_points": 3.459
     },
     {
       "player_id": 130,
@@ -3546,24 +3543,24 @@
       "team_short": "CHE",
       "position": "FWD",
       "now_cost": 57,
-      "projected_points": 1.836,
-      "form": 1.2,
-      "season_ppg": 1.0,
-      "season_points": 15,
-      "season_minutes": 310,
+      "projected_points": 2.412,
+      "form": 1.3,
+      "season_ppg": 1.06,
+      "season_points": 17,
+      "season_minutes": 400,
       "selected_by": 0.6,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 20.7,
-      "points_avg": 1.0,
-      "xg_recent": 0.38,
+      "gws_played": 16,
+      "minutes_avg": 25.0,
+      "points_avg": 1.06,
+      "xg_recent": 0.59,
       "xa_recent": 0.2,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.126
+      "target_points": 2.653
     },
     {
       "player_id": 137,
@@ -3615,7 +3612,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.732
+      "target_points": 3.729
     },
     {
       "player_id": 139,
@@ -3652,15 +3649,15 @@
       "now_cost": 49,
       "projected_points": 0.0,
       "form": 0.0,
-      "season_ppg": 0.13,
+      "season_ppg": 0.12,
       "season_points": 2,
       "season_minutes": 90,
       "selected_by": 0.5,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 6.0,
-      "points_avg": 0.13,
+      "gws_played": 16,
+      "minutes_avg": 5.6,
+      "points_avg": 0.12,
       "xg_recent": 0.0,
       "xa_recent": 0.01,
       "bonus_recent": 0,
@@ -3684,7 +3681,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -3704,15 +3701,15 @@
       "now_cost": 52,
       "projected_points": 0.0,
       "form": 0.0,
-      "season_ppg": 0.2,
+      "season_ppg": 0.19,
       "season_points": 3,
       "season_minutes": 292,
       "selected_by": 2.9,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 19.5,
-      "points_avg": 0.2,
+      "gws_played": 16,
+      "minutes_avg": 18.2,
+      "points_avg": 0.19,
       "xg_recent": 0.33,
       "xa_recent": 0.26,
       "bonus_recent": 0,
@@ -3736,7 +3733,7 @@
       "selected_by": 0.1,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -3754,24 +3751,24 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 47,
-      "projected_points": 1.584,
+      "projected_points": 1.412,
       "form": 1.0,
-      "season_ppg": 0.8,
-      "season_points": 12,
-      "season_minutes": 414,
+      "season_ppg": 0.81,
+      "season_points": 13,
+      "season_minutes": 475,
       "selected_by": 0.7,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 27.6,
-      "points_avg": 0.8,
-      "xg_recent": 0.2,
-      "xa_recent": 0.46,
+      "gws_played": 16,
+      "minutes_avg": 29.7,
+      "points_avg": 0.81,
+      "xg_recent": 0.23,
+      "xa_recent": 0.48,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 1.8
+      "target_points": 1.687
     },
     {
       "player_id": 145,
@@ -3780,24 +3777,24 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 0.431,
+      "projected_points": 0.55,
       "form": 0.2,
-      "season_ppg": 1.4,
+      "season_ppg": 1.31,
       "season_points": 21,
       "season_minutes": 637,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 42.5,
-      "points_avg": 1.4,
+      "gws_played": 16,
+      "minutes_avg": 39.8,
+      "points_avg": 1.31,
       "xg_recent": 0.19,
       "xa_recent": 0.13,
       "bonus_recent": 2,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 1.531
+      "target_points": 1.607
     },
     {
       "player_id": 146,
@@ -3814,7 +3811,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -3860,15 +3857,15 @@
       "now_cost": 44,
       "projected_points": 0.0,
       "form": 0.0,
-      "season_ppg": 1.67,
+      "season_ppg": 1.56,
       "season_points": 25,
       "season_minutes": 412,
       "selected_by": 0.4,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 27.5,
-      "points_avg": 1.67,
+      "gws_played": 16,
+      "minutes_avg": 25.8,
+      "points_avg": 1.56,
       "xg_recent": 0.01,
       "xa_recent": 0.23,
       "bonus_recent": 2,
@@ -3884,24 +3881,24 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 3.455,
-      "form": 3.6,
-      "season_ppg": 2.53,
+      "projected_points": 0.0,
+      "form": 3.0,
+      "season_ppg": 2.38,
       "season_points": 38,
-      "season_minutes": 1140,
+      "season_minutes": 1230,
       "selected_by": 1.0,
-      "status": "a",
-      "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 76.0,
-      "points_avg": 2.53,
-      "xg_recent": 1.64,
-      "xa_recent": 0.36,
+      "status": "s",
+      "chance_next_round": 0,
+      "gws_played": 16,
+      "minutes_avg": 76.9,
+      "points_avg": 2.38,
+      "xg_recent": 1.71,
+      "xa_recent": 0.37,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.3
+      "target_points": 0.0
     },
     {
       "player_id": 150,
@@ -3918,7 +3915,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -3936,24 +3933,24 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.51,
-      "form": 3.0,
-      "season_ppg": 2.6,
-      "season_points": 39,
-      "season_minutes": 945,
+      "projected_points": 3.034,
+      "form": 2.7,
+      "season_ppg": 2.5,
+      "season_points": 40,
+      "season_minutes": 1035,
       "selected_by": 0.6,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 63.0,
-      "points_avg": 2.6,
+      "gws_played": 16,
+      "minutes_avg": 64.7,
+      "points_avg": 2.5,
       "xg_recent": 0.23,
-      "xa_recent": 0.1,
+      "xa_recent": 0.11,
       "bonus_recent": 3,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.891
+      "target_points": 3.109
     },
     {
       "player_id": 152,
@@ -3963,16 +3960,16 @@
       "position": "DEF",
       "now_cost": 52,
       "projected_points": 1.957,
-      "form": 1.6,
-      "season_ppg": 1.2,
+      "form": 1.3,
+      "season_ppg": 1.12,
       "season_points": 18,
       "season_minutes": 330,
       "selected_by": 0.5,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 22.0,
-      "points_avg": 1.2,
+      "gws_played": 16,
+      "minutes_avg": 20.6,
+      "points_avg": 1.12,
       "xg_recent": 0.14,
       "xa_recent": 0.16,
       "bonus_recent": 0,
@@ -4014,24 +4011,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 95,
-      "projected_points": 5.421,
-      "form": 3.6,
-      "season_ppg": 4.33,
-      "season_points": 65,
-      "season_minutes": 1320,
+      "projected_points": 4.332,
+      "form": 3.2,
+      "season_ppg": 4.12,
+      "season_points": 66,
+      "season_minutes": 1348,
       "selected_by": 16.9,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 88.0,
-      "points_avg": 4.33,
-      "xg_recent": 3.48,
-      "xa_recent": 1.82,
+      "gws_played": 16,
+      "minutes_avg": 84.2,
+      "points_avg": 4.12,
+      "xg_recent": 3.64,
+      "xa_recent": 1.9,
       "bonus_recent": 3,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.831
+      "target_points": 4.257
     },
     {
       "player_id": 155,
@@ -4057,7 +4054,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.771
+      "target_points": 3.772
     },
     {
       "player_id": 156,
@@ -4066,24 +4063,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 66,
-      "projected_points": 4.1,
-      "form": 6.0,
-      "season_ppg": 4.73,
-      "season_points": 71,
-      "season_minutes": 1116,
+      "projected_points": 4.398,
+      "form": 5.3,
+      "season_ppg": 4.56,
+      "season_points": 73,
+      "season_minutes": 1206,
       "selected_by": 5.3,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 74.4,
-      "points_avg": 4.73,
-      "xg_recent": 2.03,
-      "xa_recent": 2.59,
+      "gws_played": 16,
+      "minutes_avg": 75.4,
+      "points_avg": 4.56,
+      "xg_recent": 2.19,
+      "xa_recent": 2.85,
       "bonus_recent": 9,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 4.497
+      "target_points": 4.541
     },
     {
       "player_id": 157,
@@ -4092,24 +4089,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 63,
-      "projected_points": 2.627,
-      "form": 4.0,
+      "projected_points": 2.186,
+      "form": 3.7,
       "season_ppg": 2.0,
-      "season_points": 30,
-      "season_minutes": 290,
+      "season_points": 32,
+      "season_minutes": 380,
       "selected_by": 1.0,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 19.3,
+      "gws_played": 16,
+      "minutes_avg": 23.8,
       "points_avg": 2.0,
-      "xg_recent": 0.64,
-      "xa_recent": 0.87,
+      "xg_recent": 0.78,
+      "xa_recent": 0.94,
       "bonus_recent": 5,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.736
+      "target_points": 2.456
     },
     {
       "player_id": 158,
@@ -4118,15 +4115,15 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 58,
-      "projected_points": 0.036,
+      "projected_points": 0.026,
       "form": 0.0,
       "season_ppg": 0.0,
       "season_points": 0,
       "season_minutes": 0,
       "selected_by": 0.0,
-      "status": "a",
-      "chance_next_round": 100,
-      "gws_played": 15,
+      "status": "d",
+      "chance_next_round": 75,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -4135,7 +4132,7 @@
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 0.035
+      "target_points": 0.026
     },
     {
       "player_id": 159,
@@ -4144,24 +4141,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 53,
-      "projected_points": 3.026,
-      "form": 5.0,
-      "season_ppg": 2.6,
-      "season_points": 39,
-      "season_minutes": 806,
+      "projected_points": 3.06,
+      "form": 4.8,
+      "season_ppg": 2.69,
+      "season_points": 43,
+      "season_minutes": 896,
       "selected_by": 1.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 53.7,
-      "points_avg": 2.6,
+      "gws_played": 16,
+      "minutes_avg": 56.0,
+      "points_avg": 2.69,
       "xg_recent": 0.19,
-      "xa_recent": 0.66,
+      "xa_recent": 0.83,
       "bonus_recent": 3,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.48
+      "target_points": 3.516
     },
     {
       "player_id": 160,
@@ -4170,24 +4167,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 56,
-      "projected_points": 0.0,
+      "projected_points": 0.152,
       "form": 0.0,
-      "season_ppg": 0.27,
+      "season_ppg": 0.25,
       "season_points": 4,
       "season_minutes": 34,
       "selected_by": 0.2,
-      "status": "n",
-      "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 2.3,
-      "points_avg": 0.27,
+      "status": "a",
+      "chance_next_round": 100,
+      "gws_played": 16,
+      "minutes_avg": 2.1,
+      "points_avg": 0.25,
       "xg_recent": 0.09,
       "xa_recent": 0.05,
       "bonus_recent": 0,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.0
+      "target_points": 0.165
     },
     {
       "player_id": 161,
@@ -4196,24 +4193,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 2.654,
-      "form": 2.8,
-      "season_ppg": 2.47,
-      "season_points": 37,
-      "season_minutes": 892,
+      "projected_points": 2.493,
+      "form": 2.7,
+      "season_ppg": 2.44,
+      "season_points": 39,
+      "season_minutes": 953,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 59.5,
-      "points_avg": 2.47,
+      "gws_played": 16,
+      "minutes_avg": 59.6,
+      "points_avg": 2.44,
       "xg_recent": 0.96,
-      "xa_recent": 0.26,
+      "xa_recent": 0.3,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.022
+      "target_points": 2.917
     },
     {
       "player_id": 162,
@@ -4239,7 +4236,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.236
+      "target_points": 2.237
     },
     {
       "player_id": 163,
@@ -4256,7 +4253,7 @@
       "selected_by": 0.1,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -4274,24 +4271,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 0.398,
-      "form": 0.4,
-      "season_ppg": 0.67,
+      "projected_points": 0.4,
+      "form": 0.3,
+      "season_ppg": 0.62,
       "season_points": 10,
       "season_minutes": 133,
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 8.9,
-      "points_avg": 0.67,
+      "gws_played": 16,
+      "minutes_avg": 8.3,
+      "points_avg": 0.62,
       "xg_recent": 0.13,
       "xa_recent": 0.03,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 0.726
+      "target_points": 0.73
     },
     {
       "player_id": 165,
@@ -4300,24 +4297,24 @@
       "team_short": "CHE",
       "position": "FWD",
       "now_cost": 75,
-      "projected_points": 0.691,
-      "form": 0.0,
-      "season_ppg": 3.13,
-      "season_points": 47,
-      "season_minutes": 521,
-      "selected_by": 22.7,
-      "status": "d",
-      "chance_next_round": 75,
-      "gws_played": 15,
-      "minutes_avg": 34.7,
-      "points_avg": 3.13,
-      "xg_recent": 3.05,
+      "projected_points": 2.476,
+      "form": 0.2,
+      "season_ppg": 3.0,
+      "season_points": 48,
+      "season_minutes": 549,
+      "selected_by": 23.1,
+      "status": "a",
+      "chance_next_round": 100,
+      "gws_played": 16,
+      "minutes_avg": 34.3,
+      "points_avg": 3.0,
+      "xg_recent": 3.09,
       "xa_recent": 0.31,
       "bonus_recent": 9,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.148
+      "target_points": 3.83
     },
     {
       "player_id": 166,
@@ -4326,24 +4323,24 @@
       "team_short": "AVL",
       "position": "FWD",
       "now_cost": 71,
-      "projected_points": 3.785,
-      "form": 5.4,
-      "season_ppg": 5.4,
-      "season_points": 81,
-      "season_minutes": 1098,
-      "selected_by": 31.3,
+      "projected_points": 3.934,
+      "form": 4.8,
+      "season_ppg": 5.19,
+      "season_points": 83,
+      "season_minutes": 1185,
+      "selected_by": 31.2,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 73.2,
-      "points_avg": 5.4,
-      "xg_recent": 6.46,
-      "xa_recent": 1.22,
+      "gws_played": 16,
+      "minutes_avg": 74.1,
+      "points_avg": 5.19,
+      "xg_recent": 6.58,
+      "xa_recent": 1.42,
       "bonus_recent": 15,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 4.782
+      "target_points": 4.824
     },
     {
       "player_id": 167,
@@ -4369,7 +4366,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.428
+      "target_points": 3.426
     },
     {
       "player_id": 168,
@@ -4386,7 +4383,7 @@
       "selected_by": 0.1,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -4412,7 +4409,7 @@
       "selected_by": 0.4,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -4431,16 +4428,16 @@
       "position": "FWD",
       "now_cost": 49,
       "projected_points": 0.0,
-      "form": 5.4,
-      "season_ppg": 1.87,
+      "form": 4.5,
+      "season_ppg": 1.75,
       "season_points": 28,
       "season_minutes": 255,
       "selected_by": 0.7,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
-      "minutes_avg": 17.0,
-      "points_avg": 1.87,
+      "gws_played": 16,
+      "minutes_avg": 15.9,
+      "points_avg": 1.75,
       "xg_recent": 3.14,
       "xa_recent": 0.0,
       "bonus_recent": 5,
@@ -4525,7 +4522,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.736
+      "target_points": 2.737
     },
     {
       "player_id": 174,
@@ -4785,7 +4782,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.877
+      "target_points": 3.878
     },
     {
       "player_id": 184,
@@ -4811,7 +4808,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.667
+      "target_points": 1.668
     },
     {
       "player_id": 185,
@@ -4837,7 +4834,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.777
+      "target_points": 2.778
     },
     {
       "player_id": 186,
@@ -4863,7 +4860,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.63
+      "target_points": 1.631
     },
     {
       "player_id": 187,
@@ -4915,7 +4912,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.08
+      "target_points": 3.081
     },
     {
       "player_id": 189,
@@ -4967,7 +4964,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.542
+      "target_points": 0.543
     },
     {
       "player_id": 191,
@@ -5071,7 +5068,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.307
+      "target_points": 3.305
     },
     {
       "player_id": 195,
@@ -5097,7 +5094,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.696
+      "target_points": 0.694
     },
     {
       "player_id": 196,
@@ -5175,7 +5172,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.512
+      "target_points": 2.513
     },
     {
       "player_id": 199,
@@ -5212,22 +5209,22 @@
       "now_cost": 58,
       "projected_points": 0.299,
       "form": 0.0,
-      "season_ppg": 1.6,
+      "season_ppg": 1.5,
       "season_points": 24,
       "season_minutes": 634,
       "selected_by": 3.7,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 42.3,
-      "points_avg": 1.6,
+      "gws_played": 16,
+      "minutes_avg": 39.6,
+      "points_avg": 1.5,
       "xg_recent": 0.4,
       "xa_recent": 0.22,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 1.485
+      "target_points": 1.486
     },
     {
       "player_id": 201,
@@ -5461,7 +5458,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 1.646
+      "target_points": 1.647
     },
     {
       "player_id": 210,
@@ -5513,7 +5510,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.688
+      "target_points": 3.689
     },
     {
       "player_id": 212,
@@ -5565,7 +5562,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.374
+      "target_points": 2.375
     },
     {
       "player_id": 214,
@@ -5591,7 +5588,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.74
+      "target_points": 2.741
     },
     {
       "player_id": 215,
@@ -5799,7 +5796,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.666
+      "target_points": 2.663
     },
     {
       "player_id": 223,
@@ -5825,7 +5822,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.095
+      "target_points": 3.093
     },
     {
       "player_id": 224,
@@ -5851,7 +5848,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.083
+      "target_points": 1.082
     },
     {
       "player_id": 225,
@@ -5981,7 +5978,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 3.445
+      "target_points": 3.446
     },
     {
       "player_id": 230,
@@ -6163,7 +6160,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 4.226
+      "target_points": 4.227
     },
     {
       "player_id": 237,
@@ -6177,7 +6174,7 @@
       "season_ppg": 3.5,
       "season_points": 56,
       "season_minutes": 1156,
-      "selected_by": 4.4,
+      "selected_by": 4.3,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -6189,7 +6186,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.596
+      "target_points": 3.597
     },
     {
       "player_id": 238,
@@ -6215,7 +6212,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.715
+      "target_points": 2.716
     },
     {
       "player_id": 239,
@@ -6293,7 +6290,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.869
+      "target_points": 1.87
     },
     {
       "player_id": 242,
@@ -6423,7 +6420,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.313
+      "target_points": 2.314
     },
     {
       "player_id": 247,
@@ -6449,7 +6446,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.373
+      "target_points": 2.374
     },
     {
       "player_id": 248,
@@ -6489,7 +6486,7 @@
       "season_ppg": 4.75,
       "season_points": 76,
       "season_minutes": 1332,
-      "selected_by": 11.4,
+      "selected_by": 11.3,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -6501,7 +6498,7 @@
       "opp_short": "SUN",
       "is_home": true,
       "fdr": 2,
-      "target_points": 4.03
+      "target_points": 4.028
     },
     {
       "player_id": 250,
@@ -6605,7 +6602,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.194
+      "target_points": 1.195
     },
     {
       "player_id": 254,
@@ -6787,7 +6784,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.758
+      "target_points": 2.759
     },
     {
       "player_id": 261,
@@ -6813,7 +6810,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.986
+      "target_points": 2.987
     },
     {
       "player_id": 262,
@@ -6865,7 +6862,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.115
+      "target_points": 2.116
     },
     {
       "player_id": 264,
@@ -6917,7 +6914,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.537
+      "target_points": 2.538
     },
     {
       "player_id": 266,
@@ -6969,7 +6966,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.996
+      "target_points": 1.997
     },
     {
       "player_id": 268,
@@ -6983,7 +6980,7 @@
       "season_ppg": 3.12,
       "season_points": 50,
       "season_minutes": 1063,
-      "selected_by": 1.2,
+      "selected_by": 1.1,
       "status": "i",
       "chance_next_round": 0,
       "gws_played": 16,
@@ -7073,7 +7070,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.663
+      "target_points": 3.66
     },
     {
       "player_id": 272,
@@ -7307,7 +7304,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.178
+      "target_points": 2.179
     },
     {
       "player_id": 281,
@@ -7463,7 +7460,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.045
+      "target_points": 3.046
     },
     {
       "player_id": 287,
@@ -7541,7 +7538,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.386
+      "target_points": 2.387
     },
     {
       "player_id": 290,
@@ -7567,7 +7564,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.055
+      "target_points": 3.056
     },
     {
       "player_id": 291,
@@ -7841,7 +7838,7 @@
       "season_ppg": 0.0,
       "season_points": 0,
       "season_minutes": 0,
-      "selected_by": 2.9,
+      "selected_by": 2.8,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -7983,7 +7980,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.69
+      "target_points": 1.691
     },
     {
       "player_id": 307,
@@ -8061,7 +8058,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.173
+      "target_points": 1.174
     },
     {
       "player_id": 310,
@@ -8087,7 +8084,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.605
+      "target_points": 1.606
     },
     {
       "player_id": 311,
@@ -8165,7 +8162,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.054
+      "target_points": 2.055
     },
     {
       "player_id": 314,
@@ -8243,7 +8240,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.636
+      "target_points": 2.633
     },
     {
       "player_id": 317,
@@ -8555,7 +8552,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.212
+      "target_points": 3.213
     },
     {
       "player_id": 329,
@@ -8633,7 +8630,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.301
+      "target_points": 3.302
     },
     {
       "player_id": 332,
@@ -8659,7 +8656,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.394
+      "target_points": 3.395
     },
     {
       "player_id": 333,
@@ -8699,7 +8696,7 @@
       "season_ppg": 5.31,
       "season_points": 85,
       "season_minutes": 1440,
-      "selected_by": 15.0,
+      "selected_by": 15.1,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -8711,7 +8708,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.825
+      "target_points": 3.826
     },
     {
       "player_id": 335,
@@ -8737,7 +8734,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.833
+      "target_points": 2.834
     },
     {
       "player_id": 336,
@@ -8803,7 +8800,7 @@
       "season_ppg": 3.56,
       "season_points": 57,
       "season_minutes": 1440,
-      "selected_by": 0.8,
+      "selected_by": 0.7,
       "status": "s",
       "chance_next_round": 0,
       "gws_played": 16,
@@ -8841,7 +8838,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.054
+      "target_points": 3.055
     },
     {
       "player_id": 340,
@@ -8867,7 +8864,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.157
+      "target_points": 1.158
     },
     {
       "player_id": 341,
@@ -8945,7 +8942,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.671
+      "target_points": 1.672
     },
     {
       "player_id": 344,
@@ -8997,7 +8994,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.54
+      "target_points": 2.541
     },
     {
       "player_id": 346,
@@ -9011,7 +9008,7 @@
       "season_ppg": 5.19,
       "season_points": 83,
       "season_minutes": 1389,
-      "selected_by": 28.1,
+      "selected_by": 28.3,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -9023,7 +9020,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.452
+      "target_points": 4.45
     },
     {
       "player_id": 347,
@@ -9049,7 +9046,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.68
+      "target_points": 1.679
     },
     {
       "player_id": 348,
@@ -9271,7 +9268,7 @@
       "season_ppg": 3.5,
       "season_points": 56,
       "season_minutes": 1260,
-      "selected_by": 12.3,
+      "selected_by": 12.2,
       "status": "d",
       "chance_next_round": 25,
       "gws_played": 16,
@@ -9335,7 +9332,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.847
+      "target_points": 2.848
     },
     {
       "player_id": 359,
@@ -9427,7 +9424,7 @@
       "season_ppg": 4.38,
       "season_points": 70,
       "season_minutes": 1402,
-      "selected_by": 8.4,
+      "selected_by": 8.5,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -9439,7 +9436,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.631
+      "target_points": 3.632
     },
     {
       "player_id": 363,
@@ -9543,7 +9540,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.898
+      "target_points": 4.899
     },
     {
       "player_id": 367,
@@ -9557,7 +9554,7 @@
       "season_ppg": 3.62,
       "season_points": 58,
       "season_minutes": 778,
-      "selected_by": 5.1,
+      "selected_by": 5.2,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -9569,7 +9566,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.169
+      "target_points": 4.17
     },
     {
       "player_id": 368,
@@ -9583,7 +9580,7 @@
       "season_ppg": 3.56,
       "season_points": 57,
       "season_minutes": 1098,
-      "selected_by": 16.9,
+      "selected_by": 16.8,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -9621,7 +9618,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.278
+      "target_points": 2.279
     },
     {
       "player_id": 370,
@@ -9699,7 +9696,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.714
+      "target_points": 2.715
     },
     {
       "player_id": 373,
@@ -9777,7 +9774,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.216
+      "target_points": 2.217
     },
     {
       "player_id": 376,
@@ -9829,7 +9826,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.089
+      "target_points": 3.09
     },
     {
       "player_id": 378,
@@ -9869,7 +9866,7 @@
       "season_ppg": 4.75,
       "season_points": 76,
       "season_minutes": 1229,
-      "selected_by": 23.8,
+      "selected_by": 23.6,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -9881,7 +9878,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 4.439
+      "target_points": 4.437
     },
     {
       "player_id": 380,
@@ -9933,7 +9930,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.681
+      "target_points": 1.682
     },
     {
       "player_id": 382,
@@ -10011,7 +10008,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.321
+      "target_points": 3.322
     },
     {
       "player_id": 385,
@@ -10037,7 +10034,7 @@
       "opp_short": "AVL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.936
+      "target_points": 3.937
     },
     {
       "player_id": 386,
@@ -10349,7 +10346,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.167
+      "target_points": 3.168
     },
     {
       "player_id": 398,
@@ -10389,7 +10386,7 @@
       "season_ppg": 3.75,
       "season_points": 60,
       "season_minutes": 686,
-      "selected_by": 18.3,
+      "selected_by": 18.2,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -10427,7 +10424,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.423
+      "target_points": 3.424
     },
     {
       "player_id": 401,
@@ -10453,7 +10450,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.609
+      "target_points": 2.607
     },
     {
       "player_id": 402,
@@ -10557,7 +10554,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.627
+      "target_points": 2.628
     },
     {
       "player_id": 406,
@@ -10701,7 +10698,7 @@
       "season_ppg": 7.12,
       "season_points": 114,
       "season_minutes": 1429,
-      "selected_by": 78.7,
+      "selected_by": 78.8,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -10713,7 +10710,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 6.255
+      "target_points": 6.253
     },
     {
       "player_id": 412,
@@ -10739,7 +10736,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.66
+      "target_points": 2.661
     },
     {
       "player_id": 413,
@@ -10817,7 +10814,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.094
+      "target_points": 2.095
     },
     {
       "player_id": 416,
@@ -10869,7 +10866,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.257
+      "target_points": 2.258
     },
     {
       "player_id": 418,
@@ -11091,7 +11088,7 @@
       "season_ppg": 5.38,
       "season_points": 86,
       "season_minutes": 1350,
-      "selected_by": 19.9,
+      "selected_by": 20.0,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -11143,7 +11140,7 @@
       "season_ppg": 3.94,
       "season_points": 63,
       "season_minutes": 883,
-      "selected_by": 5.4,
+      "selected_by": 5.3,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -11155,7 +11152,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 3.728
+      "target_points": 3.729
     },
     {
       "player_id": 429,
@@ -11181,7 +11178,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.54
+      "target_points": 2.541
     },
     {
       "player_id": 430,
@@ -11233,7 +11230,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 1.51
+      "target_points": 1.511
     },
     {
       "player_id": 432,
@@ -11259,7 +11256,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 2.67
+      "target_points": 2.671
     },
     {
       "player_id": 433,
@@ -11467,7 +11464,7 @@
       "opp_short": "NFO",
       "is_home": true,
       "fdr": 2,
-      "target_points": 1.695
+      "target_points": 1.693
     },
     {
       "player_id": 441,
@@ -11623,7 +11620,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 0.886
+      "target_points": 0.887
     },
     {
       "player_id": 447,
@@ -11793,7 +11790,7 @@
       "season_ppg": 6.12,
       "season_points": 98,
       "season_minutes": 1411,
-      "selected_by": 24.2,
+      "selected_by": 24.3,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -11805,7 +11802,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 4.895
+      "target_points": 4.896
     },
     {
       "player_id": 454,
@@ -11831,7 +11828,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.644
+      "target_points": 2.645
     },
     {
       "player_id": 455,
@@ -11883,7 +11880,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.811
+      "target_points": 2.812
     },
     {
       "player_id": 457,
@@ -11909,7 +11906,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.589
+      "target_points": 3.59
     },
     {
       "player_id": 458,
@@ -11935,7 +11932,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.199
+      "target_points": 2.2
     },
     {
       "player_id": 459,
@@ -11961,7 +11958,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.83
+      "target_points": 2.831
     },
     {
       "player_id": 460,
@@ -11987,7 +11984,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.673
+      "target_points": 2.674
     },
     {
       "player_id": 461,
@@ -12039,7 +12036,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 0.956
+      "target_points": 0.957
     },
     {
       "player_id": 463,
@@ -12117,7 +12114,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.652
+      "target_points": 2.649
     },
     {
       "player_id": 466,
@@ -12221,7 +12218,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.586
+      "target_points": 2.587
     },
     {
       "player_id": 470,
@@ -12455,7 +12452,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.646
+      "target_points": 1.647
     },
     {
       "player_id": 479,
@@ -12495,7 +12492,7 @@
       "season_ppg": 4.31,
       "season_points": 69,
       "season_minutes": 1350,
-      "selected_by": 15.5,
+      "selected_by": 15.4,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -12585,7 +12582,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.687
+      "target_points": 3.688
     },
     {
       "player_id": 484,
@@ -12793,7 +12790,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.33
+      "target_points": 2.327
     },
     {
       "player_id": 492,
@@ -12923,7 +12920,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.35
+      "target_points": 3.351
     },
     {
       "player_id": 497,
@@ -12937,7 +12934,7 @@
       "season_ppg": 0.0,
       "season_points": 0,
       "season_minutes": 0,
-      "selected_by": 12.8,
+      "selected_by": 12.9,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -13041,7 +13038,7 @@
       "season_ppg": 1.31,
       "season_points": 21,
       "season_minutes": 736,
-      "selected_by": 0.1,
+      "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
       "gws_played": 16,
@@ -13053,7 +13050,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.824
+      "target_points": 2.825
     },
     {
       "player_id": 502,
@@ -13105,7 +13102,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.861
+      "target_points": 2.862
     },
     {
       "player_id": 504,
@@ -13339,7 +13336,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.589
+      "target_points": 3.59
     },
     {
       "player_id": 513,
@@ -13391,7 +13388,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.408
+      "target_points": 2.409
     },
     {
       "player_id": 515,
@@ -13417,7 +13414,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 4.033
+      "target_points": 4.034
     },
     {
       "player_id": 516,
@@ -13521,7 +13518,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.112
+      "target_points": 1.113
     },
     {
       "player_id": 520,
@@ -13547,7 +13544,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.256
+      "target_points": 1.257
     },
     {
       "player_id": 521,
@@ -13599,7 +13596,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.128
+      "target_points": 2.129
     },
     {
       "player_id": 523,
@@ -13677,7 +13674,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.442
+      "target_points": 2.443
     },
     {
       "player_id": 526,
@@ -13703,7 +13700,7 @@
       "opp_short": "BOU",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.482
+      "target_points": 3.479
     },
     {
       "player_id": 527,
@@ -13885,7 +13882,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.598
+      "target_points": 3.599
     },
     {
       "player_id": 534,
@@ -14197,7 +14194,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.211
+      "target_points": 2.212
     },
     {
       "player_id": 546,
@@ -14275,7 +14272,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 1.605
+      "target_points": 1.606
     },
     {
       "player_id": 549,
@@ -14353,7 +14350,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.145
+      "target_points": 2.146
     },
     {
       "player_id": 552,
@@ -14367,7 +14364,7 @@
       "season_ppg": 2.06,
       "season_points": 33,
       "season_minutes": 664,
-      "selected_by": 3.3,
+      "selected_by": 3.2,
       "status": "d",
       "chance_next_round": 75,
       "gws_played": 16,
@@ -14379,7 +14376,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.213
+      "target_points": 2.211
     },
     {
       "player_id": 553,
@@ -14405,7 +14402,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.009
+      "target_points": 2.007
     },
     {
       "player_id": 554,
@@ -14509,7 +14506,7 @@
       "opp_short": "CRY",
       "is_home": false,
       "fdr": 2,
-      "target_points": 3.552
+      "target_points": 3.553
     },
     {
       "player_id": 558,
@@ -14535,7 +14532,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.143
+      "target_points": 3.144
     },
     {
       "player_id": 559,
@@ -14572,15 +14569,15 @@
       "now_cost": 44,
       "projected_points": 0.278,
       "form": 0.0,
-      "season_ppg": 0.6,
+      "season_ppg": 0.56,
       "season_points": 9,
       "season_minutes": 285,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 19.0,
-      "points_avg": 0.6,
+      "gws_played": 16,
+      "minutes_avg": 17.8,
+      "points_avg": 0.56,
       "xg_recent": 0.0,
       "xa_recent": 0.0,
       "bonus_recent": 0,
@@ -14604,7 +14601,7 @@
       "selected_by": 0.0,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -14639,7 +14636,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.036
+      "target_points": 2.037
     },
     {
       "player_id": 563,
@@ -14731,7 +14728,7 @@
       "season_ppg": 4.62,
       "season_points": 74,
       "season_minutes": 1440,
-      "selected_by": 7.5,
+      "selected_by": 7.6,
       "status": "a",
       "chance_next_round": null,
       "gws_played": 16,
@@ -14778,24 +14775,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 53,
-      "projected_points": 1.238,
-      "form": 1.0,
-      "season_ppg": 0.6,
+      "projected_points": 0.831,
+      "form": 0.8,
+      "season_ppg": 0.56,
       "season_points": 9,
-      "season_minutes": 131,
+      "season_minutes": 141,
       "selected_by": 0.1,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 8.7,
-      "points_avg": 0.6,
-      "xg_recent": 0.58,
-      "xa_recent": 0.23,
+      "gws_played": 16,
+      "minutes_avg": 8.8,
+      "points_avg": 0.56,
+      "xg_recent": 0.75,
+      "xa_recent": 0.3,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 1.448
+      "target_points": 1.089
     },
     {
       "player_id": 569,
@@ -14821,7 +14818,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.4
+      "target_points": 2.398
     },
     {
       "player_id": 570,
@@ -14847,7 +14844,7 @@
       "opp_short": "BHA",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.96
+      "target_points": 1.961
     },
     {
       "player_id": 571,
@@ -14873,7 +14870,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.065
+      "target_points": 3.066
     },
     {
       "player_id": 572,
@@ -14977,7 +14974,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.704
+      "target_points": 1.705
     },
     {
       "player_id": 576,
@@ -15029,7 +15026,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 0.487
+      "target_points": 0.488
     },
     {
       "player_id": 578,
@@ -15069,7 +15066,7 @@
       "season_ppg": 4.0,
       "season_points": 64,
       "season_minutes": 1109,
-      "selected_by": 5.2,
+      "selected_by": 5.1,
       "status": "s",
       "chance_next_round": 0,
       "gws_played": 16,
@@ -15133,7 +15130,7 @@
       "opp_short": "MUN",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.641
+      "target_points": 2.642
     },
     {
       "player_id": 582,
@@ -15142,24 +15139,24 @@
       "team_short": "AVL",
       "position": "FWD",
       "now_cost": 53,
-      "projected_points": 1.681,
-      "form": 2.8,
-      "season_ppg": 1.0,
+      "projected_points": 1.548,
+      "form": 2.3,
+      "season_ppg": 0.94,
       "season_points": 15,
       "season_minutes": 82,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 5.5,
-      "points_avg": 1.0,
+      "gws_played": 16,
+      "minutes_avg": 5.1,
+      "points_avg": 0.94,
       "xg_recent": 1.16,
       "xa_recent": 0.0,
       "bonus_recent": 2,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.701
+      "target_points": 1.552
     },
     {
       "player_id": 583,
@@ -15168,24 +15165,24 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.868,
-      "form": 2.0,
-      "season_ppg": 1.53,
-      "season_points": 23,
-      "season_minutes": 817,
+      "projected_points": 2.881,
+      "form": 1.8,
+      "season_ppg": 1.5,
+      "season_points": 24,
+      "season_minutes": 896,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 54.5,
-      "points_avg": 1.53,
-      "xg_recent": 0.1,
-      "xa_recent": 0.62,
+      "gws_played": 16,
+      "minutes_avg": 56.0,
+      "points_avg": 1.5,
+      "xg_recent": 0.14,
+      "xa_recent": 0.79,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.74
+      "target_points": 2.7
     },
     {
       "player_id": 584,
@@ -15211,7 +15208,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.131
+      "target_points": 2.132
     },
     {
       "player_id": 585,
@@ -15315,7 +15312,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.064
+      "target_points": 2.065
     },
     {
       "player_id": 589,
@@ -15393,7 +15390,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.165
+      "target_points": 3.166
     },
     {
       "player_id": 592,
@@ -15419,7 +15416,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.293
+      "target_points": 2.294
     },
     {
       "player_id": 593,
@@ -15445,7 +15442,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 1.468
+      "target_points": 1.469
     },
     {
       "player_id": 594,
@@ -15508,15 +15505,15 @@
       "now_cost": 43,
       "projected_points": 0.204,
       "form": 0.0,
-      "season_ppg": 0.4,
+      "season_ppg": 0.38,
       "season_points": 6,
       "season_minutes": 158,
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 15,
-      "minutes_avg": 10.5,
-      "points_avg": 0.4,
+      "gws_played": 16,
+      "minutes_avg": 9.9,
+      "points_avg": 0.38,
       "xg_recent": 0.03,
       "xa_recent": 0.02,
       "bonus_recent": 0,
@@ -15532,24 +15529,24 @@
       "team_short": "AVL",
       "position": "GK",
       "now_cost": 51,
-      "projected_points": 3.074,
-      "form": 3.4,
-      "season_ppg": 3.2,
-      "season_points": 48,
-      "season_minutes": 1260,
+      "projected_points": 3.127,
+      "form": 4.0,
+      "season_ppg": 3.44,
+      "season_points": 55,
+      "season_minutes": 1350,
       "selected_by": 3.7,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
-      "minutes_avg": 84.0,
-      "points_avg": 3.2,
+      "gws_played": 16,
+      "minutes_avg": 84.4,
+      "points_avg": 3.44,
       "xg_recent": 0.0,
       "xa_recent": 0.01,
-      "bonus_recent": 5,
+      "bonus_recent": 6,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 3.239
+      "target_points": 3.368
     },
     {
       "player_id": 598,
@@ -15601,7 +15598,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.093
+      "target_points": 2.09
     },
     {
       "player_id": 600,
@@ -15766,7 +15763,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 40,
-      "projected_points": 0.028,
+      "projected_points": 0.027,
       "form": 0.0,
       "season_ppg": 0.0,
       "season_points": 0,
@@ -15774,7 +15771,7 @@
       "selected_by": 0.1,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -15783,7 +15780,7 @@
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.028
+      "target_points": 0.027
     },
     {
       "player_id": 607,
@@ -15800,7 +15797,7 @@
       "selected_by": 0.0,
       "status": "u",
       "chance_next_round": 0,
-      "gws_played": 15,
+      "gws_played": 16,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -15896,24 +15893,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 0.409,
-      "form": 1.6,
-      "season_ppg": 1.5,
-      "season_points": 21,
-      "season_minutes": 363,
+      "projected_points": 0.721,
+      "form": 1.5,
+      "season_ppg": 1.47,
+      "season_points": 22,
+      "season_minutes": 365,
       "selected_by": 0.2,
       "status": "a",
       "chance_next_round": 100,
-      "gws_played": 14,
-      "minutes_avg": 25.9,
-      "points_avg": 1.5,
+      "gws_played": 15,
+      "minutes_avg": 24.3,
+      "points_avg": 1.47,
       "xg_recent": 0.0,
       "xa_recent": 0.14,
       "bonus_recent": 2,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.347
+      "target_points": 1.541
     },
     {
       "player_id": 612,
@@ -15965,7 +15962,7 @@
       "opp_short": "EVE",
       "is_home": false,
       "fdr": 3,
-      "target_points": 3.009
+      "target_points": 3.01
     },
     {
       "player_id": 614,
@@ -16043,7 +16040,7 @@
       "opp_short": "NEW",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.388
+      "target_points": 2.389
     },
     {
       "player_id": 617,
@@ -16079,16 +16076,16 @@
       "position": "MID",
       "now_cost": 59,
       "projected_points": 0.0,
-      "form": 1.2,
-      "season_ppg": 1.21,
+      "form": 1.0,
+      "season_ppg": 1.13,
       "season_points": 17,
       "season_minutes": 304,
       "selected_by": 0.1,
       "status": "i",
       "chance_next_round": 0,
-      "gws_played": 14,
-      "minutes_avg": 21.7,
-      "points_avg": 1.21,
+      "gws_played": 15,
+      "minutes_avg": 20.3,
+      "points_avg": 1.13,
       "xg_recent": 0.84,
       "xa_recent": 0.26,
       "bonus_recent": 0,
@@ -16329,7 +16326,7 @@
       "opp_short": "HUL",
       "is_home": false,
       "fdr": 3,
-      "target_points": 2.966
+      "target_points": 2.967
     },
     {
       "player_id": 628,
@@ -16390,24 +16387,24 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.262,
-      "form": 3.2,
-      "season_ppg": 1.23,
-      "season_points": 16,
-      "season_minutes": 472,
+      "projected_points": 2.468,
+      "form": 3.7,
+      "season_ppg": 1.57,
+      "season_points": 22,
+      "season_minutes": 562,
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 13,
-      "minutes_avg": 36.3,
-      "points_avg": 1.23,
+      "gws_played": 14,
+      "minutes_avg": 40.1,
+      "points_avg": 1.57,
       "xg_recent": 0.22,
       "xa_recent": 0.3,
       "bonus_recent": 1,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.568
+      "target_points": 2.859
     },
     {
       "player_id": 631,
@@ -16416,24 +16413,24 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 60,
-      "projected_points": 2.232,
-      "form": 3.2,
-      "season_ppg": 2.0,
-      "season_points": 26,
-      "season_minutes": 320,
+      "projected_points": 2.287,
+      "form": 2.8,
+      "season_ppg": 1.93,
+      "season_points": 27,
+      "season_minutes": 337,
       "selected_by": 0.1,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 13,
-      "minutes_avg": 24.6,
-      "points_avg": 2.0,
+      "gws_played": 14,
+      "minutes_avg": 24.1,
+      "points_avg": 1.93,
       "xg_recent": 0.51,
       "xa_recent": 0.78,
       "bonus_recent": 1,
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.389
+      "target_points": 2.415
     },
     {
       "player_id": 632,
@@ -16511,7 +16508,7 @@
       "opp_short": "MCI",
       "is_home": true,
       "fdr": 4,
-      "target_points": 3.33
+      "target_points": 3.328
     },
     {
       "player_id": 635,
@@ -16641,7 +16638,7 @@
       "opp_short": "FUL",
       "is_home": false,
       "fdr": 2,
-      "target_points": 2.867
+      "target_points": 2.868
     },
     {
       "player_id": 640,
@@ -16667,7 +16664,7 @@
       "opp_short": "BRE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.115
+      "target_points": 2.112
     },
     {
       "player_id": 641,
@@ -16719,7 +16716,7 @@
       "opp_short": "LIV",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.887
+      "target_points": 2.888
     },
     {
       "player_id": 643,
@@ -16849,7 +16846,7 @@
       "opp_short": "ARS",
       "is_home": true,
       "fdr": 4,
-      "target_points": 2.689
+      "target_points": 2.69
     },
     {
       "player_id": 648,
@@ -17057,7 +17054,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 1.987
+      "target_points": 1.988
     },
     {
       "player_id": 656,
@@ -17083,7 +17080,7 @@
       "opp_short": "CHE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 2.544
+      "target_points": 2.545
     },
     {
       "player_id": 657,
@@ -17222,24 +17219,24 @@
       "team_short": "CHE",
       "position": "MID",
       "now_cost": 45,
-      "projected_points": 0.112,
+      "projected_points": 0.124,
       "form": 0.0,
-      "season_ppg": 0.09,
+      "season_ppg": 0.08,
       "season_points": 1,
       "season_minutes": 3,
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 11,
-      "minutes_avg": 0.3,
-      "points_avg": 0.09,
+      "gws_played": 12,
+      "minutes_avg": 0.2,
+      "points_avg": 0.08,
       "xg_recent": 0.0,
       "xa_recent": 0.0,
       "bonus_recent": 0,
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 0.108
+      "target_points": 0.117
     },
     {
       "player_id": 663,
@@ -17360,7 +17357,7 @@
       "selected_by": 0.4,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 11,
+      "gws_played": 12,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -17412,6 +17409,32 @@
       "selected_by": 0.1,
       "status": "a",
       "chance_next_round": null,
+      "gws_played": 9,
+      "minutes_avg": 0.0,
+      "points_avg": 0.0,
+      "xg_recent": 0.0,
+      "xa_recent": 0.0,
+      "bonus_recent": 0,
+      "opp_short": "COV",
+      "is_home": false,
+      "fdr": 2,
+      "target_points": 0.047
+    },
+    {
+      "player_id": 670,
+      "web_name": "Subuloye",
+      "team_id": 6,
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 40,
+      "projected_points": 0.035,
+      "form": 0.0,
+      "season_ppg": 0.0,
+      "season_points": 0,
+      "season_minutes": 0,
+      "selected_by": 0.0,
+      "status": "a",
+      "chance_next_round": null,
       "gws_played": 8,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
@@ -17421,33 +17444,7 @@
       "opp_short": "COV",
       "is_home": false,
       "fdr": 2,
-      "target_points": 0.048
-    },
-    {
-      "player_id": 670,
-      "web_name": "Subuloye",
-      "team_id": 6,
-      "team_short": "CHE",
-      "position": "DEF",
-      "now_cost": 40,
-      "projected_points": 0.034,
-      "form": 0.0,
-      "season_ppg": 0.0,
-      "season_points": 0,
-      "season_minutes": 0,
-      "selected_by": 0.0,
-      "status": "a",
-      "chance_next_round": null,
-      "gws_played": 7,
-      "minutes_avg": 0.0,
-      "points_avg": 0.0,
-      "xg_recent": 0.0,
-      "xa_recent": 0.0,
-      "bonus_recent": 0,
-      "opp_short": "COV",
-      "is_home": false,
-      "fdr": 2,
-      "target_points": 0.034
+      "target_points": 0.035
     },
     {
       "player_id": 671,
@@ -17482,7 +17479,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 0.099,
+      "projected_points": 0.071,
       "form": 0.0,
       "season_ppg": 0.0,
       "season_points": 0,
@@ -17490,7 +17487,7 @@
       "selected_by": 0.0,
       "status": "a",
       "chance_next_round": null,
-      "gws_played": 6,
+      "gws_played": 7,
       "minutes_avg": 0.0,
       "points_avg": 0.0,
       "xg_recent": 0.0,
@@ -17499,7 +17496,7 @@
       "opp_short": "LEE",
       "is_home": true,
       "fdr": 3,
-      "target_points": 0.097
+      "target_points": 0.07
     },
     {
       "player_id": 673,

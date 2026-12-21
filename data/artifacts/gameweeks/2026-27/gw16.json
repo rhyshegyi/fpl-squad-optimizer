@@ -14,7 +14,7 @@
   "name": "Gameweek 16",
   "deadline": "2026-12-19T11:00:00Z",
   "frozen_at": "2026-12-18T19:55:40.267363+00:00",
-  "scored_at": null,
+  "scored_at": "2026-12-21T22:42:34.157813+00:00",
   "squad": {
     "total_cost": 999,
     "projected_points": 63.4,
@@ -5666,6 +5666,157 @@
       "position": "DEF",
       "now_cost": 40,
       "projected": 0.063
+    }
+  ],
+  "result": {
+    "points": 75,
+    "starter_points": 62,
+    "captain_id": 411,
+    "captain_points": 13,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 13,
+    "fpl_average": 65,
+    "fpl_highest": 155,
+    "scores_final": false
+  },
+  "accuracy": {
+    "players_appeared": 310,
+    "mae": 2.016,
+    "rmse": 3.019,
+    "bias": 0.722,
+    "spearman": 0.3682
+  },
+  "misses": [
+    {
+      "web_name": "Kelleher",
+      "team_short": "BRE",
+      "position": "GK",
+      "projected": 3.337,
+      "actual": -4,
+      "minutes": 30
+    },
+    {
+      "web_name": "Palmer",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 5.765,
+      "actual": 1,
+      "minutes": 28
+    },
+    {
+      "web_name": "Robinson",
+      "team_short": "FUL",
+      "position": "DEF",
+      "projected": 1.691,
+      "actual": -3,
+      "minutes": 48
+    },
+    {
+      "web_name": "Gomes",
+      "team_short": "AVL",
+      "position": "MID",
+      "projected": 2.504,
+      "actual": -2,
+      "minutes": 54
+    },
+    {
+      "web_name": "Colwill",
+      "team_short": "CHE",
+      "position": "DEF",
+      "projected": 3.255,
+      "actual": 0,
+      "minutes": 90
+    },
+    {
+      "web_name": "\u00d8degaard",
+      "team_short": "ARS",
+      "position": "MID",
+      "projected": 5.243,
+      "actual": 2,
+      "minutes": 82
+    },
+    {
+      "web_name": "Evanilson",
+      "team_short": "BOU",
+      "position": "FWD",
+      "projected": 5.157,
+      "actual": 2,
+      "minutes": 64
+    },
+    {
+      "web_name": "Gibbs-White",
+      "team_short": "NFO",
+      "position": "MID",
+      "projected": 5.062,
+      "actual": 2,
+      "minutes": 90
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Barnes",
+      "team_short": "NEW",
+      "position": "MID",
+      "projected": 3.843,
+      "actual": 18,
+      "minutes": 90
+    },
+    {
+      "web_name": "Alysson",
+      "team_short": "AVL",
+      "position": "MID",
+      "projected": 2.371,
+      "actual": 15,
+      "minutes": 72
+    },
+    {
+      "web_name": "Gakpo",
+      "team_short": "LIV",
+      "position": "MID",
+      "projected": 3.12,
+      "actual": 15,
+      "minutes": 87
+    },
+    {
+      "web_name": "Osorio",
+      "team_short": "CRY",
+      "position": "MID",
+      "projected": 2.074,
+      "actual": 13,
+      "minutes": 45
+    },
+    {
+      "web_name": "Gomez",
+      "team_short": "BHA",
+      "position": "MID",
+      "projected": 5.327,
+      "actual": 16,
+      "minutes": 79
+    },
+    {
+      "web_name": "B.Fernandes",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 4.803,
+      "actual": 15,
+      "minutes": 90
+    },
+    {
+      "web_name": "James",
+      "team_short": "LEE",
+      "position": "MID",
+      "projected": 1.227,
+      "actual": 11,
+      "minutes": 28
+    },
+    {
+      "web_name": "I.Sangar\u00e9",
+      "team_short": "NFO",
+      "position": "MID",
+      "projected": 0.981,
+      "actual": 9,
+      "minutes": 90
     }
   ]
 }
