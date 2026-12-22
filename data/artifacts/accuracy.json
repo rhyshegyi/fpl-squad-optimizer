@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T22:42:35.042024+00:00",
+  "generated_at": "2026-12-22T14:25:47.753245+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 13,
     "total_points": 724,
     "mean_points": 55.7,
-    "mean_fpl_average": 50.7,
-    "weeks_beating_average": 8,
-    "weeks_rated": 12,
+    "mean_fpl_average": 52.0,
+    "weeks_beating_average": 9,
+    "weeks_rated": 13,
     "mean_mae": 1.98,
     "mean_spearman": 0.341
   },
@@ -4891,12 +4891,12 @@
       "deadline": "2026-12-19T11:00:00Z",
       "frozen_at": "2026-12-18T19:55:40.267363+00:00",
       "points": 75,
-      "fpl_average": 65,
-      "beat_average": 10,
+      "fpl_average": 68,
+      "beat_average": 7,
       "captain_points": 13,
       "captain_blanked": false,
       "points_left_on_bench": 13,
-      "scores_final": false,
+      "scores_final": true,
       "mae": 2.016,
       "spearman": 0.3682,
       "players_appeared": 310,
@@ -5304,19 +5304,7 @@
           "team_short": "AVL",
           "position": "DEF",
           "now_cost": 44,
-          "projected_points": 3.219,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
-          "player_id": 106,
-          "web_name": "Thiago",
-          "team_id": 4,
-          "team_short": "BRE",
-          "position": "FWD",
-          "now_cost": 78,
-          "projected_points": 4.271,
+          "projected_points": 3.316,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5327,8 +5315,8 @@
           "team_id": 5,
           "team_short": "BHA",
           "position": "GK",
-          "now_cost": 49,
-          "projected_points": 4.186,
+          "now_cost": 50,
+          "projected_points": 4.121,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5340,7 +5328,7 @@
           "team_short": "BHA",
           "position": "DEF",
           "now_cost": 58,
-          "projected_points": 4.279,
+          "projected_points": 4.494,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5352,7 +5340,7 @@
           "team_short": "BHA",
           "position": "MID",
           "now_cost": 64,
-          "projected_points": 5.419,
+          "projected_points": 5.897,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5364,8 +5352,20 @@
           "team_short": "CHE",
           "position": "MID",
           "now_cost": 66,
-          "projected_points": 4.398,
+          "projected_points": 4.757,
           "is_starter": true,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 271,
+          "web_name": "Muniz",
+          "team_id": 10,
+          "team_short": "FUL",
+          "position": "FWD",
+          "now_cost": 53,
+          "projected_points": 3.533,
+          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
@@ -5377,19 +5377,19 @@
           "position": "DEF",
           "now_cost": 42,
           "projected_points": 3.111,
-          "is_starter": true,
+          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
         {
-          "player_id": 321,
-          "web_name": "Walle Egeli",
-          "team_id": 12,
-          "team_short": "IPS",
+          "player_id": 346,
+          "web_name": "Calvert-Lewin",
+          "team_id": 13,
+          "team_short": "LEE",
           "position": "FWD",
-          "now_cost": 43,
-          "projected_points": 0.112,
-          "is_starter": false,
+          "now_cost": 65,
+          "projected_points": 4.461,
+          "is_starter": true,
           "is_captain": false,
           "is_vice": false
         },
@@ -5400,7 +5400,7 @@
           "team_short": "MCI",
           "position": "FWD",
           "now_cost": 159,
-          "projected_points": 5.738,
+          "projected_points": 6.204,
           "is_starter": true,
           "is_captain": false,
           "is_vice": true
@@ -5412,7 +5412,7 @@
           "team_short": "MUN",
           "position": "MID",
           "now_cost": 117,
-          "projected_points": 6.457,
+          "projected_points": 6.517,
           "is_starter": true,
           "is_captain": true,
           "is_vice": false
@@ -5424,7 +5424,7 @@
           "team_short": "MUN",
           "position": "MID",
           "now_cost": 75,
-          "projected_points": 4.71,
+          "projected_points": 4.675,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5436,7 +5436,7 @@
           "team_short": "NFO",
           "position": "MID",
           "now_cost": 80,
-          "projected_points": 4.979,
+          "projected_points": 5.38,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5448,7 +5448,7 @@
           "team_short": "TOT",
           "position": "GK",
           "now_cost": 45,
-          "projected_points": 3.339,
+          "projected_points": 3.295,
           "is_starter": false,
           "is_captain": false,
           "is_vice": false
@@ -5460,19 +5460,19 @@
           "team_short": "SUN",
           "position": "DEF",
           "now_cost": 41,
-          "projected_points": 2.893,
-          "is_starter": false,
+          "projected_points": 3.259,
+          "is_starter": true,
           "is_captain": false,
           "is_vice": false
         },
         {
-          "player_id": 539,
-          "web_name": "O'Nien",
-          "team_id": 20,
-          "team_short": "SUN",
+          "player_id": 586,
+          "web_name": "Mendy",
+          "team_id": 11,
+          "team_short": "HUL",
           "position": "DEF",
-          "now_cost": 39,
-          "projected_points": 2.389,
+          "now_cost": 41,
+          "projected_points": 2.78,
           "is_starter": false,
           "is_captain": false,
           "is_vice": false
@@ -5487,9 +5487,9 @@
       "gameweeks_scored": 13,
       "total_points": 724,
       "mean_points": 55.7,
-      "mean_fpl_average": 50.7,
-      "weeks_beating_average": 8,
-      "weeks_rated": 12,
+      "mean_fpl_average": 52.0,
+      "weeks_beating_average": 9,
+      "weeks_rated": 13,
       "mean_mae": 1.98,
       "mean_spearman": 0.341
     }
@@ -5528,7 +5528,7 @@
       "bonus": 11,
       "ppg": 6.56,
       "value": 18.1,
-      "selected_by": 54.7,
+      "selected_by": 54.9,
       "in_target_squad": true
     },
     {
@@ -5564,7 +5564,7 @@
       "bonus": 11,
       "ppg": 6.12,
       "value": 15.08,
-      "selected_by": 24.3,
+      "selected_by": 24.5,
       "in_target_squad": true
     },
     {
@@ -5582,8 +5582,8 @@
       "bonus": 8,
       "ppg": 5.94,
       "value": 16.96,
-      "selected_by": 14.7,
-      "in_target_squad": false
+      "selected_by": 14.8,
+      "in_target_squad": true
     },
     {
       "rank": 6,
@@ -5591,7 +5591,7 @@
       "web_name": "Verbruggen",
       "team_short": "BHA",
       "position": "GK",
-      "now_cost": 49,
+      "now_cost": 50,
       "points": 90,
       "games": 16,
       "minutes": 1440,
@@ -5599,9 +5599,9 @@
       "assists": 0,
       "bonus": 12,
       "ppg": 5.62,
-      "value": 18.37,
-      "selected_by": 28.4,
-      "in_target_squad": true
+      "value": 18.0,
+      "selected_by": 28.5,
+      "in_target_squad": false
     },
     {
       "rank": 7,
@@ -5618,7 +5618,7 @@
       "bonus": 5,
       "ppg": 5.56,
       "value": 17.8,
-      "selected_by": 5.4,
+      "selected_by": 5.6,
       "in_target_squad": false
     },
     {
@@ -5637,7 +5637,7 @@
       "ppg": 5.5,
       "value": 10.86,
       "selected_by": 37.2,
-      "in_target_squad": true
+      "in_target_squad": false
     },
     {
       "rank": 9,
@@ -5654,7 +5654,7 @@
       "bonus": 10,
       "ppg": 5.38,
       "value": 7.35,
-      "selected_by": 20.0,
+      "selected_by": 20.2,
       "in_target_squad": true
     },
     {
@@ -5672,7 +5672,7 @@
       "bonus": 7,
       "ppg": 5.31,
       "value": 10.24,
-      "selected_by": 30.6,
+      "selected_by": 30.7,
       "in_target_squad": false
     },
     {
@@ -5690,7 +5690,7 @@
       "bonus": 3,
       "ppg": 5.31,
       "value": 15.74,
-      "selected_by": 15.1,
+      "selected_by": 15.2,
       "in_target_squad": false
     },
     {
@@ -5699,7 +5699,7 @@
       "web_name": "Tavernier",
       "team_short": "BOU",
       "position": "MID",
-      "now_cost": 69,
+      "now_cost": 68,
       "points": 84,
       "games": 16,
       "minutes": 1274,
@@ -5707,8 +5707,8 @@
       "assists": 1,
       "bonus": 17,
       "ppg": 5.25,
-      "value": 12.17,
-      "selected_by": 36.1,
+      "value": 12.35,
+      "selected_by": 35.4,
       "in_target_squad": false
     },
     {
@@ -5726,7 +5726,7 @@
       "bonus": 15,
       "ppg": 5.25,
       "value": 17.87,
-      "selected_by": 14.7,
+      "selected_by": 14.8,
       "in_target_squad": true
     },
     {
@@ -5744,7 +5744,7 @@
       "bonus": 15,
       "ppg": 5.19,
       "value": 11.69,
-      "selected_by": 31.2,
+      "selected_by": 30.9,
       "in_target_squad": true
     },
     {
@@ -5762,8 +5762,8 @@
       "bonus": 14,
       "ppg": 5.19,
       "value": 12.77,
-      "selected_by": 28.3,
-      "in_target_squad": false
+      "selected_by": 28.7,
+      "in_target_squad": true
     },
     {
       "rank": 16,
@@ -5816,7 +5816,7 @@
       "bonus": 12,
       "ppg": 5.12,
       "value": 12.06,
-      "selected_by": 31.4,
+      "selected_by": 30.6,
       "in_target_squad": false
     },
     {
@@ -5870,7 +5870,7 @@
       "bonus": 12,
       "ppg": 4.81,
       "value": 11.32,
-      "selected_by": 19.7,
+      "selected_by": 19.8,
       "in_target_squad": false
     },
     {
@@ -5888,7 +5888,7 @@
       "bonus": 16,
       "ppg": 4.75,
       "value": 8.26,
-      "selected_by": 23.6,
+      "selected_by": 23.2,
       "in_target_squad": false
     },
     {
@@ -5906,7 +5906,7 @@
       "bonus": 10,
       "ppg": 4.75,
       "value": 13.33,
-      "selected_by": 11.3,
+      "selected_by": 11.4,
       "in_target_squad": false
     },
     {
@@ -5942,8 +5942,8 @@
       "bonus": 12,
       "ppg": 4.69,
       "value": 12.1,
-      "selected_by": 8.2,
-      "in_target_squad": true
+      "selected_by": 8.4,
+      "in_target_squad": false
     },
     {
       "rank": 26,
@@ -5960,7 +5960,7 @@
       "bonus": 7,
       "ppg": 4.69,
       "value": 14.42,
-      "selected_by": 20.3,
+      "selected_by": 20.2,
       "in_target_squad": false
     },
     {
@@ -5978,7 +5978,7 @@
       "bonus": 5,
       "ppg": 4.62,
       "value": 16.09,
-      "selected_by": 3.1,
+      "selected_by": 3.2,
       "in_target_squad": false
     },
     {
@@ -6014,8 +6014,8 @@
       "bonus": 9,
       "ppg": 4.56,
       "value": 14.6,
-      "selected_by": 2.4,
-      "in_target_squad": false
+      "selected_by": 3.0,
+      "in_target_squad": true
     },
     {
       "rank": 30,
@@ -6032,9 +6032,9 @@
       "bonus": 12,
       "ppg": 4.56,
       "value": 13.27,
-      "selected_by": 2.5,
+      "selected_by": 2.4,
       "in_target_squad": false
     }
   ],
-  "leaders_in_target_top10": 7
+  "leaders_in_target_top10": 6
 }
