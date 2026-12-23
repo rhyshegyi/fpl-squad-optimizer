@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T20:55:56.110217+00:00",
+  "generated_at": "2026-12-23T14:06:42.687255+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-22T20:53:36.044200+00:00",
+    "last_fetch": "2026-12-23T14:04:23.012270+00:00",
     "average_squad_value": 994,
     "current_gw": {
       "id": 16,
@@ -24,9 +24,21 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 59.6,
+    "projected_points": 59.58,
     "formation": "3-5-2",
     "picks": [
+      {
+        "player_id": 28,
+        "web_name": "Martinez",
+        "team_id": 6,
+        "team_short": "CHE",
+        "position": "GK",
+        "now_cost": 49,
+        "projected_points": 3.484,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
       {
         "player_id": 36,
         "web_name": "Maatsen",
@@ -40,13 +52,25 @@
         "is_vice": false
       },
       {
-        "player_id": 109,
-        "web_name": "Verbruggen",
-        "team_id": 5,
-        "team_short": "BHA",
-        "position": "GK",
-        "now_cost": 50,
-        "projected_points": 4.121,
+        "player_id": 88,
+        "web_name": "Kayode",
+        "team_id": 4,
+        "team_short": "BRE",
+        "position": "DEF",
+        "now_cost": 45,
+        "projected_points": 3.111,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 106,
+        "web_name": "Thiago",
+        "team_id": 4,
+        "team_short": "BRE",
+        "position": "FWD",
+        "now_cost": 79,
+        "projected_points": 4.652,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -71,6 +95,18 @@
         "position": "MID",
         "now_cost": 64,
         "projected_points": 5.897,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 127,
+        "web_name": "Gomez",
+        "team_id": 5,
+        "team_short": "BHA",
+        "position": "MID",
+        "now_cost": 50,
+        "projected_points": 4.81,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -112,13 +148,13 @@
         "is_vice": false
       },
       {
-        "player_id": 346,
-        "web_name": "Calvert-Lewin",
-        "team_id": 13,
-        "team_short": "LEE",
-        "position": "FWD",
-        "now_cost": 65,
-        "projected_points": 4.461,
+        "player_id": 384,
+        "web_name": "Donnarumma",
+        "team_id": 15,
+        "team_short": "MCI",
+        "position": "GK",
+        "now_cost": 53,
+        "projected_points": 3.773,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -148,18 +184,6 @@
         "is_vice": false
       },
       {
-        "player_id": 427,
-        "web_name": "Mbeumo",
-        "team_id": 16,
-        "team_short": "MUN",
-        "position": "MID",
-        "now_cost": 75,
-        "projected_points": 4.675,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 480,
         "web_name": "Gibbs-White",
         "team_id": 18,
@@ -172,18 +196,6 @@
         "is_vice": false
       },
       {
-        "player_id": 496,
-        "web_name": "Kinsky",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "GK",
-        "now_cost": 45,
-        "projected_points": 3.295,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 534,
         "web_name": "Hume",
         "team_id": 20,
@@ -192,18 +204,6 @@
         "now_cost": 41,
         "projected_points": 3.259,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 586,
-        "web_name": "Mendy",
-        "team_id": 11,
-        "team_short": "HUL",
-        "position": "DEF",
-        "now_cost": 41,
-        "projected_points": 2.78,
-        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       }

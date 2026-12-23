@@ -13,13 +13,25 @@
   "average_squad_value": 994,
   "name": "Gameweek 17",
   "deadline": "2026-12-26T11:00:00Z",
-  "frozen_at": "2026-12-22T20:56:14.724950+00:00",
+  "frozen_at": "2026-12-23T14:07:01.234747+00:00",
   "scored_at": null,
   "squad": {
     "total_cost": 1000,
-    "projected_points": 59.6,
+    "projected_points": 59.58,
     "formation": "3-5-2",
     "picks": [
+      {
+        "player_id": 28,
+        "web_name": "Martinez",
+        "team_id": 6,
+        "team_short": "CHE",
+        "position": "GK",
+        "now_cost": 49,
+        "projected_points": 3.484,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
       {
         "player_id": 36,
         "web_name": "Maatsen",
@@ -33,13 +45,25 @@
         "is_vice": false
       },
       {
-        "player_id": 109,
-        "web_name": "Verbruggen",
-        "team_id": 5,
-        "team_short": "BHA",
-        "position": "GK",
-        "now_cost": 50,
-        "projected_points": 4.121,
+        "player_id": 88,
+        "web_name": "Kayode",
+        "team_id": 4,
+        "team_short": "BRE",
+        "position": "DEF",
+        "now_cost": 45,
+        "projected_points": 3.111,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 106,
+        "web_name": "Thiago",
+        "team_id": 4,
+        "team_short": "BRE",
+        "position": "FWD",
+        "now_cost": 79,
+        "projected_points": 4.652,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -64,6 +88,18 @@
         "position": "MID",
         "now_cost": 64,
         "projected_points": 5.897,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 127,
+        "web_name": "Gomez",
+        "team_id": 5,
+        "team_short": "BHA",
+        "position": "MID",
+        "now_cost": 50,
+        "projected_points": 4.81,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -105,13 +141,13 @@
         "is_vice": false
       },
       {
-        "player_id": 346,
-        "web_name": "Calvert-Lewin",
-        "team_id": 13,
-        "team_short": "LEE",
-        "position": "FWD",
-        "now_cost": 65,
-        "projected_points": 4.461,
+        "player_id": 384,
+        "web_name": "Donnarumma",
+        "team_id": 15,
+        "team_short": "MCI",
+        "position": "GK",
+        "now_cost": 53,
+        "projected_points": 3.773,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -141,18 +177,6 @@
         "is_vice": false
       },
       {
-        "player_id": 427,
-        "web_name": "Mbeumo",
-        "team_id": 16,
-        "team_short": "MUN",
-        "position": "MID",
-        "now_cost": 75,
-        "projected_points": 4.675,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 480,
         "web_name": "Gibbs-White",
         "team_id": 18,
@@ -165,18 +189,6 @@
         "is_vice": false
       },
       {
-        "player_id": 496,
-        "web_name": "Kinsky",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "GK",
-        "now_cost": 45,
-        "projected_points": 3.295,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 534,
         "web_name": "Hume",
         "team_id": 20,
@@ -185,18 +197,6 @@
         "now_cost": 41,
         "projected_points": 3.259,
         "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 586,
-        "web_name": "Mendy",
-        "team_id": 11,
-        "team_short": "HUL",
-        "position": "DEF",
-        "now_cost": 41,
-        "projected_points": 2.78,
-        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       }
@@ -408,7 +408,7 @@
       "web_name": "Havertz",
       "team_short": "ARS",
       "position": "FWD",
-      "now_cost": 74,
+      "now_cost": 75,
       "projected": 3.737
     },
     {
@@ -544,7 +544,7 @@
       "web_name": "Tielemans",
       "team_short": "MUN",
       "position": "MID",
-      "now_cost": 56,
+      "now_cost": 55,
       "projected": 2.638
     },
     {
@@ -616,8 +616,8 @@
       "web_name": "Alysson",
       "team_short": "AVL",
       "position": "MID",
-      "now_cost": 50,
-      "projected": 2.993
+      "now_cost": 51,
+      "projected": 2.922
     },
     {
       "player_id": 53,
@@ -680,7 +680,7 @@
       "web_name": "Hill",
       "team_short": "BOU",
       "position": "DEF",
-      "now_cost": 59,
+      "now_cost": 60,
       "projected": 2.876
     },
     {
@@ -832,7 +832,7 @@
       "web_name": "Evanilson",
       "team_short": "BOU",
       "position": "FWD",
-      "now_cost": 68,
+      "now_cost": 67,
       "projected": 3.326
     },
     {
@@ -960,8 +960,8 @@
       "web_name": "O.Dango",
       "team_short": "BRE",
       "position": "MID",
-      "now_cost": 63,
-      "projected": 3.59
+      "now_cost": 64,
+      "projected": 3.757
     },
     {
       "player_id": 96,
@@ -1048,7 +1048,7 @@
       "web_name": "Thiago",
       "team_short": "BRE",
       "position": "FWD",
-      "now_cost": 78,
+      "now_cost": 79,
       "projected": 4.652
     },
     {
@@ -1128,7 +1128,7 @@
       "web_name": "Dunk",
       "team_short": "BHA",
       "position": "DEF",
-      "now_cost": 45,
+      "now_cost": 44,
       "projected": 0.0
     },
     {
@@ -1200,8 +1200,8 @@
       "web_name": "Georginio",
       "team_short": "BHA",
       "position": "FWD",
-      "now_cost": 52,
-      "projected": 1.983
+      "now_cost": 51,
+      "projected": 1.95
     },
     {
       "player_id": 126,
@@ -1528,7 +1528,7 @@
       "web_name": "N.Jackson",
       "team_short": "AVL",
       "position": "FWD",
-      "now_cost": 71,
+      "now_cost": 70,
       "projected": 3.952
     },
     {
@@ -1712,8 +1712,8 @@
       "web_name": "Shepherd",
       "team_short": "COV",
       "position": "MID",
-      "now_cost": 43,
-      "projected": 0.03
+      "now_cost": 42,
+      "projected": 0.048
     },
     {
       "player_id": 190,
@@ -2441,7 +2441,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 40,
-      "projected": 1.074
+      "projected": 0.0
     },
     {
       "player_id": 281,
@@ -2457,7 +2457,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 40,
-      "projected": 0.0
+      "projected": 0.74
     },
     {
       "player_id": 283,
@@ -2872,8 +2872,8 @@
       "web_name": "Muharemovi\u0107",
       "team_short": "LEE",
       "position": "DEF",
-      "now_cost": 54,
-      "projected": 2.617
+      "now_cost": 55,
+      "projected": 2.736
     },
     {
       "player_id": 335,
@@ -3272,8 +3272,8 @@
       "web_name": "Donnarumma",
       "team_short": "MCI",
       "position": "GK",
-      "now_cost": 54,
-      "projected": 3.71
+      "now_cost": 53,
+      "projected": 3.773
     },
     {
       "player_id": 385,
@@ -3648,7 +3648,7 @@
       "web_name": "Amad",
       "team_short": "MUN",
       "position": "MID",
-      "now_cost": 57,
+      "now_cost": 56,
       "projected": 0.817
     },
     {
@@ -3824,8 +3824,8 @@
       "web_name": "Barnes",
       "team_short": "NEW",
       "position": "MID",
-      "now_cost": 65,
-      "projected": 3.812
+      "now_cost": 66,
+      "projected": 4.2
     },
     {
       "player_id": 454,
@@ -5009,7 +5009,7 @@
       "team_short": "TOT",
       "position": "MID",
       "now_cost": 44,
-      "projected": 0.0
+      "projected": 1.92
     },
     {
       "player_id": 602,
