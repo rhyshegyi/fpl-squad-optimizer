@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:48:38.501355+00:00",
+  "generated_at": "2026-12-24T14:10:14.237796+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 13,
@@ -5298,18 +5298,6 @@
       "deadline": "2026-12-26T11:00:00Z",
       "squad": [
         {
-          "player_id": 28,
-          "web_name": "Martinez",
-          "team_id": 6,
-          "team_short": "CHE",
-          "position": "GK",
-          "now_cost": 49,
-          "projected_points": 3.484,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
           "player_id": 36,
           "web_name": "Maatsen",
           "team_id": 2,
@@ -5375,8 +5363,8 @@
           "team_id": 5,
           "team_short": "BHA",
           "position": "MID",
-          "now_cost": 50,
-          "projected_points": 4.81,
+          "now_cost": 51,
+          "projected_points": 4.802,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -5466,6 +5454,18 @@
           "is_vice": false
         },
         {
+          "player_id": 496,
+          "web_name": "Kinsky",
+          "team_id": 19,
+          "team_short": "TOT",
+          "position": "GK",
+          "now_cost": 45,
+          "projected_points": 3.295,
+          "is_starter": false,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
           "player_id": 534,
           "web_name": "Hume",
           "team_id": 20,
@@ -5528,7 +5528,7 @@
       "bonus": 11,
       "ppg": 6.56,
       "value": 18.1,
-      "selected_by": 55.1,
+      "selected_by": 55.2,
       "in_target_squad": true
     },
     {
@@ -5582,8 +5582,8 @@
       "bonus": 8,
       "ppg": 5.94,
       "value": 16.96,
-      "selected_by": 14.8,
-      "in_target_squad": false
+      "selected_by": 14.9,
+      "in_target_squad": true
     },
     {
       "rank": 6,
@@ -5600,8 +5600,8 @@
       "bonus": 12,
       "ppg": 5.62,
       "value": 18.0,
-      "selected_by": 28.6,
-      "in_target_squad": true
+      "selected_by": 28.7,
+      "in_target_squad": false
     },
     {
       "rank": 7,
@@ -5609,7 +5609,7 @@
       "web_name": "Gomez",
       "team_short": "BHA",
       "position": "MID",
-      "now_cost": 50,
+      "now_cost": 51,
       "points": 89,
       "games": 16,
       "minutes": 1344,
@@ -5617,8 +5617,8 @@
       "assists": 5,
       "bonus": 5,
       "ppg": 5.56,
-      "value": 17.8,
-      "selected_by": 5.9,
+      "value": 17.45,
+      "selected_by": 6.0,
       "in_target_squad": false
     },
     {
@@ -5637,7 +5637,7 @@
       "ppg": 5.5,
       "value": 10.86,
       "selected_by": 37.3,
-      "in_target_squad": true
+      "in_target_squad": false
     },
     {
       "rank": 9,
@@ -5654,7 +5654,7 @@
       "bonus": 10,
       "ppg": 5.38,
       "value": 7.35,
-      "selected_by": 20.4,
+      "selected_by": 20.6,
       "in_target_squad": true
     },
     {
@@ -5690,7 +5690,7 @@
       "bonus": 3,
       "ppg": 5.31,
       "value": 15.45,
-      "selected_by": 15.4,
+      "selected_by": 15.5,
       "in_target_squad": false
     },
     {
@@ -5708,7 +5708,7 @@
       "bonus": 17,
       "ppg": 5.25,
       "value": 12.35,
-      "selected_by": 34.5,
+      "selected_by": 34.1,
       "in_target_squad": false
     },
     {
@@ -5744,7 +5744,7 @@
       "bonus": 15,
       "ppg": 5.19,
       "value": 11.86,
-      "selected_by": 30.3,
+      "selected_by": 30.2,
       "in_target_squad": true
     },
     {
@@ -5762,7 +5762,7 @@
       "bonus": 14,
       "ppg": 5.19,
       "value": 12.77,
-      "selected_by": 29.1,
+      "selected_by": 29.2,
       "in_target_squad": true
     },
     {
@@ -5816,7 +5816,7 @@
       "bonus": 12,
       "ppg": 5.12,
       "value": 12.24,
-      "selected_by": 29.5,
+      "selected_by": 29.0,
       "in_target_squad": false
     },
     {
@@ -5870,7 +5870,7 @@
       "bonus": 12,
       "ppg": 4.81,
       "value": 11.32,
-      "selected_by": 19.9,
+      "selected_by": 20.0,
       "in_target_squad": false
     },
     {
@@ -5888,7 +5888,7 @@
       "bonus": 16,
       "ppg": 4.75,
       "value": 8.26,
-      "selected_by": 22.8,
+      "selected_by": 22.6,
       "in_target_squad": false
     },
     {
@@ -5906,7 +5906,7 @@
       "bonus": 10,
       "ppg": 4.75,
       "value": 13.33,
-      "selected_by": 11.4,
+      "selected_by": 11.5,
       "in_target_squad": false
     },
     {
@@ -5924,7 +5924,7 @@
       "bonus": 6,
       "ppg": 4.75,
       "value": 9.5,
-      "selected_by": 42.2,
+      "selected_by": 42.3,
       "in_target_squad": false
     },
     {
@@ -5960,7 +5960,7 @@
       "bonus": 7,
       "ppg": 4.69,
       "value": 14.42,
-      "selected_by": 20.0,
+      "selected_by": 19.9,
       "in_target_squad": false
     },
     {
@@ -6014,8 +6014,8 @@
       "bonus": 9,
       "ppg": 4.56,
       "value": 14.31,
-      "selected_by": 3.5,
-      "in_target_squad": false
+      "selected_by": 3.7,
+      "in_target_squad": true
     },
     {
       "rank": 30,
@@ -6032,9 +6032,9 @@
       "bonus": 12,
       "ppg": 4.56,
       "value": 13.27,
-      "selected_by": 2.4,
+      "selected_by": 2.3,
       "in_target_squad": false
     }
   ],
-  "leaders_in_target_top10": 7
+  "leaders_in_target_top10": 6
 }

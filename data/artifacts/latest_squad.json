@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T20:48:26.817739+00:00",
+  "generated_at": "2026-12-24T14:09:49.648711+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-23T20:46:51.040279+00:00",
-    "average_squad_value": 994,
+    "last_fetch": "2026-12-24T14:06:47.880346+00:00",
+    "average_squad_value": 995,
     "current_gw": {
       "id": 16,
       "name": "Gameweek 16"
@@ -23,22 +23,10 @@
     }
   },
   "squad": {
-    "total_cost": 1000,
-    "projected_points": 59.58,
+    "total_cost": 997,
+    "projected_points": 59.57,
     "formation": "3-5-2",
     "picks": [
-      {
-        "player_id": 28,
-        "web_name": "Martinez",
-        "team_id": 6,
-        "team_short": "CHE",
-        "position": "GK",
-        "now_cost": 49,
-        "projected_points": 3.484,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
       {
         "player_id": 36,
         "web_name": "Maatsen",
@@ -105,8 +93,8 @@
         "team_id": 5,
         "team_short": "BHA",
         "position": "MID",
-        "now_cost": 50,
-        "projected_points": 4.81,
+        "now_cost": 51,
+        "projected_points": 4.802,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -192,6 +180,18 @@
         "now_cost": 80,
         "projected_points": 5.38,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 496,
+        "web_name": "Kinsky",
+        "team_id": 19,
+        "team_short": "TOT",
+        "position": "GK",
+        "now_cost": 45,
+        "projected_points": 3.295,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },

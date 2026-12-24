@@ -10,28 +10,16 @@
     ],
     "objective": "poisson"
   },
-  "average_squad_value": 994,
+  "average_squad_value": 995,
   "name": "Gameweek 17",
   "deadline": "2026-12-26T11:00:00Z",
-  "frozen_at": "2026-12-23T20:48:38.470266+00:00",
+  "frozen_at": "2026-12-24T14:10:14.189742+00:00",
   "scored_at": null,
   "squad": {
-    "total_cost": 1000,
-    "projected_points": 59.58,
+    "total_cost": 997,
+    "projected_points": 59.57,
     "formation": "3-5-2",
     "picks": [
-      {
-        "player_id": 28,
-        "web_name": "Martinez",
-        "team_id": 6,
-        "team_short": "CHE",
-        "position": "GK",
-        "now_cost": 49,
-        "projected_points": 3.484,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
       {
         "player_id": 36,
         "web_name": "Maatsen",
@@ -98,8 +86,8 @@
         "team_id": 5,
         "team_short": "BHA",
         "position": "MID",
-        "now_cost": 50,
-        "projected_points": 4.81,
+        "now_cost": 51,
+        "projected_points": 4.802,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -185,6 +173,18 @@
         "now_cost": 80,
         "projected_points": 5.38,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 496,
+        "web_name": "Kinsky",
+        "team_id": 19,
+        "team_short": "TOT",
+        "position": "GK",
+        "now_cost": 45,
+        "projected_points": 3.295,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -1216,8 +1216,8 @@
       "web_name": "Gomez",
       "team_short": "BHA",
       "position": "MID",
-      "now_cost": 50,
-      "projected": 4.81
+      "now_cost": 51,
+      "projected": 4.802
     },
     {
       "player_id": 128,
@@ -1232,7 +1232,7 @@
       "web_name": "Ayari",
       "team_short": "BHA",
       "position": "MID",
-      "now_cost": 53,
+      "now_cost": 52,
       "projected": 3.228
     },
     {
@@ -1624,8 +1624,8 @@
       "web_name": "Bidwell",
       "team_short": "COV",
       "position": "DEF",
-      "now_cost": 40,
-      "projected": 0.027
+      "now_cost": 39,
+      "projected": 0.038
     },
     {
       "player_id": 179,
@@ -1880,8 +1880,8 @@
       "web_name": "Wharton",
       "team_short": "CRY",
       "position": "MID",
-      "now_cost": 53,
-      "projected": 1.937
+      "now_cost": 52,
+      "projected": 1.923
     },
     {
       "player_id": 211,
@@ -2297,7 +2297,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 52,
-      "projected": 0.102
+      "projected": 0.136
     },
     {
       "player_id": 263,
@@ -2641,7 +2641,7 @@
       "team_short": "IPS",
       "position": "DEF",
       "now_cost": 39,
-      "projected": 1.237
+      "projected": 1.65
     },
     {
       "player_id": 306,
@@ -2745,7 +2745,7 @@
       "team_short": "IPS",
       "position": "MID",
       "now_cost": 53,
-      "projected": 0.248
+      "projected": 0.331
     },
     {
       "player_id": 319,
@@ -4264,8 +4264,8 @@
       "web_name": "Davies",
       "team_short": "TOT",
       "position": "DEF",
-      "now_cost": 39,
-      "projected": 0.185
+      "now_cost": 38,
+      "projected": 0.193
     },
     {
       "player_id": 509,
@@ -5281,7 +5281,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 50,
-      "projected": 0.782
+      "projected": 1.042
     },
     {
       "player_id": 636,
