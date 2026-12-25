@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T20:46:13.850355+00:00",
+  "generated_at": "2026-12-25T14:07:40.842731+00:00",
   "horizon": 6,
   "quality_weight": 0.7,
-  "budget_tenths": 995,
+  "budget_tenths": 994,
   "pipeline_state": {
-    "last_fetch": "2026-12-24T20:43:38.832068+00:00",
-    "average_squad_value": 995,
+    "last_fetch": "2026-12-25T14:04:23.007941+00:00",
+    "average_squad_value": 994,
     "current_gw": {
       "id": 16,
       "name": "Gameweek 16"
@@ -25,19 +25,19 @@
     }
   },
   "squad": {
-    "total_cost": 995,
-    "projected_points": 61.33,
+    "total_cost": 994,
+    "projected_points": 61.36,
     "formation": "3-4-3",
     "picks": [
       {
-        "player_id": 52,
-        "web_name": "Alysson",
-        "team_id": 2,
-        "team_short": "AVL",
-        "position": "MID",
-        "now_cost": 51,
-        "projected_points": 4.027,
-        "is_starter": false,
+        "player_id": 109,
+        "web_name": "Verbruggen",
+        "team_id": 5,
+        "team_short": "BHA",
+        "position": "GK",
+        "now_cost": 50,
+        "projected_points": 4.418,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -66,18 +66,6 @@
         "is_vice": false
       },
       {
-        "player_id": 156,
-        "web_name": "Neto",
-        "team_id": 6,
-        "team_short": "CHE",
-        "position": "MID",
-        "now_cost": 66,
-        "projected_points": 4.72,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 166,
         "web_name": "N.Jackson",
         "team_id": 2,
@@ -86,6 +74,18 @@
         "now_cost": 70,
         "projected_points": 4.82,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 279,
+        "web_name": "Ajayi",
+        "team_id": 11,
+        "team_short": "HUL",
+        "position": "DEF",
+        "now_cost": 42,
+        "projected_points": 3.737,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -109,6 +109,18 @@
         "position": "FWD",
         "now_cost": 65,
         "projected_points": 4.749,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "team_id": 14,
+        "team_short": "LIV",
+        "position": "MID",
+        "now_cost": 81,
+        "projected_points": 5.028,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -150,30 +162,6 @@
         "is_vice": false
       },
       {
-        "player_id": 496,
-        "web_name": "Kinsky",
-        "team_id": 19,
-        "team_short": "TOT",
-        "position": "GK",
-        "now_cost": 45,
-        "projected_points": 3.399,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 504,
-        "web_name": "Vuskovic",
-        "team_id": 5,
-        "team_short": "BHA",
-        "position": "DEF",
-        "now_cost": 56,
-        "projected_points": 4.47,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 534,
         "web_name": "Hume",
         "team_id": 20,
@@ -181,7 +169,7 @@
         "position": "DEF",
         "now_cost": 41,
         "projected_points": 3.804,
-        "is_starter": false,
+        "is_starter": true,
         "is_captain": false,
         "is_vice": false
       },
@@ -193,7 +181,7 @@
         "position": "GK",
         "now_cost": 47,
         "projected_points": 4.023,
-        "is_starter": true,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -205,6 +193,18 @@
         "position": "DEF",
         "now_cost": 41,
         "projected_points": 3.802,
+        "is_starter": false,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 613,
+        "web_name": "Ahoka",
+        "team_id": 20,
+        "team_short": "SUN",
+        "position": "MID",
+        "now_cost": 44,
+        "projected_points": 3.078,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -488,7 +488,7 @@
       "team_id": 1,
       "team_short": "ARS",
       "position": "DEF",
-      "now_cost": 46,
+      "now_cost": 45,
       "projected_points": 3.635
     },
     {
@@ -2801,8 +2801,8 @@
       "team_id": 11,
       "team_short": "HUL",
       "position": "MID",
-      "now_cost": 43,
-      "projected_points": 0.032
+      "now_cost": 42,
+      "projected_points": 0.048
     },
     {
       "player_id": 289,
@@ -4304,7 +4304,7 @@
       "team_id": 19,
       "team_short": "TOT",
       "position": "MID",
-      "now_cost": 52,
+      "now_cost": 51,
       "projected_points": 2.818
     },
     {
