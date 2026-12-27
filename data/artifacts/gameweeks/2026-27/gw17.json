@@ -14,7 +14,7 @@
   "name": "Gameweek 17",
   "deadline": "2026-12-26T11:00:00Z",
   "frozen_at": "2026-12-25T20:43:31.763256+00:00",
-  "scored_at": null,
+  "scored_at": "2026-12-27T23:01:45.777594+00:00",
   "squad": {
     "total_cost": 997,
     "projected_points": 59.57,
@@ -5690,6 +5690,157 @@
       "position": "GK",
       "now_cost": 40,
       "projected": 0.06
+    }
+  ],
+  "result": {
+    "points": 59,
+    "starter_points": 53,
+    "captain_id": 426,
+    "captain_points": 6,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 21,
+    "fpl_average": 57,
+    "fpl_highest": 136,
+    "scores_final": false
+  },
+  "accuracy": {
+    "players_appeared": 306,
+    "mae": 1.922,
+    "rmse": 2.884,
+    "bias": 0.772,
+    "spearman": 0.3864
+  },
+  "misses": [
+    {
+      "web_name": "Gibbs-White",
+      "team_short": "NFO",
+      "position": "MID",
+      "projected": 5.38,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Wirtz",
+      "team_short": "LIV",
+      "position": "MID",
+      "projected": 4.246,
+      "actual": 1,
+      "minutes": 19
+    },
+    {
+      "web_name": "Gro\u00df",
+      "team_short": "BHA",
+      "position": "MID",
+      "projected": 5.897,
+      "actual": 3,
+      "minutes": 90
+    },
+    {
+      "web_name": "Cherki",
+      "team_short": "MCI",
+      "position": "MID",
+      "projected": 2.815,
+      "actual": 0,
+      "minutes": 9
+    },
+    {
+      "web_name": "Gomez",
+      "team_short": "BHA",
+      "position": "MID",
+      "projected": 4.802,
+      "actual": 2,
+      "minutes": 70
+    },
+    {
+      "web_name": "O.Dango",
+      "team_short": "BRE",
+      "position": "MID",
+      "projected": 3.757,
+      "actual": 1,
+      "minutes": 58
+    },
+    {
+      "web_name": "Neto",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 4.757,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Thiago",
+      "team_short": "BRE",
+      "position": "FWD",
+      "projected": 4.652,
+      "actual": 2,
+      "minutes": 90
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Jo\u00e3o Pedro",
+      "team_short": "CHE",
+      "position": "FWD",
+      "projected": 2.541,
+      "actual": 17,
+      "minutes": 65
+    },
+    {
+      "web_name": "Hinshelwood",
+      "team_short": "BHA",
+      "position": "MID",
+      "projected": 2.905,
+      "actual": 16,
+      "minutes": 90
+    },
+    {
+      "web_name": "N.Angulo",
+      "team_short": "SUN",
+      "position": "MID",
+      "projected": 1.773,
+      "actual": 12,
+      "minutes": 90
+    },
+    {
+      "web_name": "Ouattara",
+      "team_short": "IPS",
+      "position": "DEF",
+      "projected": 1.861,
+      "actual": 11,
+      "minutes": 90
+    },
+    {
+      "web_name": "Sadiki",
+      "team_short": "SUN",
+      "position": "MID",
+      "projected": 1.334,
+      "actual": 10,
+      "minutes": 90
+    },
+    {
+      "web_name": "Rashford",
+      "team_short": "MUN",
+      "position": "MID",
+      "projected": 2.427,
+      "actual": 11,
+      "minutes": 87
+    },
+    {
+      "web_name": "Gusto",
+      "team_short": "CHE",
+      "position": "DEF",
+      "projected": 1.508,
+      "actual": 10,
+      "minutes": 74
+    },
+    {
+      "web_name": "Kostoulas",
+      "team_short": "BHA",
+      "position": "FWD",
+      "projected": 3.153,
+      "actual": 11,
+      "minutes": 70
     }
   ]
 }
