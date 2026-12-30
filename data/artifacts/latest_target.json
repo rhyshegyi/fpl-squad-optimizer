@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T14:35:29.974274+00:00",
+  "generated_at": "2026-12-30T21:30:37.432007+00:00",
   "horizon": 6,
   "quality_weight": 0.7,
   "budget_tenths": 997,
   "pipeline_state": {
-    "last_fetch": "2026-12-30T14:32:57.256745+00:00",
+    "last_fetch": "2026-12-30T21:28:44.511385+00:00",
     "average_squad_value": 997,
     "current_gw": {
       "id": 18,
@@ -17,14 +17,14 @@
     },
     "data_health": {
       "players_tracked": 692,
-      "players_disagreeing": 0,
+      "players_disagreeing": 151,
       "latest_gw_on_file": 18,
-      "latest_result": "2026-12-29T20:15:00+00:00",
+      "latest_result": "2026-12-30T19:30:00+00:00",
       "gameweek_in_progress": {
         "id": 18,
         "name": "Gameweek 18",
-        "matches_played": 3,
-        "matches_started": 3,
+        "matches_played": 4,
+        "matches_started": 10,
         "matches_total": 10
       },
       "bonus_pending": null
@@ -54,7 +54,7 @@
         "team_short": "BHA",
         "position": "GK",
         "now_cost": 50,
-        "projected_points": 4.248,
+        "projected_points": 4.247,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -66,7 +66,7 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 59,
-        "projected_points": 5.138,
+        "projected_points": 5.137,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -78,7 +78,7 @@
         "team_short": "AVL",
         "position": "FWD",
         "now_cost": 70,
-        "projected_points": 5.322,
+        "projected_points": 5.321,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -90,7 +90,7 @@
         "team_short": "LEE",
         "position": "DEF",
         "now_cost": 49,
-        "projected_points": 4.069,
+        "projected_points": 4.068,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -126,7 +126,7 @@
         "team_short": "MCI",
         "position": "FWD",
         "now_cost": 159,
-        "projected_points": 6.389,
+        "projected_points": 6.388,
         "is_starter": true,
         "is_captain": true,
         "is_vice": false
@@ -162,7 +162,7 @@
         "team_short": "TOT",
         "position": "GK",
         "now_cost": 45,
-        "projected_points": 3.509,
+        "projected_points": 3.508,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -174,7 +174,7 @@
         "team_short": "BHA",
         "position": "DEF",
         "now_cost": 57,
-        "projected_points": 4.49,
+        "projected_points": 4.489,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -186,7 +186,7 @@
         "team_short": "SUN",
         "position": "DEF",
         "now_cost": 42,
-        "projected_points": 3.758,
+        "projected_points": 3.757,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -198,7 +198,7 @@
         "team_short": "SUN",
         "position": "DEF",
         "now_cost": 39,
-        "projected_points": 3.522,
+        "projected_points": 3.521,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
@@ -225,7 +225,7 @@
       "team_short": "ARS",
       "position": "GK",
       "now_cost": 62,
-      "projected_points": 3.943
+      "projected_points": 3.859
     },
     {
       "player_id": 2,
@@ -234,7 +234,7 @@
       "team_short": "ARS",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 0.157
+      "projected_points": 0.134
     },
     {
       "player_id": 3,
@@ -243,7 +243,7 @@
       "team_short": "ARS",
       "position": "GK",
       "now_cost": 48,
-      "projected_points": 0.057
+      "projected_points": 0.043
     },
     {
       "player_id": 4,
@@ -252,7 +252,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 84,
-      "projected_points": 4.296
+      "projected_points": 4.408
     },
     {
       "player_id": 5,
@@ -261,7 +261,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 65,
-      "projected_points": 2.568
+      "projected_points": 2.658
     },
     {
       "player_id": 6,
@@ -270,7 +270,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 60,
-      "projected_points": 2.396
+      "projected_points": 2.368
     },
     {
       "player_id": 7,
@@ -279,7 +279,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 1.579
+      "projected_points": 1.311
     },
     {
       "player_id": 8,
@@ -288,7 +288,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 55,
-      "projected_points": 3.242
+      "projected_points": 2.83
     },
     {
       "player_id": 9,
@@ -297,7 +297,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 52,
-      "projected_points": 2.374
+      "projected_points": 2.942
     },
     {
       "player_id": 10,
@@ -306,7 +306,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 52,
-      "projected_points": 4.047
+      "projected_points": 3.522
     },
     {
       "player_id": 11,
@@ -315,7 +315,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 1.013
+      "projected_points": 1.015
     },
     {
       "player_id": 12,
@@ -333,7 +333,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 74,
-      "projected_points": 4.07
+      "projected_points": 4.085
     },
     {
       "player_id": 14,
@@ -342,7 +342,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 62,
-      "projected_points": 2.749
+      "projected_points": 2.971
     },
     {
       "player_id": 15,
@@ -351,7 +351,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 69,
-      "projected_points": 4.914
+      "projected_points": 4.721
     },
     {
       "player_id": 16,
@@ -360,7 +360,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 62,
-      "projected_points": 3.287
+      "projected_points": 3.543
     },
     {
       "player_id": 17,
@@ -369,7 +369,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 56,
-      "projected_points": 1.935
+      "projected_points": 1.955
     },
     {
       "player_id": 18,
@@ -387,7 +387,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 0.585
+      "projected_points": 0.846
     },
     {
       "player_id": 20,
@@ -396,7 +396,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 0.947
+      "projected_points": 0.845
     },
     {
       "player_id": 21,
@@ -441,7 +441,7 @@
       "team_short": "ARS",
       "position": "FWD",
       "now_cost": 69,
-      "projected_points": 1.944
+      "projected_points": 1.987
     },
     {
       "player_id": 26,
@@ -450,7 +450,7 @@
       "team_short": "ARS",
       "position": "FWD",
       "now_cost": 76,
-      "projected_points": 4.438
+      "projected_points": 4.707
     },
     {
       "player_id": 27,
@@ -468,7 +468,7 @@
       "team_short": "CHE",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 3.231
+      "projected_points": 3.23
     },
     {
       "player_id": 29,
@@ -477,7 +477,7 @@
       "team_short": "AVL",
       "position": "GK",
       "now_cost": 44,
-      "projected_points": 0.475
+      "projected_points": 0.474
     },
     {
       "player_id": 30,
@@ -495,7 +495,7 @@
       "team_short": "ARS",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.852
+      "projected_points": 2.889
     },
     {
       "player_id": 32,
@@ -513,7 +513,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.72
+      "projected_points": 0.0
     },
     {
       "player_id": 34,
@@ -522,7 +522,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.087
+      "projected_points": 2.086
     },
     {
       "player_id": 35,
@@ -540,7 +540,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 3.144
+      "projected_points": 3.143
     },
     {
       "player_id": 37,
@@ -684,7 +684,7 @@
       "team_short": "AVL",
       "position": "MID",
       "now_cost": 51,
-      "projected_points": 2.667
+      "projected_points": 3.556
     },
     {
       "player_id": 53,
@@ -729,7 +729,7 @@
       "team_short": "BOU",
       "position": "GK",
       "now_cost": 45,
-      "projected_points": 3.078
+      "projected_points": 3.077
     },
     {
       "player_id": 58,
@@ -756,7 +756,7 @@
       "team_short": "BOU",
       "position": "DEF",
       "now_cost": 60,
-      "projected_points": 3.975
+      "projected_points": 2.981
     },
     {
       "player_id": 61,
@@ -792,7 +792,7 @@
       "team_short": "BOU",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.572
+      "projected_points": 2.571
     },
     {
       "player_id": 65,
@@ -891,7 +891,7 @@
       "team_short": "BOU",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 2.159
+      "projected_points": 0.0
     },
     {
       "player_id": 76,
@@ -927,7 +927,7 @@
       "team_short": "BOU",
       "position": "FWD",
       "now_cost": 65,
-      "projected_points": 4.32
+      "projected_points": 4.319
     },
     {
       "player_id": 80,
@@ -954,7 +954,7 @@
       "team_short": "BRE",
       "position": "GK",
       "now_cost": 50,
-      "projected_points": 2.933
+      "projected_points": 2.932
     },
     {
       "player_id": 83,
@@ -981,7 +981,7 @@
       "team_short": "BRE",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 3.431
+      "projected_points": 3.43
     },
     {
       "player_id": 86,
@@ -999,7 +999,7 @@
       "team_short": "BRE",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 3.428
+      "projected_points": 3.427
     },
     {
       "player_id": 88,
@@ -1008,7 +1008,7 @@
       "team_short": "BRE",
       "position": "DEF",
       "now_cost": 46,
-      "projected_points": 3.422
+      "projected_points": 3.421
     },
     {
       "player_id": 89,
@@ -1035,7 +1035,7 @@
       "team_short": "COV",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.391
+      "projected_points": 2.39
     },
     {
       "player_id": 92,
@@ -1170,7 +1170,7 @@
       "team_short": "BRE",
       "position": "FWD",
       "now_cost": 80,
-      "projected_points": 4.086
+      "projected_points": 4.085
     },
     {
       "player_id": 107,
@@ -1179,7 +1179,7 @@
       "team_short": "BRE",
       "position": "FWD",
       "now_cost": 44,
-      "projected_points": 0.024
+      "projected_points": 0.032
     },
     {
       "player_id": 108,
@@ -1197,7 +1197,7 @@
       "team_short": "BHA",
       "position": "GK",
       "now_cost": 50,
-      "projected_points": 4.248
+      "projected_points": 4.247
     },
     {
       "player_id": 110,
@@ -1206,7 +1206,7 @@
       "team_short": "COV",
       "position": "GK",
       "now_cost": 44,
-      "projected_points": 2.522
+      "projected_points": 2.521
     },
     {
       "player_id": 111,
@@ -1224,7 +1224,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 51,
-      "projected_points": 3.888
+      "projected_points": 3.887
     },
     {
       "player_id": 113,
@@ -1233,7 +1233,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 3.691
+      "projected_points": 3.69
     },
     {
       "player_id": 114,
@@ -1242,7 +1242,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.761
+      "projected_points": 3.681
     },
     {
       "player_id": 115,
@@ -1251,7 +1251,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 59,
-      "projected_points": 5.138
+      "projected_points": 5.137
     },
     {
       "player_id": 116,
@@ -1287,7 +1287,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.071
+      "projected_points": 2.07
     },
     {
       "player_id": 120,
@@ -1296,7 +1296,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 0.667
+      "projected_points": 0.666
     },
     {
       "player_id": 121,
@@ -1341,7 +1341,7 @@
       "team_short": "BHA",
       "position": "FWD",
       "now_cost": 51,
-      "projected_points": 1.95
+      "projected_points": 1.949
     },
     {
       "player_id": 126,
@@ -1386,7 +1386,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 1.39
+      "projected_points": 1.389
     },
     {
       "player_id": 131,
@@ -1440,7 +1440,7 @@
       "team_short": "CHE",
       "position": "FWD",
       "now_cost": 57,
-      "projected_points": 2.529
+      "projected_points": 2.528
     },
     {
       "player_id": 137,
@@ -1458,7 +1458,7 @@
       "team_short": "BHA",
       "position": "FWD",
       "now_cost": 54,
-      "projected_points": 4.663
+      "projected_points": 4.662
     },
     {
       "player_id": 139,
@@ -1512,7 +1512,7 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 47,
-      "projected_points": 2.26
+      "projected_points": 2.259
     },
     {
       "player_id": 145,
@@ -1521,7 +1521,7 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 1.929
+      "projected_points": 1.928
     },
     {
       "player_id": 146,
@@ -1593,7 +1593,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.738
+      "projected_points": 2.737
     },
     {
       "player_id": 154,
@@ -1674,7 +1674,7 @@
       "team_short": "MUN",
       "position": "MID",
       "now_cost": 46,
-      "projected_points": 1.829
+      "projected_points": 0.0
     },
     {
       "player_id": 163,
@@ -1701,7 +1701,7 @@
       "team_short": "CHE",
       "position": "FWD",
       "now_cost": 77,
-      "projected_points": 3.448
+      "projected_points": 4.596
     },
     {
       "player_id": 166,
@@ -1710,7 +1710,7 @@
       "team_short": "AVL",
       "position": "FWD",
       "now_cost": 70,
-      "projected_points": 5.322
+      "projected_points": 5.321
     },
     {
       "player_id": 167,
@@ -1719,7 +1719,7 @@
       "team_short": "NFO",
       "position": "FWD",
       "now_cost": 53,
-      "projected_points": 3.838
+      "projected_points": 3.837
     },
     {
       "player_id": 168,
@@ -1773,7 +1773,7 @@
       "team_short": "COV",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 2.57
+      "projected_points": 2.569
     },
     {
       "player_id": 174,
@@ -1791,7 +1791,7 @@
       "team_short": "COV",
       "position": "DEF",
       "now_cost": 38,
-      "projected_points": 2.007
+      "projected_points": 2.006
     },
     {
       "player_id": 176,
@@ -1854,7 +1854,7 @@
       "team_short": "COV",
       "position": "DEF",
       "now_cost": 38,
-      "projected_points": 1.598
+      "projected_points": 1.597
     },
     {
       "player_id": 183,
@@ -1962,7 +1962,7 @@
       "team_short": "COV",
       "position": "FWD",
       "now_cost": 50,
-      "projected_points": 3.14
+      "projected_points": 3.139
     },
     {
       "player_id": 195,
@@ -1998,7 +1998,7 @@
       "team_short": "CRY",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 2.714
+      "projected_points": 2.712
     },
     {
       "player_id": 199,
@@ -2007,7 +2007,7 @@
       "team_short": "CRY",
       "position": "GK",
       "now_cost": 44,
-      "projected_points": 1.132
+      "projected_points": 1.131
     },
     {
       "player_id": 200,
@@ -2016,7 +2016,7 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 58,
-      "projected_points": 2.317
+      "projected_points": 2.316
     },
     {
       "player_id": 201,
@@ -2025,7 +2025,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 52,
-      "projected_points": 2.011
+      "projected_points": 2.01
     },
     {
       "player_id": 202,
@@ -2034,7 +2034,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 2.382
+      "projected_points": 2.381
     },
     {
       "player_id": 203,
@@ -2043,7 +2043,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 47,
-      "projected_points": 2.013
+      "projected_points": 2.012
     },
     {
       "player_id": 204,
@@ -2079,7 +2079,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 1.843
+      "projected_points": 1.842
     },
     {
       "player_id": 208,
@@ -2142,7 +2142,7 @@
       "team_short": "CRY",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 2.979
+      "projected_points": 0.0
     },
     {
       "player_id": 215,
@@ -2214,7 +2214,7 @@
       "team_short": "CRY",
       "position": "FWD",
       "now_cost": 58,
-      "projected_points": 2.882
+      "projected_points": 2.881
     },
     {
       "player_id": 223,
@@ -2250,7 +2250,7 @@
       "team_short": "EVE",
       "position": "GK",
       "now_cost": 54,
-      "projected_points": 3.254
+      "projected_points": 3.253
     },
     {
       "player_id": 227,
@@ -2277,7 +2277,7 @@
       "team_short": "EVE",
       "position": "DEF",
       "now_cost": 61,
-      "projected_points": 3.789
+      "projected_points": 3.788
     },
     {
       "player_id": 230,
@@ -2304,7 +2304,7 @@
       "team_short": "EVE",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 2.867
+      "projected_points": 2.866
     },
     {
       "player_id": 233,
@@ -2457,7 +2457,7 @@
       "team_short": "EVE",
       "position": "FWD",
       "now_cost": 56,
-      "projected_points": 3.893
+      "projected_points": 3.892
     },
     {
       "player_id": 250,
@@ -2466,7 +2466,7 @@
       "team_short": "FUL",
       "position": "GK",
       "now_cost": 45,
-      "projected_points": 3.033
+      "projected_points": 2.955
     },
     {
       "player_id": 251,
@@ -2493,7 +2493,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 1.201
+      "projected_points": 1.062
     },
     {
       "player_id": 254,
@@ -2502,7 +2502,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 2.193
+      "projected_points": 1.995
     },
     {
       "player_id": 255,
@@ -2511,7 +2511,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 1.01
+      "projected_points": 0.753
     },
     {
       "player_id": 256,
@@ -2520,7 +2520,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.283
+      "projected_points": 1.952
     },
     {
       "player_id": 257,
@@ -2529,7 +2529,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.231
+      "projected_points": 2.548
     },
     {
       "player_id": 258,
@@ -2538,7 +2538,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.822
+      "projected_points": 2.842
     },
     {
       "player_id": 259,
@@ -2547,7 +2547,7 @@
       "team_short": "IPS",
       "position": "DEF",
       "now_cost": 38,
-      "projected_points": 2.069
+      "projected_points": 2.068
     },
     {
       "player_id": 260,
@@ -2565,7 +2565,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 54,
-      "projected_points": 2.912
+      "projected_points": 2.877
     },
     {
       "player_id": 262,
@@ -2574,7 +2574,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 0.14
+      "projected_points": 0.403
     },
     {
       "player_id": 263,
@@ -2583,7 +2583,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 51,
-      "projected_points": 1.609
+      "projected_points": 1.465
     },
     {
       "player_id": 264,
@@ -2601,7 +2601,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 48,
-      "projected_points": 2.612
+      "projected_points": 2.591
     },
     {
       "player_id": 266,
@@ -2610,7 +2610,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 49,
-      "projected_points": 1.654
+      "projected_points": 1.779
     },
     {
       "player_id": 267,
@@ -2646,7 +2646,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 42,
-      "projected_points": 0.598
+      "projected_points": 0.563
     },
     {
       "player_id": 271,
@@ -2655,7 +2655,7 @@
       "team_short": "FUL",
       "position": "FWD",
       "now_cost": 53,
-      "projected_points": 3.521
+      "projected_points": 3.119
     },
     {
       "player_id": 272,
@@ -2664,7 +2664,7 @@
       "team_short": "FUL",
       "position": "FWD",
       "now_cost": 42,
-      "projected_points": 0.048
+      "projected_points": 0.043
     },
     {
       "player_id": 273,
@@ -2709,7 +2709,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 3.152
+      "projected_points": 3.151
     },
     {
       "player_id": 278,
@@ -2727,7 +2727,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 3.563
+      "projected_points": 3.562
     },
     {
       "player_id": 280,
@@ -2754,7 +2754,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 40,
-      "projected_points": 2.312
+      "projected_points": 2.311
     },
     {
       "player_id": 283,
@@ -2781,7 +2781,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 1.342
+      "projected_points": 1.341
     },
     {
       "player_id": 286,
@@ -2916,7 +2916,7 @@
       "team_short": "IPS",
       "position": "GK",
       "now_cost": 44,
-      "projected_points": 2.458
+      "projected_points": 2.457
     },
     {
       "player_id": 301,
@@ -2970,7 +2970,7 @@
       "team_short": "IPS",
       "position": "DEF",
       "now_cost": 38,
-      "projected_points": 1.624
+      "projected_points": 1.623
     },
     {
       "player_id": 307,
@@ -3060,7 +3060,7 @@
       "team_short": "IPS",
       "position": "FWD",
       "now_cost": 52,
-      "projected_points": 2.236
+      "projected_points": 2.235
     },
     {
       "player_id": 317,
@@ -3168,7 +3168,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 3.28
+      "projected_points": 3.279
     },
     {
       "player_id": 329,
@@ -3177,7 +3177,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 2.011
+      "projected_points": 2.01
     },
     {
       "player_id": 330,
@@ -3186,7 +3186,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 4.069
+      "projected_points": 4.068
     },
     {
       "player_id": 331,
@@ -3195,7 +3195,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 2.674
+      "projected_points": 2.673
     },
     {
       "player_id": 332,
@@ -3204,7 +3204,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 46,
-      "projected_points": 3.777
+      "projected_points": 3.776
     },
     {
       "player_id": 333,
@@ -3366,7 +3366,7 @@
       "team_short": "LIV",
       "position": "GK",
       "now_cost": 55,
-      "projected_points": 3.786
+      "projected_points": 3.785
     },
     {
       "player_id": 351,
@@ -3447,7 +3447,7 @@
       "team_short": "LIV",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.502
+      "projected_points": 2.501
     },
     {
       "player_id": 360,
@@ -3492,7 +3492,7 @@
       "team_short": "LIV",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 1.09
+      "projected_points": 1.089
     },
     {
       "player_id": 365,
@@ -3609,7 +3609,7 @@
       "team_short": "LIV",
       "position": "MID",
       "now_cost": 64,
-      "projected_points": 3.256
+      "projected_points": 2.442
     },
     {
       "player_id": 378,
@@ -3627,7 +3627,7 @@
       "team_short": "LIV",
       "position": "FWD",
       "now_cost": 91,
-      "projected_points": 4.653
+      "projected_points": 4.652
     },
     {
       "player_id": 380,
@@ -3672,7 +3672,7 @@
       "team_short": "MCI",
       "position": "GK",
       "now_cost": 53,
-      "projected_points": 2.654
+      "projected_points": 2.653
     },
     {
       "player_id": 385,
@@ -3681,7 +3681,7 @@
       "team_short": "LEE",
       "position": "GK",
       "now_cost": 52,
-      "projected_points": 3.953
+      "projected_points": 3.952
     },
     {
       "player_id": 386,
@@ -3699,7 +3699,7 @@
       "team_short": "MCI",
       "position": "DEF",
       "now_cost": 61,
-      "projected_points": 3.078
+      "projected_points": 3.077
     },
     {
       "player_id": 388,
@@ -3717,7 +3717,7 @@
       "team_short": "MCI",
       "position": "DEF",
       "now_cost": 59,
-      "projected_points": 2.386
+      "projected_points": 2.385
     },
     {
       "player_id": 390,
@@ -3726,7 +3726,7 @@
       "team_short": "MCI",
       "position": "DEF",
       "now_cost": 54,
-      "projected_points": 3.222
+      "projected_points": 3.221
     },
     {
       "player_id": 391,
@@ -3735,7 +3735,7 @@
       "team_short": "MCI",
       "position": "DEF",
       "now_cost": 55,
-      "projected_points": 3.893
+      "projected_points": 3.892
     },
     {
       "player_id": 392,
@@ -3753,7 +3753,7 @@
       "team_short": "MCI",
       "position": "DEF",
       "now_cost": 53,
-      "projected_points": 2.537
+      "projected_points": 2.536
     },
     {
       "player_id": 394,
@@ -3915,7 +3915,7 @@
       "team_short": "MCI",
       "position": "FWD",
       "now_cost": 159,
-      "projected_points": 6.389
+      "projected_points": 6.388
     },
     {
       "player_id": 412,
@@ -3924,7 +3924,7 @@
       "team_short": "MUN",
       "position": "GK",
       "now_cost": 47,
-      "projected_points": 2.686
+      "projected_points": 2.685
     },
     {
       "player_id": 413,
@@ -3951,7 +3951,7 @@
       "team_short": "MUN",
       "position": "MID",
       "now_cost": 57,
-      "projected_points": 1.947
+      "projected_points": 2.596
     },
     {
       "player_id": 416,
@@ -3960,7 +3960,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 0.258
+      "projected_points": 0.257
     },
     {
       "player_id": 417,
@@ -3969,7 +3969,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 46,
-      "projected_points": 2.111
+      "projected_points": 2.11
     },
     {
       "player_id": 418,
@@ -3987,7 +3987,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 0.808
+      "projected_points": 0.807
     },
     {
       "player_id": 420,
@@ -4005,7 +4005,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 1.248
+      "projected_points": 1.247
     },
     {
       "player_id": 422,
@@ -4014,7 +4014,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 1.883
+      "projected_points": 1.882
     },
     {
       "player_id": 423,
@@ -4023,7 +4023,7 @@
       "team_short": "MUN",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 2.497
+      "projected_points": 2.496
     },
     {
       "player_id": 424,
@@ -4086,7 +4086,7 @@
       "team_short": "MUN",
       "position": "MID",
       "now_cost": 54,
-      "projected_points": 2.258
+      "projected_points": 0.0
     },
     {
       "player_id": 431,
@@ -4176,7 +4176,7 @@
       "team_short": "MUN",
       "position": "FWD",
       "now_cost": 53,
-      "projected_points": 1.203
+      "projected_points": 1.603
     },
     {
       "player_id": 441,
@@ -4221,7 +4221,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.22
+      "projected_points": 2.959
     },
     {
       "player_id": 446,
@@ -4230,7 +4230,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 1.398
+      "projected_points": 1.397
     },
     {
       "player_id": 447,
@@ -4239,7 +4239,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.213
+      "projected_points": 2.212
     },
     {
       "player_id": 448,
@@ -4248,7 +4248,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 48,
-      "projected_points": 2.937
+      "projected_points": 2.936
     },
     {
       "player_id": 449,
@@ -4257,7 +4257,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 53,
-      "projected_points": 3.757
+      "projected_points": 3.756
     },
     {
       "player_id": 450,
@@ -4284,7 +4284,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 67,
-      "projected_points": 3.128
+      "projected_points": 3.06
     },
     {
       "player_id": 453,
@@ -4392,7 +4392,7 @@
       "team_short": "NEW",
       "position": "FWD",
       "now_cost": 57,
-      "projected_points": 2.07
+      "projected_points": 2.069
     },
     {
       "player_id": 465,
@@ -4401,7 +4401,7 @@
       "team_short": "NEW",
       "position": "FWD",
       "now_cost": 58,
-      "projected_points": 2.327
+      "projected_points": 2.325
     },
     {
       "player_id": 466,
@@ -4419,7 +4419,7 @@
       "team_short": "NFO",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 2.612
+      "projected_points": 2.61
     },
     {
       "player_id": 468,
@@ -4455,7 +4455,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 54,
-      "projected_points": 2.218
+      "projected_points": 2.217
     },
     {
       "player_id": 472,
@@ -4464,7 +4464,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 55,
-      "projected_points": 2.524
+      "projected_points": 2.523
     },
     {
       "player_id": 473,
@@ -4473,7 +4473,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 40,
-      "projected_points": 0.972
+      "projected_points": 0.971
     },
     {
       "player_id": 474,
@@ -4482,7 +4482,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 1.88
+      "projected_points": 2.506
     },
     {
       "player_id": 475,
@@ -4518,7 +4518,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.055
+      "projected_points": 2.054
     },
     {
       "player_id": 479,
@@ -4563,7 +4563,7 @@
       "team_short": "NFO",
       "position": "MID",
       "now_cost": 54,
-      "projected_points": 3.847
+      "projected_points": 2.885
     },
     {
       "player_id": 484,
@@ -4626,7 +4626,7 @@
       "team_short": "NFO",
       "position": "FWD",
       "now_cost": 56,
-      "projected_points": 0.0
+      "projected_points": 0.683
     },
     {
       "player_id": 491,
@@ -4635,7 +4635,7 @@
       "team_short": "NFO",
       "position": "FWD",
       "now_cost": 56,
-      "projected_points": 2.176
+      "projected_points": 2.175
     },
     {
       "player_id": 492,
@@ -4680,7 +4680,7 @@
       "team_short": "TOT",
       "position": "GK",
       "now_cost": 45,
-      "projected_points": 3.509
+      "projected_points": 3.508
     },
     {
       "player_id": 497,
@@ -4698,7 +4698,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 56,
-      "projected_points": 1.529
+      "projected_points": 1.528
     },
     {
       "player_id": 499,
@@ -4707,7 +4707,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 53,
-      "projected_points": 2.953
+      "projected_points": 2.952
     },
     {
       "player_id": 500,
@@ -4725,7 +4725,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 3.143
+      "projected_points": 3.142
     },
     {
       "player_id": 502,
@@ -4734,7 +4734,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 2.748
+      "projected_points": 2.747
     },
     {
       "player_id": 503,
@@ -4743,7 +4743,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 50,
-      "projected_points": 2.899
+      "projected_points": 2.898
     },
     {
       "player_id": 504,
@@ -4752,7 +4752,7 @@
       "team_short": "BHA",
       "position": "DEF",
       "now_cost": 57,
-      "projected_points": 4.49
+      "projected_points": 4.489
     },
     {
       "player_id": 505,
@@ -4770,7 +4770,7 @@
       "team_short": "TOT",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.242
+      "projected_points": 2.241
     },
     {
       "player_id": 507,
@@ -4950,7 +4950,7 @@
       "team_short": "TOT",
       "position": "FWD",
       "now_cost": 58,
-      "projected_points": 3.053
+      "projected_points": 3.052
     },
     {
       "player_id": 527,
@@ -4977,7 +4977,7 @@
       "team_short": "SUN",
       "position": "GK",
       "now_cost": 48,
-      "projected_points": 3.421
+      "projected_points": 3.42
     },
     {
       "player_id": 530,
@@ -5004,7 +5004,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 47,
-      "projected_points": 1.466
+      "projected_points": 1.465
     },
     {
       "player_id": 533,
@@ -5013,7 +5013,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 53,
-      "projected_points": 3.788
+      "projected_points": 3.787
     },
     {
       "player_id": 534,
@@ -5022,7 +5022,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 3.758
+      "projected_points": 3.757
     },
     {
       "player_id": 535,
@@ -5040,7 +5040,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 44,
-      "projected_points": 2.875
+      "projected_points": 2.874
     },
     {
       "player_id": 537,
@@ -5067,7 +5067,7 @@
       "team_short": "SUN",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 3.522
+      "projected_points": 3.521
     },
     {
       "player_id": 540,
@@ -5094,7 +5094,7 @@
       "team_short": "SUN",
       "position": "MID",
       "now_cost": 56,
-      "projected_points": 1.092
+      "projected_points": 2.185
     },
     {
       "player_id": 543,
@@ -5103,7 +5103,7 @@
       "team_short": "SUN",
       "position": "MID",
       "now_cost": 53,
-      "projected_points": 2.008
+      "projected_points": 1.506
     },
     {
       "player_id": 544,
@@ -5193,7 +5193,7 @@
       "team_short": "SUN",
       "position": "FWD",
       "now_cost": 53,
-      "projected_points": 2.392
+      "projected_points": 2.391
     },
     {
       "player_id": 554,
@@ -5229,7 +5229,7 @@
       "team_short": "ARS",
       "position": "MID",
       "now_cost": 60,
-      "projected_points": 3.693
+      "projected_points": 4.008
     },
     {
       "player_id": 558,
@@ -5238,7 +5238,7 @@
       "team_short": "NFO",
       "position": "MID",
       "now_cost": 49,
-      "projected_points": 2.285
+      "projected_points": 3.046
     },
     {
       "player_id": 559,
@@ -5256,7 +5256,7 @@
       "team_short": "CHE",
       "position": "GK",
       "now_cost": 44,
-      "projected_points": 0.954
+      "projected_points": 0.953
     },
     {
       "player_id": 561,
@@ -5292,7 +5292,7 @@
       "team_short": "IPS",
       "position": "GK",
       "now_cost": 43,
-      "projected_points": 0.954
+      "projected_points": 0.953
     },
     {
       "player_id": 565,
@@ -5319,7 +5319,7 @@
       "team_short": "NEW",
       "position": "GK",
       "now_cost": 50,
-      "projected_points": 3.36
+      "projected_points": 3.359
     },
     {
       "player_id": 568,
@@ -5337,7 +5337,7 @@
       "team_short": "FUL",
       "position": "FWD",
       "now_cost": 55,
-      "projected_points": 2.459
+      "projected_points": 2.26
     },
     {
       "player_id": 570,
@@ -5346,7 +5346,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 52,
-      "projected_points": 2.082
+      "projected_points": 1.691
     },
     {
       "player_id": 571,
@@ -5364,7 +5364,7 @@
       "team_short": "HUL",
       "position": "GK",
       "now_cost": 48,
-      "projected_points": 3.982
+      "projected_points": 3.981
     },
     {
       "player_id": 573,
@@ -5427,7 +5427,7 @@
       "team_short": "LIV",
       "position": "DEF",
       "now_cost": 55,
-      "projected_points": 3.636
+      "projected_points": 3.635
     },
     {
       "player_id": 580,
@@ -5436,7 +5436,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 49,
-      "projected_points": 2.412
+      "projected_points": 2.38
     },
     {
       "player_id": 581,
@@ -5445,7 +5445,7 @@
       "team_short": "NFO",
       "position": "DEF",
       "now_cost": 53,
-      "projected_points": 2.644
+      "projected_points": 1.982
     },
     {
       "player_id": 582,
@@ -5463,7 +5463,7 @@
       "team_short": "CHE",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.615
+      "projected_points": 2.614
     },
     {
       "player_id": 584,
@@ -5481,7 +5481,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 1.498
+      "projected_points": 1.497
     },
     {
       "player_id": 586,
@@ -5490,7 +5490,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 41,
-      "projected_points": 2.319
+      "projected_points": 2.318
     },
     {
       "player_id": 587,
@@ -5499,7 +5499,7 @@
       "team_short": "MCI",
       "position": "GK",
       "now_cost": 49,
-      "projected_points": 1.923
+      "projected_points": 1.922
     },
     {
       "player_id": 588,
@@ -5508,7 +5508,7 @@
       "team_short": "CRY",
       "position": "DEF",
       "now_cost": 49,
-      "projected_points": 2.258
+      "projected_points": 2.257
     },
     {
       "player_id": 589,
@@ -5544,7 +5544,7 @@
       "team_short": "IPS",
       "position": "DEF",
       "now_cost": 40,
-      "projected_points": 2.592
+      "projected_points": 2.591
     },
     {
       "player_id": 593,
@@ -5553,7 +5553,7 @@
       "team_short": "NEW",
       "position": "DEF",
       "now_cost": 43,
-      "projected_points": 2.166
+      "projected_points": 2.165
     },
     {
       "player_id": 594,
@@ -5589,7 +5589,7 @@
       "team_short": "AVL",
       "position": "GK",
       "now_cost": 51,
-      "projected_points": 3.532
+      "projected_points": 3.531
     },
     {
       "player_id": 598,
@@ -5598,7 +5598,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 3.654
+      "projected_points": 3.653
     },
     {
       "player_id": 599,
@@ -5607,7 +5607,7 @@
       "team_short": "COV",
       "position": "FWD",
       "now_cost": 50,
-      "projected_points": 2.183
+      "projected_points": 2.182
     },
     {
       "player_id": 600,
@@ -5625,7 +5625,7 @@
       "team_short": "TOT",
       "position": "MID",
       "now_cost": 44,
-      "projected_points": 2.23
+      "projected_points": 2.229
     },
     {
       "player_id": 602,
@@ -5715,7 +5715,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 1.737
+      "projected_points": 1.736
     },
     {
       "player_id": 612,
@@ -5850,7 +5850,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 43,
-      "projected_points": 1.552
+      "projected_points": 1.241
     },
     {
       "player_id": 627,
@@ -5859,7 +5859,7 @@
       "team_short": "LIV",
       "position": "MID",
       "now_cost": 80,
-      "projected_points": 2.269
+      "projected_points": 3.025
     },
     {
       "player_id": 628,
@@ -5886,7 +5886,7 @@
       "team_short": "AVL",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 3.064
+      "projected_points": 3.063
     },
     {
       "player_id": 631,
@@ -5922,7 +5922,7 @@
       "team_short": "NEW",
       "position": "FWD",
       "now_cost": 58,
-      "projected_points": 3.757
+      "projected_points": 3.756
     },
     {
       "player_id": 635,
@@ -5931,7 +5931,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 1.406
+      "projected_points": 1.355
     },
     {
       "player_id": 636,
@@ -5940,7 +5940,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 50,
-      "projected_points": 1.258
+      "projected_points": 0.998
     },
     {
       "player_id": 637,
@@ -5958,7 +5958,7 @@
       "team_short": "HUL",
       "position": "DEF",
       "now_cost": 39,
-      "projected_points": 1.758
+      "projected_points": 1.757
     },
     {
       "player_id": 639,
@@ -5976,7 +5976,7 @@
       "team_short": "IPS",
       "position": "FWD",
       "now_cost": 54,
-      "projected_points": 2.287
+      "projected_points": 2.286
     },
     {
       "player_id": 641,
@@ -5985,7 +5985,7 @@
       "team_short": "LEE",
       "position": "DEF",
       "now_cost": 45,
-      "projected_points": 1.283
+      "projected_points": 1.282
     },
     {
       "player_id": 642,
@@ -6066,7 +6066,7 @@
       "team_short": "FUL",
       "position": "DEF",
       "now_cost": 42,
-      "projected_points": 2.6
+      "projected_points": 2.566
     },
     {
       "player_id": 651,
@@ -6120,7 +6120,7 @@
       "team_short": "COV",
       "position": "DEF",
       "now_cost": 40,
-      "projected_points": 2.345
+      "projected_points": 2.344
     },
     {
       "player_id": 657,
@@ -6165,7 +6165,7 @@
       "team_short": "BRE",
       "position": "GK",
       "now_cost": 40,
-      "projected_points": 1.536
+      "projected_points": 1.535
     },
     {
       "player_id": 662,
@@ -6336,7 +6336,7 @@
       "team_short": "FUL",
       "position": "MID",
       "now_cost": 45,
-      "projected_points": 0.067
+      "projected_points": 0.062
     },
     {
       "player_id": 681,
