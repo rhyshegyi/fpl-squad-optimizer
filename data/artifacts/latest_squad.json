@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T21:53:20.206501+00:00",
+  "generated_at": "2026-12-30T14:35:11.857172+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-29T21:51:50.575181+00:00",
-    "average_squad_value": 996,
+    "last_fetch": "2026-12-30T14:32:57.256745+00:00",
+    "average_squad_value": 997,
     "current_gw": {
       "id": 18,
       "name": "Gameweek 18"
@@ -14,14 +14,14 @@
       "deadline_time": "2027-01-01T18:30:00Z"
     },
     "data_health": {
-      "players_tracked": 691,
-      "players_disagreeing": 25,
+      "players_tracked": 692,
+      "players_disagreeing": 0,
       "latest_gw_on_file": 18,
-      "latest_result": "2026-12-29T19:30:00+00:00",
+      "latest_result": "2026-12-29T20:15:00+00:00",
       "gameweek_in_progress": {
         "id": 18,
         "name": "Gameweek 18",
-        "matches_played": 2,
+        "matches_played": 3,
         "matches_started": 3,
         "matches_total": 10
       },
@@ -30,16 +30,28 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 62.52,
+    "projected_points": 61.48,
     "formation": "3-5-2",
     "picks": [
+      {
+        "player_id": 1,
+        "web_name": "Raya",
+        "team_id": 1,
+        "team_short": "ARS",
+        "position": "GK",
+        "now_cost": 62,
+        "projected_points": 4.138,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
       {
         "player_id": 15,
         "web_name": "\u00d8degaard",
         "team_id": 1,
         "team_short": "ARS",
         "position": "MID",
-        "now_cost": 68,
+        "now_cost": 69,
         "projected_points": 5.796,
         "is_starter": true,
         "is_captain": false,
@@ -58,14 +70,14 @@
         "is_vice": false
       },
       {
-        "player_id": 106,
-        "web_name": "Thiago",
-        "team_id": 4,
-        "team_short": "BRE",
-        "position": "FWD",
-        "now_cost": 79,
-        "projected_points": 4.884,
-        "is_starter": true,
+        "player_id": 57,
+        "web_name": "Petrovi\u0107",
+        "team_id": 3,
+        "team_short": "BOU",
+        "position": "GK",
+        "now_cost": 45,
+        "projected_points": 3.312,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -75,7 +87,7 @@
         "team_id": 5,
         "team_short": "BHA",
         "position": "DEF",
-        "now_cost": 58,
+        "now_cost": 59,
         "projected_points": 4.856,
         "is_starter": true,
         "is_captain": false,
@@ -106,25 +118,13 @@
         "is_vice": false
       },
       {
-        "player_id": 279,
-        "web_name": "Ajayi",
-        "team_id": 11,
-        "team_short": "HUL",
-        "position": "DEF",
-        "now_cost": 42,
-        "projected_points": 3.338,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 350,
-        "web_name": "A.Becker",
-        "team_id": 14,
-        "team_short": "LIV",
-        "position": "GK",
-        "now_cost": 55,
-        "projected_points": 4.011,
+        "player_id": 346,
+        "web_name": "Calvert-Lewin",
+        "team_id": 13,
+        "team_short": "LEE",
+        "position": "FWD",
+        "now_cost": 66,
+        "projected_points": 4.73,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -142,6 +142,18 @@
         "is_vice": false
       },
       {
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "team_id": 14,
+        "team_short": "LIV",
+        "position": "MID",
+        "now_cost": 80,
+        "projected_points": 5.051,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
         "player_id": 368,
         "web_name": "Szoboszlai",
         "team_id": 14,
@@ -154,25 +166,13 @@
         "is_vice": true
       },
       {
-        "player_id": 391,
-        "web_name": "Gvardiol",
+        "player_id": 388,
+        "web_name": "Gu\u00e9hi",
         "team_id": 15,
         "team_short": "MCI",
         "position": "DEF",
-        "now_cost": 55,
-        "projected_points": 3.974,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 400,
-        "web_name": "Doku",
-        "team_id": 15,
-        "team_short": "MCI",
-        "position": "MID",
-        "now_cost": 74,
-        "projected_points": 5.218,
+        "now_cost": 58,
+        "projected_points": 3.816,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -184,7 +184,7 @@
         "team_short": "MCI",
         "position": "FWD",
         "now_cost": 159,
-        "projected_points": 6.99,
+        "projected_points": 6.648,
         "is_starter": true,
         "is_captain": true,
         "is_vice": false
@@ -202,13 +202,13 @@
         "is_vice": false
       },
       {
-        "player_id": 572,
-        "web_name": "Tzolakis",
-        "team_id": 11,
-        "team_short": "HUL",
-        "position": "GK",
-        "now_cost": 47,
-        "projected_points": 3.616,
+        "player_id": 539,
+        "web_name": "O'Nien",
+        "team_id": 20,
+        "team_short": "SUN",
+        "position": "DEF",
+        "now_cost": 39,
+        "projected_points": 2.415,
         "is_starter": false,
         "is_captain": false,
         "is_vice": false
