@@ -14,7 +14,7 @@
   "name": "Gameweek 18",
   "deadline": "2026-12-29T18:00:00Z",
   "frozen_at": "2026-12-29T15:18:05.224555+00:00",
-  "scored_at": null,
+  "scored_at": "2026-12-31T14:49:06.294049+00:00",
   "squad": {
     "total_cost": 1000,
     "projected_points": 60.02,
@@ -5730,6 +5730,158 @@
       "position": "DEF",
       "now_cost": 40,
       "projected": 0.07
+    }
+  ],
+  "settled_at": "2026-12-31T14:49:06.294049+00:00",
+  "result": {
+    "points": 76,
+    "starter_points": 68,
+    "captain_id": 426,
+    "captain_points": 8,
+    "captain_blanked": false,
+    "autosubs": [],
+    "points_left_on_bench": 3,
+    "fpl_average": 56,
+    "fpl_highest": 140,
+    "scores_final": true
+  },
+  "accuracy": {
+    "players_appeared": 307,
+    "mae": 2.071,
+    "rmse": 3.224,
+    "bias": 0.889,
+    "spearman": 0.3273
+  },
+  "misses": [
+    {
+      "web_name": "Mings",
+      "team_short": "AVL",
+      "position": "DEF",
+      "projected": 1.87,
+      "actual": -4,
+      "minutes": 39
+    },
+    {
+      "web_name": "Maddison",
+      "team_short": "TOT",
+      "position": "MID",
+      "projected": 4.274,
+      "actual": 0,
+      "minutes": 17
+    },
+    {
+      "web_name": "Ajayi",
+      "team_short": "HUL",
+      "position": "DEF",
+      "projected": 3.17,
+      "actual": -1,
+      "minutes": 90
+    },
+    {
+      "web_name": "Haaland",
+      "team_short": "MCI",
+      "position": "FWD",
+      "projected": 6.006,
+      "actual": 2,
+      "minutes": 90
+    },
+    {
+      "web_name": "Hill",
+      "team_short": "BOU",
+      "position": "DEF",
+      "projected": 3.691,
+      "actual": 0,
+      "minutes": 44
+    },
+    {
+      "web_name": "Enzo",
+      "team_short": "MCI",
+      "position": "MID",
+      "projected": 3.467,
+      "actual": 0,
+      "minutes": 26
+    },
+    {
+      "web_name": "Harwood-Bellis",
+      "team_short": "AVL",
+      "position": "DEF",
+      "projected": 2.451,
+      "actual": -1,
+      "minutes": 90
+    },
+    {
+      "web_name": "Tzolakis",
+      "team_short": "HUL",
+      "position": "GK",
+      "projected": 3.236,
+      "actual": 0,
+      "minutes": 90
+    }
+  ],
+  "hits": [
+    {
+      "web_name": "Stach",
+      "team_short": "LEE",
+      "position": "MID",
+      "projected": 0.89,
+      "actual": 14,
+      "minutes": 29
+    },
+    {
+      "web_name": "Wirtz",
+      "team_short": "LIV",
+      "position": "MID",
+      "projected": 3.353,
+      "actual": 16,
+      "minutes": 90
+    },
+    {
+      "web_name": "Caicedo",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 2.996,
+      "actual": 15,
+      "minutes": 83
+    },
+    {
+      "web_name": "Elvedi",
+      "team_short": "LEE",
+      "position": "DEF",
+      "projected": 2.279,
+      "actual": 14,
+      "minutes": 78
+    },
+    {
+      "web_name": "Thiago",
+      "team_short": "BRE",
+      "position": "FWD",
+      "projected": 4.082,
+      "actual": 15,
+      "minutes": 90
+    },
+    {
+      "web_name": "Rogers",
+      "team_short": "CHE",
+      "position": "MID",
+      "projected": 5.132,
+      "actual": 16,
+      "minutes": 90
+    },
+    {
+      "web_name": "Kluivert",
+      "team_short": "BOU",
+      "position": "MID",
+      "projected": 3.576,
+      "actual": 14,
+      "minutes": 90
+    },
+    {
+      "web_name": "McGinn",
+      "team_short": "AVL",
+      "position": "MID",
+      "projected": 3.602,
+      "actual": 14,
+      "minutes": 90
     }
   ]
 }
