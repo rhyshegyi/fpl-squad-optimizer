@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:29:26.503722+00:00",
+  "generated_at": "2027-01-01T15:13:32.557492+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2026-12-31T21:27:03.242296+00:00",
-    "average_squad_value": 997,
+    "last_fetch": "2027-01-01T15:10:31.673436+00:00",
+    "average_squad_value": 998,
     "current_gw": {
       "id": 18,
       "name": "Gameweek 18"
@@ -23,8 +23,8 @@
     }
   },
   "squad": {
-    "total_cost": 1000,
-    "projected_points": 61.33,
+    "total_cost": 999,
+    "projected_points": 61.3,
     "formation": "3-5-2",
     "picks": [
       {
@@ -57,7 +57,7 @@
         "team_id": 6,
         "team_short": "CHE",
         "position": "MID",
-        "now_cost": 81,
+        "now_cost": 82,
         "projected_points": 5.45,
         "is_starter": true,
         "is_captain": false,
@@ -84,6 +84,18 @@
         "now_cost": 80,
         "projected_points": 5.327,
         "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 113,
+        "web_name": "F.Kad\u0131o\u011flu",
+        "team_id": 5,
+        "team_short": "BHA",
+        "position": "DEF",
+        "now_cost": 43,
+        "projected_points": 3.464,
+        "is_starter": false,
         "is_captain": false,
         "is_vice": false
       },
@@ -124,25 +136,25 @@
         "is_vice": false
       },
       {
-        "player_id": 279,
-        "web_name": "Ajayi",
-        "team_id": 11,
-        "team_short": "HUL",
-        "position": "DEF",
-        "now_cost": 42,
-        "projected_points": 3.261,
-        "is_starter": false,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
         "player_id": 330,
         "web_name": "Bogle",
         "team_id": 13,
         "team_short": "LEE",
         "position": "DEF",
-        "now_cost": 49,
+        "now_cost": 50,
         "projected_points": 3.692,
+        "is_starter": true,
+        "is_captain": false,
+        "is_vice": false
+      },
+      {
+        "player_id": 362,
+        "web_name": "Jacquet",
+        "team_id": 14,
+        "team_short": "LIV",
+        "position": "DEF",
+        "now_cost": 54,
+        "projected_points": 3.874,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
@@ -155,18 +167,6 @@
         "position": "MID",
         "now_cost": 69,
         "projected_points": 4.967,
-        "is_starter": true,
-        "is_captain": false,
-        "is_vice": false
-      },
-      {
-        "player_id": 388,
-        "web_name": "Gu\u00e9hi",
-        "team_id": 15,
-        "team_short": "MCI",
-        "position": "DEF",
-        "now_cost": 58,
-        "projected_points": 3.901,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:29:45.031837+00:00",
+  "generated_at": "2027-01-01T15:13:57.469765+00:00",
   "season": "2026-27",
   "totals": {
     "gameweeks_scored": 15,
@@ -6139,7 +6139,7 @@
           "team_id": 6,
           "team_short": "CHE",
           "position": "MID",
-          "now_cost": 81,
+          "now_cost": 82,
           "projected_points": 5.45,
           "is_starter": true,
           "is_captain": false,
@@ -6166,6 +6166,18 @@
           "now_cost": 80,
           "projected_points": 5.327,
           "is_starter": true,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 113,
+          "web_name": "F.Kad\u0131o\u011flu",
+          "team_id": 5,
+          "team_short": "BHA",
+          "position": "DEF",
+          "now_cost": 43,
+          "projected_points": 3.464,
+          "is_starter": false,
           "is_captain": false,
           "is_vice": false
         },
@@ -6206,25 +6218,25 @@
           "is_vice": false
         },
         {
-          "player_id": 279,
-          "web_name": "Ajayi",
-          "team_id": 11,
-          "team_short": "HUL",
-          "position": "DEF",
-          "now_cost": 42,
-          "projected_points": 3.261,
-          "is_starter": false,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
           "player_id": 330,
           "web_name": "Bogle",
           "team_id": 13,
           "team_short": "LEE",
           "position": "DEF",
-          "now_cost": 49,
+          "now_cost": 50,
           "projected_points": 3.692,
+          "is_starter": true,
+          "is_captain": false,
+          "is_vice": false
+        },
+        {
+          "player_id": 362,
+          "web_name": "Jacquet",
+          "team_id": 14,
+          "team_short": "LIV",
+          "position": "DEF",
+          "now_cost": 54,
+          "projected_points": 3.874,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -6237,18 +6249,6 @@
           "position": "MID",
           "now_cost": 69,
           "projected_points": 4.967,
-          "is_starter": true,
-          "is_captain": false,
-          "is_vice": false
-        },
-        {
-          "player_id": 388,
-          "web_name": "Gu\u00e9hi",
-          "team_id": 15,
-          "team_short": "MCI",
-          "position": "DEF",
-          "now_cost": 58,
-          "projected_points": 3.901,
           "is_starter": true,
           "is_captain": false,
           "is_vice": false
@@ -6322,7 +6322,7 @@
       "bonus": 25,
       "ppg": 7.11,
       "value": 8.05,
-      "selected_by": 78.9,
+      "selected_by": 78.6,
       "in_target_squad": true
     },
     {
@@ -6358,7 +6358,7 @@
       "bonus": 14,
       "ppg": 6.39,
       "value": 16.91,
-      "selected_by": 30.2,
+      "selected_by": 30.4,
       "in_target_squad": true
     },
     {
@@ -6376,7 +6376,7 @@
       "bonus": 14,
       "ppg": 6.0,
       "value": 16.88,
-      "selected_by": 49.3,
+      "selected_by": 48.8,
       "in_target_squad": true
     },
     {
@@ -6394,7 +6394,7 @@
       "bonus": 8,
       "ppg": 5.94,
       "value": 18.77,
-      "selected_by": 15.6,
+      "selected_by": 15.5,
       "in_target_squad": true
     },
     {
@@ -6403,7 +6403,7 @@
       "web_name": "Wirtz",
       "team_short": "LIV",
       "position": "MID",
-      "now_cost": 80,
+      "now_cost": 81,
       "points": 105,
       "games": 18,
       "minutes": 1430,
@@ -6411,8 +6411,8 @@
       "assists": 10,
       "bonus": 15,
       "ppg": 5.83,
-      "value": 13.12,
-      "selected_by": 37.4,
+      "value": 12.96,
+      "selected_by": 39.1,
       "in_target_squad": false
     },
     {
@@ -6430,7 +6430,7 @@
       "bonus": 13,
       "ppg": 5.56,
       "value": 8.47,
-      "selected_by": 22.0,
+      "selected_by": 21.8,
       "in_target_squad": true
     },
     {
@@ -6448,7 +6448,7 @@
       "bonus": 12,
       "ppg": 5.5,
       "value": 19.8,
-      "selected_by": 29.1,
+      "selected_by": 28.8,
       "in_target_squad": false
     },
     {
@@ -6457,7 +6457,7 @@
       "web_name": "Rogers",
       "team_short": "CHE",
       "position": "MID",
-      "now_cost": 81,
+      "now_cost": 82,
       "points": 97,
       "games": 18,
       "minutes": 1600,
@@ -6465,8 +6465,8 @@
       "assists": 5,
       "bonus": 8,
       "ppg": 5.39,
-      "value": 11.98,
-      "selected_by": 44.7,
+      "value": 11.83,
+      "selected_by": 45.0,
       "in_target_squad": false
     },
     {
@@ -6484,7 +6484,7 @@
       "bonus": 18,
       "ppg": 5.22,
       "value": 13.43,
-      "selected_by": 29.1,
+      "selected_by": 28.3,
       "in_target_squad": true
     },
     {
@@ -6502,7 +6502,7 @@
       "bonus": 5,
       "ppg": 5.22,
       "value": 18.43,
-      "selected_by": 7.5,
+      "selected_by": 7.6,
       "in_target_squad": false
     },
     {
@@ -6511,7 +6511,7 @@
       "web_name": "Muharemovi\u0107",
       "team_short": "LEE",
       "position": "DEF",
-      "now_cost": 55,
+      "now_cost": 56,
       "points": 92,
       "games": 18,
       "minutes": 1620,
@@ -6519,8 +6519,8 @@
       "assists": 2,
       "bonus": 3,
       "ppg": 5.11,
-      "value": 16.73,
-      "selected_by": 17.5,
+      "value": 16.43,
+      "selected_by": 17.9,
       "in_target_squad": false
     },
     {
@@ -6529,7 +6529,7 @@
       "web_name": "Bogle",
       "team_short": "LEE",
       "position": "DEF",
-      "now_cost": 49,
+      "now_cost": 50,
       "points": 91,
       "games": 18,
       "minutes": 1435,
@@ -6537,8 +6537,8 @@
       "assists": 1,
       "bonus": 8,
       "ppg": 5.06,
-      "value": 18.57,
-      "selected_by": 13.2,
+      "value": 18.2,
+      "selected_by": 13.3,
       "in_target_squad": true
     },
     {
@@ -6556,7 +6556,7 @@
       "bonus": 14,
       "ppg": 5.06,
       "value": 13.79,
-      "selected_by": 32.3,
+      "selected_by": 32.8,
       "in_target_squad": false
     },
     {
@@ -6574,7 +6574,7 @@
       "bonus": 14,
       "ppg": 5.06,
       "value": 17.17,
-      "selected_by": 12.1,
+      "selected_by": 12.4,
       "in_target_squad": false
     },
     {
@@ -6592,7 +6592,7 @@
       "bonus": 7,
       "ppg": 4.94,
       "value": 10.6,
-      "selected_by": 31.5,
+      "selected_by": 31.7,
       "in_target_squad": false
     },
     {
@@ -6610,7 +6610,7 @@
       "bonus": 15,
       "ppg": 4.89,
       "value": 18.33,
-      "selected_by": 15.4,
+      "selected_by": 15.3,
       "in_target_squad": true
     },
     {
@@ -6628,7 +6628,7 @@
       "bonus": 14,
       "ppg": 4.83,
       "value": 13.59,
-      "selected_by": 12.8,
+      "selected_by": 13.0,
       "in_target_squad": true
     },
     {
@@ -6646,7 +6646,7 @@
       "bonus": 17,
       "ppg": 4.83,
       "value": 13.18,
-      "selected_by": 24.0,
+      "selected_by": 21.9,
       "in_target_squad": false
     },
     {
@@ -6664,7 +6664,7 @@
       "bonus": 15,
       "ppg": 4.83,
       "value": 12.61,
-      "selected_by": 22.8,
+      "selected_by": 23.3,
       "in_target_squad": false
     },
     {
@@ -6682,7 +6682,7 @@
       "bonus": 5,
       "ppg": 4.83,
       "value": 18.91,
-      "selected_by": 3.7,
+      "selected_by": 4.0,
       "in_target_squad": false
     },
     {
@@ -6700,7 +6700,7 @@
       "bonus": 8,
       "ppg": 4.78,
       "value": 16.86,
-      "selected_by": 18.7,
+      "selected_by": 18.3,
       "in_target_squad": false
     },
     {
@@ -6718,7 +6718,7 @@
       "bonus": 7,
       "ppg": 4.78,
       "value": 14.33,
-      "selected_by": 11.8,
+      "selected_by": 10.5,
       "in_target_squad": false
     },
     {
@@ -6736,7 +6736,7 @@
       "bonus": 12,
       "ppg": 4.72,
       "value": 13.08,
-      "selected_by": 17.8,
+      "selected_by": 16.3,
       "in_target_squad": false
     },
     {
@@ -6790,7 +6790,7 @@
       "bonus": 9,
       "ppg": 4.56,
       "value": 15.47,
-      "selected_by": 18.3,
+      "selected_by": 17.9,
       "in_target_squad": false
     },
     {
@@ -6808,7 +6808,7 @@
       "bonus": 13,
       "ppg": 4.44,
       "value": 14.81,
-      "selected_by": 5.8,
+      "selected_by": 5.9,
       "in_target_squad": false
     },
     {
@@ -6817,7 +6817,7 @@
       "web_name": "Isak",
       "team_short": "LIV",
       "position": "FWD",
-      "now_cost": 91,
+      "now_cost": 90,
       "points": 80,
       "games": 18,
       "minutes": 1403,
@@ -6825,8 +6825,8 @@
       "assists": 1,
       "bonus": 16,
       "ppg": 4.44,
-      "value": 8.79,
-      "selected_by": 17.7,
+      "value": 8.89,
+      "selected_by": 18.0,
       "in_target_squad": false
     },
     {
@@ -6844,7 +6844,7 @@
       "bonus": 12,
       "ppg": 4.44,
       "value": 10.13,
-      "selected_by": 12.8,
+      "selected_by": 13.4,
       "in_target_squad": false
     }
   ],
