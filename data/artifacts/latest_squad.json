@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T21:46:15.666712+00:00",
+  "generated_at": "2027-01-02T13:58:12.278904+00:00",
   "projector": "ml",
   "pipeline_state": {
-    "last_fetch": "2027-01-01T21:43:53.960996+00:00",
+    "last_fetch": "2027-01-02T13:55:04.451655+00:00",
     "average_squad_value": 998,
     "current_gw": {
       "id": 19,
@@ -15,14 +15,14 @@
     },
     "data_health": {
       "players_tracked": 695,
-      "players_disagreeing": 26,
-      "latest_gw_on_file": 18,
-      "latest_result": "2026-12-30T20:15:00+00:00",
+      "players_disagreeing": 22,
+      "latest_gw_on_file": 19,
+      "latest_result": "2027-01-01T20:00:00+00:00",
       "gameweek_in_progress": {
         "id": 19,
         "name": "Gameweek 19",
-        "matches_played": 0,
-        "matches_started": 1,
+        "matches_played": 1,
+        "matches_started": 2,
         "matches_total": 10
       },
       "bonus_pending": null
@@ -30,7 +30,7 @@
   },
   "squad": {
     "total_cost": 1000,
-    "projected_points": 62.26,
+    "projected_points": 61.95,
     "formation": "3-5-2",
     "picks": [
       {
@@ -106,13 +106,13 @@
         "is_vice": false
       },
       {
-        "player_id": 236,
-        "web_name": "Dewsbury-Hall",
-        "team_id": 9,
-        "team_short": "EVE",
+        "player_id": 156,
+        "web_name": "Neto",
+        "team_id": 6,
+        "team_short": "CHE",
         "position": "MID",
         "now_cost": 66,
-        "projected_points": 5.028,
+        "projected_points": 4.727,
         "is_starter": true,
         "is_captain": false,
         "is_vice": false
